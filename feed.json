@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T23:32:50Z",
+  "generated_at": "2026-12-11T23:40:14Z",
   "items": [
     {
       "id": "x:2131530575043493916",
@@ -29,14 +29,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
       "published_at": "2026-12-11T23:24:25Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "simonw"
       ],
       "metrics": {
-        "retweet_count": 0,
-        "like_count": 21
+        "retweet_count": 1,
+        "like_count": 32
       },
       "source_metadata": {
         "tweet_id": "2131530575043493916",
@@ -71,7 +71,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -79,7 +79,7 @@
       ],
       "metrics": {
         "stars_today": 1555,
-        "total_stars": 22999
+        "total_stars": 23006
       },
       "source_metadata": {
         "repo": "langbot-app/LangBot",
@@ -117,7 +117,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -125,7 +125,7 @@
       ],
       "metrics": {
         "stars_today": 175,
-        "total_stars": 23445
+        "total_stars": 23448
       },
       "source_metadata": {
         "repo": "KKKKhazix/khazix-skills",
@@ -163,7 +163,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -171,7 +171,7 @@
       ],
       "metrics": {
         "stars_today": 1288,
-        "total_stars": 70777
+        "total_stars": 70786
       },
       "source_metadata": {
         "repo": "hindsightai/hindsight",
@@ -209,7 +209,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -217,7 +217,7 @@
       ],
       "metrics": {
         "stars_today": 213,
-        "total_stars": 1502
+        "total_stars": 1504
       },
       "source_metadata": {
         "repo": "forcedotcom/sf-skills",
@@ -255,7 +255,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -263,7 +263,7 @@
       ],
       "metrics": {
         "stars_today": 24,
-        "total_stars": 10035
+        "total_stars": 10040
       },
       "source_metadata": {
         "repo": "MervinPraison/PraisonAI",
@@ -301,7 +301,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -309,7 +309,7 @@
       ],
       "metrics": {
         "stars_today": 461,
-        "total_stars": 11022
+        "total_stars": 11027
       },
       "source_metadata": {
         "repo": "BitterSecurity/Decepticon",
@@ -347,7 +347,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -355,7 +355,7 @@
       ],
       "metrics": {
         "stars_today": 50,
-        "total_stars": 57842
+        "total_stars": 57843
       },
       "source_metadata": {
         "repo": "freqtrade/freqtrade",
@@ -393,7 +393,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -439,7 +439,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -447,7 +447,7 @@
       ],
       "metrics": {
         "stars_today": 1078,
-        "total_stars": 5367
+        "total_stars": 5377
       },
       "source_metadata": {
         "repo": "zed-industries/gpui",
@@ -485,7 +485,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -493,7 +493,7 @@
       ],
       "metrics": {
         "stars_today": 1473,
-        "total_stars": 17536
+        "total_stars": 17545
       },
       "source_metadata": {
         "repo": "magnitudedev/magnitude",
@@ -531,7 +531,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -539,7 +539,7 @@
       ],
       "metrics": {
         "stars_today": 251,
-        "total_stars": 107046
+        "total_stars": 107050
       },
       "source_metadata": {
         "repo": "ruvnet/RuView",
@@ -577,7 +577,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -623,7 +623,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -631,7 +631,7 @@
       ],
       "metrics": {
         "stars_today": 72,
-        "total_stars": 979
+        "total_stars": 981
       },
       "source_metadata": {
         "repo": "GeorgeXie2333/usque-app",
@@ -669,7 +669,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -715,7 +715,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -723,7 +723,7 @@
       ],
       "metrics": {
         "stars_today": 74,
-        "total_stars": 22316
+        "total_stars": 22318
       },
       "source_metadata": {
         "repo": "longbridge/gpui-kit",
@@ -761,7 +761,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -769,7 +769,7 @@
       ],
       "metrics": {
         "stars_today": 99,
-        "total_stars": 46569
+        "total_stars": 46570
       },
       "source_metadata": {
         "repo": "juspay/hyperswitch",
@@ -807,7 +807,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -815,7 +815,7 @@
       ],
       "metrics": {
         "stars_today": 673,
-        "total_stars": 92905
+        "total_stars": 92909
       },
       "source_metadata": {
         "repo": "koala73/worldmonitor",
@@ -853,7 +853,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -861,7 +861,7 @@
       ],
       "metrics": {
         "stars_today": 413,
-        "total_stars": 3319
+        "total_stars": 3321
       },
       "source_metadata": {
         "repo": "MiniMax-AI/minimax-code",
@@ -899,7 +899,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -907,7 +907,7 @@
       ],
       "metrics": {
         "stars_today": 290,
-        "total_stars": 143621
+        "total_stars": 143625
       },
       "source_metadata": {
         "repo": "garrytan/gstack",
@@ -945,7 +945,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -953,7 +953,7 @@
       ],
       "metrics": {
         "stars_today": 377,
-        "total_stars": 14450
+        "total_stars": 14452
       },
       "source_metadata": {
         "repo": "genspark-ai/genoffice",
@@ -991,7 +991,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -999,7 +999,7 @@
       ],
       "metrics": {
         "stars_today": 101,
-        "total_stars": 19822
+        "total_stars": 19825
       },
       "source_metadata": {
         "repo": "ahmedkhaleel2004/gitdiagram",
@@ -1037,7 +1037,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -1045,7 +1045,7 @@
       ],
       "metrics": {
         "stars_today": 186,
-        "total_stars": 159008
+        "total_stars": 159009
       },
       "source_metadata": {
         "repo": "anthropics/claude-code",
@@ -1083,7 +1083,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -1091,7 +1091,7 @@
       ],
       "metrics": {
         "stars_today": 144,
-        "total_stars": 4395
+        "total_stars": 4398
       },
       "source_metadata": {
         "repo": "ArnasDon/wacrm",
@@ -1129,7 +1129,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "github",
         "trending",
@@ -1216,7 +1216,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T21:20:21Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "hwchase17"
@@ -1258,14 +1258,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
       "published_at": "2026-12-11T21:13:25Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "simonw"
       ],
       "metrics": {
         "retweet_count": 8,
-        "like_count": 124
+        "like_count": 126
       },
       "source_metadata": {
         "tweet_id": "2131497608992678109",
@@ -1341,7 +1341,7 @@
       "avatar": null,
       "published_at": "2026-12-11T19:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "openai-news"
@@ -1379,14 +1379,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T18:44:40Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
         "retweet_count": 0,
-        "like_count": 76
+        "like_count": 78
       },
       "source_metadata": {
         "tweet_id": "2131460172417843521",
@@ -1421,14 +1421,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T18:44:23Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
         "retweet_count": 5,
-        "like_count": 57
+        "like_count": 59
       },
       "source_metadata": {
         "tweet_id": "2131460101127201177",
@@ -1463,14 +1463,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg",
       "published_at": "2026-12-11T16:46:58Z",
       "first_seen_at": "2026-12-11T22:46:46Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "karpathy"
       ],
       "metrics": {
         "retweet_count": 199,
-        "like_count": 1157
+        "like_count": 0
       },
       "source_metadata": {
         "tweet_id": "2131430554851811792",
@@ -1546,14 +1546,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
       "published_at": "2026-12-11T15:03:55Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "rasbt"
       ],
       "metrics": {
-        "retweet_count": 39,
-        "like_count": 445
+        "retweet_count": 41,
+        "like_count": 448
       },
       "source_metadata": {
         "tweet_id": "2131404621071413378",
@@ -1588,7 +1588,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T15:02:32Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "hwchase17"
@@ -1630,7 +1630,7 @@
       "avatar": null,
       "published_at": "2026-12-11T14:59:34Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -1750,14 +1750,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
       "published_at": "2026-12-11T13:35:02Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "soumithchintala"
       ],
       "metrics": {
         "retweet_count": 434,
-        "like_count": 3286
+        "like_count": 3293
       },
       "source_metadata": {
         "tweet_id": "2131382249505632315",
@@ -1792,7 +1792,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T13:29:22Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "hwchase17"
@@ -1805,6 +1805,48 @@
         "tweet_id": "2131380823467442212",
         "handle": "hwchase17",
         "raw_created_at": "Fri Dec 11 13:29:22 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131379384544342266",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2131379384544342266",
+      "title": {
+        "original": "no! smaller teams still found quality of outputs to be the main issue. mid market and abov...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "no! smaller teams still found quality of outputs to be the main issue. mid market and above found security https://t.co/W4DKFxGfGG",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:1ab0d2cb4f8785bb"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-11T13:23:39Z",
+      "first_seen_at": "2026-12-11T23:39:08Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 5,
+        "like_count": 42
+      },
+      "source_metadata": {
+        "tweet_id": "2131379384544342266",
+        "handle": "hwchase17",
+        "raw_created_at": "Fri Dec 11 13:23:39 +0000 2026"
       }
     },
     {
@@ -1916,7 +1958,7 @@
       "avatar": null,
       "published_at": "2026-12-11T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "openai-news"
@@ -1996,14 +2038,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
       "published_at": "2026-12-10T23:09:12Z",
       "first_seen_at": "2026-12-11T22:46:46Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "AndrewYNg"
       ],
       "metrics": {
-        "retweet_count": 609,
-        "like_count": 5623
+        "retweet_count": 610,
+        "like_count": 5627
       },
       "source_metadata": {
         "tweet_id": "2131164355777700156",
@@ -2038,7 +2080,7 @@
       "avatar": null,
       "published_at": "2026-12-10T21:51:50Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "latent-space"
@@ -2202,7 +2244,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
       "published_at": "2026-12-10T19:15:19Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "bcherny"
@@ -2286,7 +2328,7 @@
       "avatar": null,
       "published_at": "2026-12-10T17:06:40Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -2324,7 +2366,7 @@
       "avatar": null,
       "published_at": "2026-12-10T15:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "openai-news"
@@ -2446,7 +2488,7 @@
       "avatar": null,
       "published_at": "2026-12-10T14:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "latent-space"
@@ -2484,7 +2526,7 @@
       "avatar": null,
       "published_at": "2026-12-10T14:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "openai-news"
@@ -2522,7 +2564,7 @@
       "avatar": null,
       "published_at": "2026-12-10T13:59:25Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -2560,7 +2602,7 @@
       "avatar": null,
       "published_at": "2026-12-10T12:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "openai-news"
@@ -2598,7 +2640,7 @@
       "avatar": null,
       "published_at": "2026-12-10T08:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "openai-news"
@@ -2636,7 +2678,7 @@
       "avatar": null,
       "published_at": "2026-12-10T04:44:23Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "latent-space"
@@ -2720,7 +2762,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-10T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -2763,7 +2805,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-10T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -2806,7 +2848,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-10T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -2849,7 +2891,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-10T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -2892,7 +2934,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-10T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -2935,7 +2977,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-10T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -2978,7 +3020,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-10T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3394,7 +3436,7 @@
       "avatar": null,
       "published_at": "2026-12-09T12:07:44Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "latent-space"
@@ -3436,7 +3478,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-09T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3478,7 +3520,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-09T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3521,7 +3563,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-09T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3602,7 +3644,7 @@
       "avatar": null,
       "published_at": "2026-12-08T16:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "latent-space"
@@ -3640,7 +3682,7 @@
       "avatar": null,
       "published_at": "2026-12-08T15:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "latent-space"
@@ -3678,7 +3720,7 @@
       "avatar": null,
       "published_at": "2026-12-08T14:20:38Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -3720,7 +3762,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-08T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3763,7 +3805,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-08T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -4057,7 +4099,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-05T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -4100,7 +4142,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-05T00:00:00Z",
       "first_seen_at": "2026-12-11T23:13:33Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -4139,7 +4181,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
       "published_at": "2026-12-04T22:05:23Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "chipro"
@@ -4642,7 +4684,7 @@
       "avatar": null,
       "published_at": "2026-12-01T17:01:46Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -4680,7 +4722,7 @@
       "avatar": null,
       "published_at": "2026-12-01T16:58:29Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -5017,7 +5059,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-11-28T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "paper",
         "huggingface"
@@ -5267,7 +5309,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
       "published_at": "2026-11-24T16:29:41Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:39:08Z",
       "tags": [
         "x",
         "DrJimFan"
@@ -6065,7 +6107,7 @@
       "avatar": null,
       "published_at": "2026-11-15T12:10:37Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -6398,7 +6440,7 @@
       "avatar": null,
       "published_at": "2026-10-24T11:14:32Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -6520,7 +6562,7 @@
       "avatar": null,
       "published_at": "2026-09-29T10:50:25Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -6768,7 +6810,7 @@
       "avatar": null,
       "published_at": "2026-09-09T11:14:25Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -6806,7 +6848,7 @@
       "avatar": null,
       "published_at": "2026-08-22T11:11:39Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -6844,7 +6886,7 @@
       "avatar": null,
       "published_at": "2026-08-15T11:54:24Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -6882,7 +6924,7 @@
       "avatar": null,
       "published_at": "2026-07-04T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -6920,7 +6962,7 @@
       "avatar": null,
       "published_at": "2026-06-24T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -6958,7 +7000,7 @@
       "avatar": null,
       "published_at": "2025-05-01T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -6996,7 +7038,7 @@
       "avatar": null,
       "published_at": "2024-11-28T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -7034,7 +7076,7 @@
       "avatar": null,
       "published_at": "2024-07-07T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -7072,7 +7114,7 @@
       "avatar": null,
       "published_at": "2024-04-12T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-11T23:13:33Z",
+      "last_seen_at": "2026-12-11T23:39:02Z",
       "tags": [
         "article",
         "lilian-weng"

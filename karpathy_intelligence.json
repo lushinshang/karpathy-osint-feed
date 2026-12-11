@@ -7,8 +7,8 @@
     "created_at": "Fri Dec 11 23:24:25 +0000 2026",
     "text": "I'm deeply disappointed by every SF billionaire who fails to rebuild the Sutro Baths, so I guess this will have to do for the moment",
     "url": "https://x.com/simonw/status/2131530575043493916",
-    "retweet_count": 0,
-    "like_count": 21
+    "retweet_count": 1,
+    "like_count": 32
   },
   {
     "id": "2131499351608533373",
@@ -30,7 +30,7 @@
     "text": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the back foot and pedal in front of the tire when it should be behind it https://t.co/ICOcBPqTDY",
     "url": "https://x.com/simonw/status/2131497608992678109",
     "retweet_count": 8,
-    "like_count": 124
+    "like_count": 126
   },
   {
     "id": "2131460172417843521",
@@ -41,7 +41,7 @@
     "text": "never been a better time to learn how to eval your agents!",
     "url": "https://x.com/hwchase17/status/2131460172417843521",
     "retweet_count": 0,
-    "like_count": 76
+    "like_count": 78
   },
   {
     "id": "2131460101127201177",
@@ -52,7 +52,7 @@
     "text": "RT @divyasan0: What do pairwise evals, building benchmarks, and a capstone project have in common?\n\nThey’re all in the new Advanced Evals m…",
     "url": "https://x.com/hwchase17/status/2131460101127201177",
     "retweet_count": 5,
-    "like_count": 57
+    "like_count": 59
   },
   {
     "id": "2131430554851811792",
@@ -63,7 +63,7 @@
     "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
     "url": "https://x.com/karpathy/status/2131430554851811792",
     "retweet_count": 199,
-    "like_count": 1157
+    "like_count": 0
   },
   {
     "id": "2131404621071413378",
@@ -73,8 +73,8 @@
     "created_at": "Fri Dec 11 15:03:55 +0000 2026",
     "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs definitely help. \n\nHowever, in my view, this is not a new breakthrough here. We saw the same thing for Astra many months ago (also a looped architecture).\n\nAlso, it doesn’t mean that CoT is dead. This plot shows the performance of models without CoT. A looped transformer that uses CoT reasoning, in addition to the increased computation (reasoning) in latent space, can be even better.",
     "url": "https://x.com/rasbt/status/2131404621071413378",
-    "retweet_count": 39,
-    "like_count": 445
+    "retweet_count": 41,
+    "like_count": 448
   },
   {
     "id": "2131404269261934637",
@@ -96,7 +96,7 @@
     "text": "RT @jiayq: Having worked at NVIDIA and on open source, I find such statement appalling. The simple principle is: if you want better underst…",
     "url": "https://x.com/soumithchintala/status/2131382249505632315",
     "retweet_count": 434,
-    "like_count": 3286
+    "like_count": 3293
   },
   {
     "id": "2131380823467442212",
@@ -108,6 +108,17 @@
     "url": "https://x.com/hwchase17/status/2131380823467442212",
     "retweet_count": 2,
     "like_count": 20
+  },
+  {
+    "id": "2131379384544342266",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 11 13:23:39 +0000 2026",
+    "text": "no! smaller teams still found quality of outputs to be the main issue. mid market and above found security https://t.co/W4DKFxGfGG",
+    "url": "https://x.com/hwchase17/status/2131379384544342266",
+    "retweet_count": 5,
+    "like_count": 42
   },
   {
     "id": "2131174526633599465",
@@ -128,8 +139,8 @@
     "created_at": "Thu Dec 10 23:09:12 +0000 2026",
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-    "retweet_count": 609,
-    "like_count": 5623
+    "retweet_count": 610,
+    "like_count": 5627
   },
   {
     "id": "2131132902088081901",
