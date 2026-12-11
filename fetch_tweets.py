@@ -4,6 +4,7 @@ import time
 import requests
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+import feed_store
 
 APIFY_TOKEN = os.environ.get("APIFY_TOKEN")
 if not APIFY_TOKEN:
@@ -373,6 +374,11 @@ def main():
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
+
+    feed_data = feed_store.load_feed()
+    converted = [feed_store.normalize_tweet_to_feed_item(t) for t in merged]
+    merged_feed = feed_store.merge_feed_items(feed_data.get("items", []), converted)
+    feed_store.save_feed(merged_feed)
 
     post_balance = fetch_apify_balance() or pre_balance
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")

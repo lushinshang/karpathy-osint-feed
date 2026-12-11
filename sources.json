@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X 關鍵人物",
+      "adapter": "apify_x",
+      "enabled": true,
+      "config_file": "targets.json",
+      "uses_apify_budget": true
+    },
+    {
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "adapter": "hf_papers",
+      "enabled": false,
+      "endpoint": "https://huggingface.co/api/daily_papers?limit=15",
+      "uses_apify_budget": false
+    },
+    {
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "adapter": "github_trending",
+      "enabled": false,
+      "languages": ["python", "rust", "typescript"],
+      "uses_apify_budget": false
+    },
+    {
+      "source_id": "rss-blogs",
+      "source_type": "article",
+      "source_name": "電子報與官方部落格",
+      "adapter": "rss",
+      "enabled": false,
+      "feeds": [
+        { "id": "latent-space", "name": "Latent Space", "url": "https://www.latent.space/feed" },
+        { "id": "ahead-of-ai", "name": "Ahead of AI", "url": "https://magazine.sebastianraschka.com/feed" },
+        { "id": "lilian-weng", "name": "Lilian Weng's Log", "url": "https://lilianweng.github.io/index.xml" },
+        { "id": "deepmind-blog", "name": "Google DeepMind Blog", "url": "https://deepmind.google/blog/rss.xml" },
+        { "id": "openai-news", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml" }
+      ],
+      "uses_apify_budget": false
+    },
+    {
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit AI 社群",
+      "adapter": "apify_reddit",
+      "enabled": false,
+      "subreddits": ["LocalLLaMA", "MachineLearning"],
+      "max_posts_per_sub": 5,
+      "uses_apify_budget": true
+    }
+  ]
+}
