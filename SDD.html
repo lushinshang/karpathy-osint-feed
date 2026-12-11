@@ -250,7 +250,7 @@
 <script>
     const SDD_INFO = {
         targets: "<strong>1. 讀取追蹤名單：</strong><code>load_targets()</code> 支援帳號字串或完整 X URL；<code>get_latest_date_for_handle()</code> 個別算出每位作者在本地 JSON 裡的最新發文日期（<code>YYYY-MM-DD</code>），新加入的作者則不設限從最新開始抓。",
-        apify: "<strong>2. Apify 輪詢抓取：</strong>POST 至 <code>apidojo~tweet-scraper</code>，查詢帶入 <code>-filter:replies</code> 在源頭省下 70% 回覆費用；每 5 秒查一次狀態直到 <code>SUCCEEDED</code>，並記下該次 <code>usageTotalUsd</code>。",
+        apify: "<strong>2. Apify 輪詢抓取：</strong>POST 至 <code>kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest</code>（及每日一次 <code>apify~reddit-scraper</code>），查詢帶入 <code>-filter:replies</code> 與 <code>since:</code>；每 3 秒查一次狀態直到 <code>SUCCEEDED</code>，並記下該次 <code>usageTotalUsd</code>。",
         merge: "<strong>3. ID 去重合併排序：</strong>以推文 <code>id</code> 作為 Dictionary Key 合併新舊資料（同步更新最新的愛心/轉推數），依 <code>created_at</code> 由新到舊排序寫回 <code>karpathy_intelligence.json</code>。",
         limits: "<strong>4. 查詢帳號餘額：</strong>呼叫 <code>GET /v2/users/me/limits</code> 取得本月真實已用額度、剩餘 USD 與週期結束日，寫入 <code>status.json</code> 隨同提交。",
         cap: "<strong>上限提醒：</strong>若增量抓取回傳筆數 <code>&gt;= 10</code>，表示撞到免費方案單次 10 則天花板，自動將警告寫入 Actions Summary 與 <code>status.json</code>。",
