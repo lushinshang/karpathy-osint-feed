@@ -133,7 +133,7 @@ def normalize_reddit_item(raw, now_iso):
     return {
         "id": f"reddit:{pid}",
         "source_id": "reddit-ai",
-        "source_type": "post",
+        "source_type": "community",
         "source_name": f"Reddit r/{sub}",
         "canonical_url": url,
         "title": {"original": title, "original_lang": "en", "zh_tw": None},
@@ -166,6 +166,7 @@ def update_status_reddit(reddit_status, run_cost, post_balance, total_items):
     sources["reddit-ai"] = reddit_status
     st["sources"] = sources
     st["total_feed_items"] = total_items
+    st["updated_at"] = feed_store.utc_now_iso()
     st["this_run_usd"] = round(float(st.get("this_run_usd") or 0.0) + run_cost, 4)
     if post_balance:
         st["balance"] = post_balance

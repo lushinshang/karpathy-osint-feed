@@ -1109,7 +1109,7 @@
     {
       "id": "reddit:1yin14v",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/LocalLLaMA",
       "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/",
       "title": {
@@ -1150,7 +1150,7 @@
     {
       "id": "reddit:1yik39x",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/LocalLLaMA",
       "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yik39x/ukisai_swift_qwen_4_35ba3b_54_thinking_tokens_25x/",
       "title": {
@@ -1271,7 +1271,7 @@
     {
       "id": "reddit:1yiem98",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/MachineLearning",
       "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yiem98/residual_assembly_turingcomplete_weight_space/",
       "title": {
@@ -1350,7 +1350,7 @@
     {
       "id": "reddit:1yide9i",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/LocalLLaMA",
       "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource/",
       "title": {
@@ -1391,7 +1391,7 @@
     {
       "id": "reddit:1yicvym",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/MachineLearning",
       "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yicvym/i_finetuned_my_fromscratch_210m_texttoimage_model/",
       "title": {
@@ -1432,7 +1432,7 @@
     {
       "id": "reddit:1yi9qw5",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/LocalLLaMA",
       "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yi9qw5/save_it/",
       "title": {
@@ -1473,7 +1473,7 @@
     {
       "id": "reddit:1yhzheb",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/MachineLearning",
       "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yhzheb/is_weight_space_programming_actually_useful_in/",
       "title": {
@@ -2237,7 +2237,7 @@
     {
       "id": "reddit:1ygs31b",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/LocalLLaMA",
       "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b/biweekly_megathread_project_showcase/",
       "title": {
@@ -2644,7 +2644,7 @@
     {
       "id": "reddit:1yfet3a",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/MachineLearning",
       "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yfet3a/meta_d_moderation_feedback_wanted_spamdetection/",
       "title": {
@@ -2770,7 +2770,7 @@
     {
       "id": "reddit:1yanmku",
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit r/MachineLearning",
       "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yanmku/d_selfpromotion_thread/",
       "title": {

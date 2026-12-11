@@ -45,7 +45,7 @@
     },
     {
       "source_id": "reddit-ai",
-      "source_type": "post",
+      "source_type": "community",
       "source_name": "Reddit AI 社群",
       "adapter": "apify_reddit",
       "enabled": true,
