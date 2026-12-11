@@ -10,7 +10,8 @@ APIFY_TOKEN = os.environ.get("APIFY_TOKEN")
 SOURCES_FILE = "sources.json"
 TARGETS_FILE = "targets.json"
 OUTPUT_FILE = "karpathy_intelligence.json"
-FREE_TIER_CAP = 10
+X_ACTOR_ID = "kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest"
+FREE_TIER_CAP = 50
 DAILY_BUDGET_USD = 0.16
 MAX_POLL_SECONDS = 180
 
@@ -177,19 +178,24 @@ def evaluate_rollover_budget(balance):
     }
 
 
-def fetch_for_handles(handles, start_date=None):
-    query = "(" + " OR ".join(f"from:{h}" for h in handles) + ") -filter:replies"
-    print(f"🚀 準備單次合併抓取 {len(handles)} 位 X 領袖（start={start_date or '不限'}）...")
-    run_url = f"https://api.apify.com/v2/acts/apidojo~tweet-scraper/runs?token={APIFY_TOKEN}"
+def fetch_for_handles(handles, per_handle_dates):
+    search_terms = []
+    for h in handles:
+        sd = per_handle_dates.get(h)
+        term = f"from:{h} -filter:replies"
+        if sd:
+            term += f" since:{sd}"
+        search_terms.append(term)
+
+    print(f"🚀 準備使用 kaitoeasyapi 單次抓取 {len(handles)} 位 X 領袖...")
+    run_url = f"https://api.apify.com/v2/acts/{X_ACTOR_ID}/runs?token={APIFY_TOKEN}"
 
     payload = {
-        "searchTerms": [query],
-        "maxItems": 50,
-        "sort": "Latest",
-        "tweetLanguage": "en",
+        "searchTerms": search_terms,
+        "maxItems": 45,
+        "queryType": "Latest",
+        "lang": "en",
     }
-    if start_date:
-        payload["start"] = start_date
 
     try:
         response = requests.post(run_url, json=payload, timeout=30)
@@ -329,16 +335,15 @@ def main():
             "state": "skipped_budget",
         })
     else:
-        per_handle_dates = [get_latest_date_for_handle(existing_by_id, h) for h in targets]
-        start_date = min((d for d in per_handle_dates if d), default=None) if all(per_handle_dates) else None
-        raw_tweets, run_cost, run_state = fetch_for_handles(targets, start_date=start_date)
+        per_handle_dates = {h: get_latest_date_for_handle(existing_by_id, h) for h in targets}
+        raw_tweets, run_cost, run_state = fetch_for_handles(targets, per_handle_dates)
         total_run_cost += run_cost
 
         if run_state != "succeeded":
             warnings.append(f"X 合併抓取異常 ({run_state})")
             runs_report.append({
                 "handle": "all_targets",
-                "start_date": start_date,
+                "start_date": None,
                 "fetched": 0,
                 "added": 0,
                 "cost_usd": round(run_cost, 4),
@@ -348,8 +353,8 @@ def main():
         else:
             any_succeeded = len(raw_tweets) > 0
             hit_cap = len(raw_tweets) >= FREE_TIER_CAP
-            if hit_cap and start_date:
-                msg = f"X 合併查詢抓滿 {len(raw_tweets)} 則上限（start={start_date}），可能截斷"
+            if hit_cap:
+                msg = f"X 合併查詢抓滿 {len(raw_tweets)} 則上限，可能截斷"
                 print(f"⚠️ 警告：{msg}")
                 warnings.append(msg)
 
@@ -364,11 +369,17 @@ def main():
                     added_count += 1
 
                 author_obj = tweet.get("author") or {}
-                author_handle = author_obj.get("userName") or "karpathy"
+                author_handle = (
+                    author_obj.get("userName")
+                    or author_obj.get("username")
+                    or author_obj.get("screen_name")
+                    or "karpathy"
+                )
                 meta = DEFAULT_META.get(author_handle.lower(), {})
                 author_name = author_obj.get("name") or meta.get("author", author_handle)
                 avatar_url = (
                     author_obj.get("profilePicture")
+                    or author_obj.get("avatar")
                     or meta.get("avatar")
                     or f"https://unavatar.io/x/{author_handle}"
                 )
@@ -388,7 +399,7 @@ def main():
 
             runs_report.append({
                 "handle": f"combined({len(targets)})",
-                "start_date": start_date,
+                "start_date": "per-handle",
                 "fetched": len(raw_tweets),
                 "added": added_count,
                 "cost_usd": round(run_cost, 4),

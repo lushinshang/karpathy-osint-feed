@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T23:23:45Z",
-  "last_success_at": "2026-12-11 23:14:45 UTC",
-  "total_tweets": 14,
-  "this_run_usd": 0.0224,
+  "updated_at": "2026-12-11T23:28:34Z",
+  "last_success_at": "2026-12-11T23:28:34Z",
+  "total_tweets": 62,
+  "this_run_usd": 0.0294,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.1218,
-    "monthly_remaining_usd": 4.8782,
+    "monthly_used_usd": 0.1265,
+    "monthly_remaining_usd": 4.8735,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
@@ -14,20 +14,22 @@
     "allowed": true,
     "elapsed_days": 1,
     "allowed_cumulative_usd": 0.16,
-    "reason": "第 1 天累積上限 $0.1600，已用 $0.1218，放行"
+    "reason": "第 1 天累積上限 $0.1600，已用 $0.1265，放行"
   },
   "runs": [
     {
       "handle": "combined(9)",
-      "start_date": null,
-      "fetched": 0,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": false,
+      "start_date": "per-handle",
+      "fetched": 50,
+      "added": 48,
+      "cost_usd": 0.007,
+      "hit_cap": true,
       "state": "succeeded"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "X 合併查詢抓滿 50 則上限，可能截斷"
+  ],
   "sources": {
     "reddit-ai": {
       "state": "succeeded",
@@ -36,13 +38,14 @@
       "last_success_at": "2026-12-11T23:15:28Z"
     },
     "x-leaders": {
-      "state": "failed",
-      "fetched": 0,
-      "added": 0,
-      "cost_usd": 0.0,
-      "last_attempt_at": "2026-12-11T23:23:45Z"
+      "state": "succeeded",
+      "fetched": 50,
+      "added": 48,
+      "cost_usd": 0.007,
+      "last_attempt_at": "2026-12-11T23:28:34Z",
+      "last_success_at": "2026-12-11T23:28:34Z"
     }
   },
-  "total_feed_items": 94,
+  "total_feed_items": 142,
   "schema_version": "1.0"
 }

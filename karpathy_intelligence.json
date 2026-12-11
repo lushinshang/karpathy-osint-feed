@@ -1,5 +1,38 @@
 [
   {
+    "id": "2131499351608533373",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 11 21:20:21 +0000 2026",
+    "text": "RT @LiamBush20: Langsmith engine will do all of this for you and will show you the tested pr in slack\n\nhttps://t.co/yr2iu5TwnT",
+    "url": "https://x.com/hwchase17/status/2131499351608533373",
+    "retweet_count": 4,
+    "like_count": 6
+  },
+  {
+    "id": "2131460172417843521",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 11 18:44:40 +0000 2026",
+    "text": "never been a better time to learn how to eval your agents!",
+    "url": "https://x.com/hwchase17/status/2131460172417843521",
+    "retweet_count": 0,
+    "like_count": 76
+  },
+  {
+    "id": "2131460101127201177",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 11 18:44:23 +0000 2026",
+    "text": "RT @divyasan0: What do pairwise evals, building benchmarks, and a capstone project have in common?\n\nThey’re all in the new Advanced Evals m…",
+    "url": "https://x.com/hwchase17/status/2131460101127201177",
+    "retweet_count": 5,
+    "like_count": 57
+  },
+  {
     "id": "2131430554851811792",
     "handle": "karpathy",
     "author": "Andrej Karpathy",
@@ -8,7 +41,18 @@
     "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
     "url": "https://x.com/karpathy/status/2131430554851811792",
     "retweet_count": 199,
-    "like_count": 0
+    "like_count": 1153
+  },
+  {
+    "id": "2131404621071413378",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Fri Dec 11 15:03:55 +0000 2026",
+    "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs definitely help. \n\nHowever, in my view, this is not a new breakthrough here. We saw the same thing for Astra many months ago (also a looped architecture).\n\nAlso, it doesn’t mean that CoT is dead. This plot shows the performance of models without CoT. A looped transformer that uses CoT reasoning, in addition to the increased computation (reasoning) in latent space, can be even better.",
+    "url": "https://x.com/rasbt/status/2131404621071413378",
+    "retweet_count": 39,
+    "like_count": 444
   },
   {
     "id": "2131164355777700156",
@@ -18,8 +62,74 @@
     "created_at": "Thu Dec 10 23:09:12 +0000 2026",
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-    "retweet_count": 607,
-    "like_count": 5605
+    "retweet_count": 609,
+    "like_count": 5619
+  },
+  {
+    "id": "2131031386173661613",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Dec 10 14:20:49 +0000 2026",
+    "text": "I spent a whole year on the Reasoning From Scratch book (built around Qwen), and it was a ton of work.\n\nHuge fan of Olmo and the Allen AI team; please just don't make me rewrite the whole thing...\n\nOn a serious note, huge thanks to @ClementDelangue, @Thom_Wolf, and the Hugging Face team for all the great work on the Model Hub ecosystem and fighting to keep open-weight access easy and seamless.",
+    "url": "https://x.com/rasbt/status/2131031386173661613",
+    "retweet_count": 22,
+    "like_count": 424
+  },
+  {
+    "id": "2130739687555739946",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Dec 09 19:01:43 +0000 2026",
+    "text": "RT @yajat_ai: I think learning to code is still important, maybe even more than before.\n\nAI can write the code, but understanding how thing…",
+    "url": "https://x.com/rasbt/status/2130739687555739946",
+    "retweet_count": 1,
+    "like_count": 26
+  },
+  {
+    "id": "2130723116418818238",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Dec 09 17:55:52 +0000 2026",
+    "text": "Is it still worthwhile to learn how to code even though the agent can/will write it? \n\nI still believe you will get more out of the agent if you understand both the tool and the subject matter. So, I suggest a two-pronged approach:\n\n1. Understand code & fundamentals to ask the right questions, develop taste, and nudge the agent in the right direction.\n\n2. Understand how to develop with agents. This is important for automating the tedious parts, moving faster, and not getting left behind.",
+    "url": "https://x.com/rasbt/status/2130723116418818238",
+    "retweet_count": 91,
+    "like_count": 1089
+  },
+  {
+    "id": "2130696766928584803",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Dec 09 16:11:10 +0000 2026",
+    "text": "RT @ilovebatteries: chart of the day",
+    "url": "https://x.com/rasbt/status/2130696766928584803",
+    "retweet_count": 6,
+    "like_count": 75
+  },
+  {
+    "id": "2130668790702825665",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Dec 09 14:20:00 +0000 2026",
+    "text": "OpenAI recently proposed pre-training loss as a proxy for LLM progress. So I plotted it against the Artificial Analysis Progress Index to get a glimpse of the post-training contributions.\n\n(Axes rescaled so the slopes for GPT-3.5 -> GPT-4 match.)\n\nFrom GPT-4o to GPT-5.2, base loss barely moves (\"relative\"), but benchmark scores shoot up. We can call that the reasoning + RLVR era.\n\nPre-training still matters for the overall slope, though, and base loss is improving again lately.",
+    "url": "https://x.com/rasbt/status/2130668790702825665",
+    "retweet_count": 77,
+    "like_count": 843
+  },
+  {
+    "id": "2130349240996237796",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Dec 08 17:10:13 +0000 2026",
+    "text": "How LLMs build on each other XXL update. \nAdded a bunch of things including some of the newest models (Amazon Ergo, Qwen 4) https://t.co/hkaoTUG1C5",
+    "url": "https://x.com/rasbt/status/2130349240996237796",
+    "retweet_count": 105,
+    "like_count": 685
   },
   {
     "id": "2130005290460541181",
@@ -33,6 +143,149 @@
     "like_count": 5512
   },
   {
+    "id": "2129938446605328389",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Mon Dec 07 13:57:52 +0000 2026",
+    "text": "So, a leading AI company believes its products aren't safe and calls for a pause.\n\nBut since others aren't pausing, they don't want to pause now either.\n\nThis means they want to develop and release products they think aren't safe?",
+    "url": "https://x.com/rasbt/status/2129938446605328389",
+    "retweet_count": 77,
+    "like_count": 1001
+  },
+  {
+    "id": "2129630532548046985",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sun Dec 06 17:34:20 +0000 2026",
+    "text": "RT @dakshprajapat05: Bookmark this if you’re learning how LLMs actually work.\n\n@rasbt made a site where you can compare Qwen4 and Amazon Er…",
+    "url": "https://x.com/rasbt/status/2129630532548046985",
+    "retweet_count": 6,
+    "like_count": 75
+  },
+  {
+    "id": "2129294009923174659",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sat Dec 05 19:17:06 +0000 2026",
+    "text": "Hoping an open model that helps everyone actually apply the fixes comes sooner rather than later :)",
+    "url": "https://x.com/rasbt/status/2129294009923174659",
+    "retweet_count": 14,
+    "like_count": 239
+  },
+  {
+    "id": "2129235544391434373",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sat Dec 05 15:24:47 +0000 2026",
+    "text": "Same here: last week I \"complained\" that Antigravity had no \"Fork chat\" feature. Et voilà 👌\n\nThe Google team is really on top of things these days! 🔥 https://t.co/tKEOoJlRtp",
+    "url": "https://x.com/rasbt/status/2129235544391434373",
+    "retweet_count": 13,
+    "like_count": 494
+  },
+  {
+    "id": "2128877203689521377",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Fri Dec 04 15:40:52 +0000 2026",
+    "text": "Good morning, Qwen4! What a week!\n\nLike Qwen3.6-35B-A3B, Qwen4 uses Gated DeltaNet in 30 of its 40 layers. In the other 10, Qwen4 moved from full gated attention to Qwen Sparse Attention (QSA). \n\nSure, Qwen3.8-Flash-Next used this architecture design previously, but Qwen4 now brings that more experimental design to a nice, compact 35B model (down from 125B in Flash-Next).\n\nBtw the 35B may be a bit misleading as it uses a 20B n-gram table and you get about 55B for the core and embeddings.\n\nI just ran Qwen4 and the good old dense Qwen3.8-27B on my DGX Spark using llama.cpp for some comparisons (8K context, and 4-bit Q4_K_M weights):\n\n- Qwen4 generated about 55 tokens/s versus 11.5 for Qwen3.8-27B. That’s 4.8x as fast.\n- It processed prompts 2.5x as fast.\n- Peak RAM was 32.5 GB for Qwen4 and 20.2 GB for Qwen3.8-27B.\n\nQwen4-35B-A3B has only been out a day, but it might be my next daily driver when it comes to local models on the DGX Spark.",
+    "url": "https://x.com/rasbt/status/2128877203689521377",
+    "retweet_count": 105,
+    "like_count": 1236
+  },
+  {
+    "id": "2128511153374482839",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Dec 03 15:26:19 +0000 2026",
+    "text": "How far behind the frontier are open-weight models? Some numbers to make things concrete. https://t.co/n2JX68ab3o",
+    "url": "https://x.com/rasbt/status/2128511153374482839",
+    "retweet_count": 122,
+    "like_count": 979
+  },
+  {
+    "id": "2128484118480495078",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Dec 03 13:38:53 +0000 2026",
+    "text": "For some short-term stress relief: the best open-weight models are still roughly 6 months behind the frontier in terms of general capabilities.\n\nSo if one of the big labs made a major cryptographic discovery and handles it responsibly, this gap could buy us some additional time to migrate before similar capabilities become widely available.\n\nPlus, a practical attack may still require serious compute and $$$.\n\nMy guess is that this is more a matter of accelerating the migration away from RSA (~2029 to ~2027) than \"it's game over\" today.\n\n(Disclaimer: just trying to read the room here, not a security expert.)",
+    "url": "https://x.com/rasbt/status/2128484118480495078",
+    "retweet_count": 13,
+    "like_count": 251
+  },
+  {
+    "id": "2128472828781498852",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Dec 03 12:54:02 +0000 2026",
+    "text": "Behold the power of vagueposting https://t.co/1tVl5Ns2AM",
+    "url": "https://x.com/rasbt/status/2128472828781498852",
+    "retweet_count": 813,
+    "like_count": 14902
+  },
+  {
+    "id": "2128356573470744704",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Dec 03 05:12:04 +0000 2026",
+    "text": "RT @sudalairajkumar: 138 LLM architectures. One gallery.\n\nFrom GPT-2 to Amazon's Ergo 1.1T, @rasbt's LLM Architecture Gallery lets you expl…",
+    "url": "https://x.com/rasbt/status/2128356573470744704",
+    "retweet_count": 37,
+    "like_count": 221
+  },
+  {
+    "id": "2128314083158249737",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Dec 03 02:23:14 +0000 2026",
+    "text": "Mark my words: Lean will overtake Python by 2030 :D (By LLMs, for LLMs.)",
+    "url": "https://x.com/rasbt/status/2128314083158249737",
+    "retweet_count": 181,
+    "like_count": 2057
+  },
+  {
+    "id": "2128252093400236223",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Dec 02 22:16:54 +0000 2026",
+    "text": "The one issue I have with RSI discussion is that it assumes once someone reached RSI, it's game over for the other labs.\n\nBut RSI doesn't automatically mean faster progress and better models. RSI only helps if it beats today's AI-assisted human engineers. And even then, you are likely bottlenecked by compute. That is, you can only run so many experiments in parallel.\n\nIn other words, a lab without RSI but with more compute and strong engineers could still catch up to (or even outpace) an RSI lab with less compute.",
+    "url": "https://x.com/rasbt/status/2128252093400236223",
+    "retweet_count": 30,
+    "like_count": 391
+  },
+  {
+    "id": "2128143357298004429",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Dec 02 15:04:50 +0000 2026",
+    "text": "People are comparing Amazon Ergo 1.1T with Kimi K3.1 Pro, which ranks slightly ahead on the Artificial Intelligence Index. \n\nBut to be fair, Kimi K3.1 Pro is also more than 2x bigger. https://t.co/RgcYh6uZJD",
+    "url": "https://x.com/rasbt/status/2128143357298004429",
+    "retweet_count": 36,
+    "like_count": 539
+  },
+  {
+    "id": "2127904666168246741",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Dec 01 23:16:21 +0000 2026",
+    "text": "Monday: essays on pacing the frontier. 🐢\nTuesday: a frontier open-weight model drops. 🚀\nWhat a week 🤯 https://t.co/A51Z65HKb9",
+    "url": "https://x.com/rasbt/status/2127904666168246741",
+    "retweet_count": 114,
+    "like_count": 1200
+  },
+  {
     "id": "2127895067151225017",
     "handle": "AndrewYNg",
     "author": "Andrew Ng",
@@ -42,6 +295,28 @@
     "url": "https://x.com/AndrewYNg/status/2127895067151225017",
     "retweet_count": 202,
     "like_count": 4519
+  },
+  {
+    "id": "2127808898597900493",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Dec 01 16:55:48 +0000 2026",
+    "text": "Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026.\n\nArchitecture-wise, it's a nice data point for the hybrid trend:\n\n- 4 Gated DeltaNet layers per full-attention layer (up from 3:1 in Olmo Hybrid)\n- No positional encodings at all, since the recurrent layers already process tokens in order\n- So extending the context to 64k needs no RoPE rescaling; the architecture stays the same across all training stages\n\nSmall enough to run real pretraining and RL experiments on modest hardware. We need more of this.",
+    "url": "https://x.com/rasbt/status/2127808898597900493",
+    "retweet_count": 130,
+    "like_count": 1255
+  },
+  {
+    "id": "2127554452055830864",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Dec 01 00:04:44 +0000 2026",
+    "text": "Anthropic has benefited enormously from publicly available research: the Transformer, scaling laws, and many training and post-training advances.\n\nSo the \"strong security to protect model weights and algorithmic secrets and crack down on distillation\" part of \"We Must Pace the Frontier, Part 2\" sounds a bit like pulling up the ladder.\n\nAnd a lot of that open research comes from Chinese labs, too:",
+    "url": "https://x.com/rasbt/status/2127554452055830864",
+    "retweet_count": 617,
+    "like_count": 4794
   },
   {
     "id": "2127439959070277764",
@@ -55,6 +330,61 @@
     "like_count": 0
   },
   {
+    "id": "2127410178278522968",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Mon Nov 30 14:31:26 +0000 2026",
+    "text": "Wow, Antigravity feels like a straight-up ChatGPT/Codex clone.\n\nBut hey, that's a good thing. Familiar = convenient :)",
+    "url": "https://x.com/rasbt/status/2127410178278522968",
+    "retweet_count": 9,
+    "like_count": 653
+  },
+  {
+    "id": "2127049189939204410",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sun Nov 29 14:37:00 +0000 2026",
+    "text": "SLOP = Ships Lots Of Products",
+    "url": "https://x.com/rasbt/status/2127049189939204410",
+    "retweet_count": 33,
+    "like_count": 421
+  },
+  {
+    "id": "2126816593988731070",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sat Nov 28 23:12:45 +0000 2026",
+    "text": "Whoa. Didn't have Google promoting distillation on my 2026 bingo card.\n\nIf you want a hands-on intro to distillation with working code examples, here's a good place to start:\n\nhttps://t.co/bPRyIU697f https://t.co/jQGTEm1S0S",
+    "url": "https://x.com/rasbt/status/2126816593988731070",
+    "retweet_count": 329,
+    "like_count": 3152
+  },
+  {
+    "id": "2126338532499247159",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Fri Nov 27 15:33:06 +0000 2026",
+    "text": "RT @ysinjab: I really enjoyed reading this book by @rasbt. Great hands-on explanations of how reasoning models work, from inference time sc…",
+    "url": "https://x.com/rasbt/status/2126338532499247159",
+    "retweet_count": 6,
+    "like_count": 89
+  },
+  {
+    "id": "2125955986863087956",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Nov 26 14:13:00 +0000 2026",
+    "text": "Just wanted to say Happy Thanksgiving! 🦃\n\nI'll be back in December with some cool LLM-related analyses in the pipeline. \n\nIn the meantime, you know where to find my blog if you have some time for reading! https://t.co/h7LN08eIPC",
+    "url": "https://x.com/rasbt/status/2125955986863087956",
+    "retweet_count": 41,
+    "like_count": 703
+  },
+  {
     "id": "2125779541952246039",
     "created_at": "Thu Nov 26 02:31:52 +0000 2026",
     "text": "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :)\n\n- 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA, CDC...\n- Real elevation, land cover, GDP, jobs, power plants, mines, ports, airports, bases, parks, universities, freight flows, disasters; all reconciled onto one 25 km hex grid.\n- The data is converted into Civilization language, e.g. Gold yield is GDP. A city's districts are its real industry specializations: San Jose gets a Campus, Detroit is \"Motor city\". Its citizens are its real workforce: 1 in 4 San Jose workers are engineers, coders or scientists, against 1 in 14 nationally. Wonders are chosen by published rules, such as national parks by visitor numbers and universities by R&D spending, etc etc.\n- 19 lenses (income, degrees, faith, disasters…), a City View for 524 metros, and nine advisors plus an Explorer. The Explorer turns any column for any of 3,100+ counties into a table and scatter plot, linked to the map.\n- Claude decided to skip a few states and territories sry\n- Built using Claude Code desktop app, Opus 5.5 on medium and turning on ultracode.\n\nIt's deployed here: https://t.co/QMhmafXMj5 and the \"?\" has the source link too. I don't exactly know where I was going with this but it's really fun to browse and play with. Possibly it can be expanded or built into a game. I only have half of my weekly Claude quote left though so someone else will have to take over :D. Claude also made a trailer:",
@@ -66,6 +396,105 @@
     "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg"
   },
   {
+    "id": "2125591837691793581",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Nov 25 14:06:00 +0000 2026",
+    "text": "Code reviews today feel like slapping gazillions of unit tests onto your colleague's code. \nBut who reviews the tests? :)",
+    "url": "https://x.com/rasbt/status/2125591837691793581",
+    "retweet_count": 11,
+    "like_count": 386
+  },
+  {
+    "id": "2125426861899755973",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Nov 25 03:10:27 +0000 2026",
+    "text": "Happy Thanksgiving to you too! 🫠 https://t.co/929tmY0j4y",
+    "url": "https://x.com/rasbt/status/2125426861899755973",
+    "retweet_count": 6,
+    "like_count": 405
+  },
+  {
+    "id": "2125249956495953973",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Nov 24 15:27:29 +0000 2026",
+    "text": "With yesterday’s GLM-5.4 release, there are 5 looped transformers in my LLM Architecture Gallery now.\n\nI see a trend :) https://t.co/reO28tzqJC",
+    "url": "https://x.com/rasbt/status/2125249956495953973",
+    "retweet_count": 297,
+    "like_count": 2965
+  },
+  {
+    "id": "2125245138641490324",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Nov 24 15:08:20 +0000 2026",
+    "text": "Whoever gets their hands on the most battle-tested enterprise code...\n\nThis is how the ChatGPT vs Claude vs Gemini vs Muse vs Grok race is going to be decided in 2027 and beyond.\n\n(And smart enterprises will play multiple fronts.) https://t.co/F9VPgyGhzK",
+    "url": "https://x.com/rasbt/status/2125245138641490324",
+    "retweet_count": 24,
+    "like_count": 477
+  },
+  {
+    "id": "2124876694830166515",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Mon Nov 23 14:44:17 +0000 2026",
+    "text": "Glad this got resolved. \n\nWhatever you think of the last two weeks, CUDA is a big part of why deep learning took off when it did.\n\nIt's been 1.5 decades since AlexNet was trained on two GTX 580 gaming GPUs in 2012. And Nvidia GPUs are still best in class.\n\nWelcome back, Jensen.",
+    "url": "https://x.com/rasbt/status/2124876694830166515",
+    "retweet_count": 16,
+    "like_count": 619
+  },
+  {
+    "id": "2124619758633173456",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sun Nov 22 21:43:18 +0000 2026",
+    "text": "Yes, pre-training wasn’t plateauing. Great chart btw.",
+    "url": "https://x.com/rasbt/status/2124619758633173456",
+    "retweet_count": 14,
+    "like_count": 513
+  },
+  {
+    "id": "2124142247285235990",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sat Nov 21 14:05:51 +0000 2026",
+    "text": "I seriously think US open-weight models wouldn't be this good without Chinese open-weight models and vice versa. \nAnd proprietary models wouldn't be this good (and cheap) without open-weight models.\n\nCompetition is a good thing. https://t.co/8HOVFHxyn9",
+    "url": "https://x.com/rasbt/status/2124142247285235990",
+    "retweet_count": 827,
+    "like_count": 5515
+  },
+  {
+    "id": "2123897364503310431",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Fri Nov 20 21:52:46 +0000 2026",
+    "text": "Benchmarks loved it. https://t.co/zUOJP9YOZS",
+    "url": "https://x.com/rasbt/status/2123897364503310431",
+    "retweet_count": 7,
+    "like_count": 102
+  },
+  {
+    "id": "2123853084216455549",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Fri Nov 20 18:56:49 +0000 2026",
+    "text": "Yeah. Also, LLMs are specifically fine-tuned to work in specific harnesses and with specific tools.\n\nI.e., the harness is part of the training setup, so the model can't really absorb it.\n\nIt’s a bit like the CPU/GPU absorbing the operating system.",
+    "url": "https://x.com/rasbt/status/2123853084216455549",
+    "retweet_count": 25,
+    "like_count": 346
+  },
+  {
     "id": "2123632769897255165",
     "handle": "AndrewYNg",
     "author": "Andrew Ng",
@@ -75,6 +504,105 @@
     "url": "https://x.com/AndrewYNg/status/2123632769897255165",
     "retweet_count": 30,
     "like_count": 572
+  },
+  {
+    "id": "2123433827234111659",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Nov 19 15:10:50 +0000 2026",
+    "text": "Whoa, great and even excessive Marin Mochi (535B-A23B) checkpoint drop (in a good way!)\n\nComes with great tech report btw with insights into why / how components were picked (for training stability and GPU throughput).\n\nShort fact sheet:\n\n1) Latent MoE with an extra RMSNorm on the latent that made latent MoE actually work (better)\n\n2) Classic 3:1 sliding-window/global gated GQA, partial RoPE (local) and NoPE (global)\n\n3) Adding short convolutions on keys, attention output, and MoE output\n\n4) Exclusive self-attention (XSA) -- I guess the end-of-the year architecture roundup this year won't be boring 😅",
+    "url": "https://x.com/rasbt/status/2123433827234111659",
+    "retweet_count": 36,
+    "like_count": 484
+  },
+  {
+    "id": "2123415801105445340",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Thu Nov 19 13:59:12 +0000 2026",
+    "text": "Shipping without the drama is an underrated skill",
+    "url": "https://x.com/rasbt/status/2123415801105445340",
+    "retweet_count": 7,
+    "like_count": 413
+  },
+  {
+    "id": "2123064851383677087",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Nov 18 14:44:39 +0000 2026",
+    "text": "Comparing new LLM releases via benchmarks is now a bit like using IQ tests for hiring decisions.\n\nSure, benchmarks are useful baselines and so on, but beyond that, I don't know how indicative they are of our individual tasks and needs. (Yes, also looking at that release yesterday)",
+    "url": "https://x.com/rasbt/status/2123064851383677087",
+    "retweet_count": 35,
+    "like_count": 551
+  },
+  {
+    "id": "2122721652433715481",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Nov 17 16:00:54 +0000 2026",
+    "text": "Could be the start of a trend in new pre-training recipes: no LR decay phase anymore. (Also seen in Kolibri.)\n\nInstead: constant LR + averaging the last N checkpoints (or a running weight average).\n\nI guess that makes it easier in practice because you don't have to commit to a total training length upfront.\n\nA little meta analysis based on those who share training details:\n\n- Classic cosine: Llama 3, OLMo 2, OLMo 3, GLM-4.5, GLM-5, Kimi K3, Phi-4\n\n- WSD (\"Warmup-Stable-Decay\"): DeepSeek V3, DeepSeek V4, DeepSeek V4.1-Flash, Kimi K2, Kimi Linear, Nemotron 3 Nano, Nemotron 3 Super, SmolLM3, MiniMax M2\n\n- No decay (constant LR plus checkpoint averaging): Kolibri-1, DatologyAI's models",
+    "url": "https://x.com/rasbt/status/2122721652433715481",
+    "retweet_count": 69,
+    "like_count": 815
+  },
+  {
+    "id": "2122336040899711282",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Mon Nov 16 14:28:37 +0000 2026",
+    "text": "The open-source LLM ecosystem could really benefit from an LLM building-block API.\n\nWe have so many LLM components across different models now. Whether you are using PyTorch or C++ and CUDA code directly, there is a major switching cost when you want to run experiments or ablation studies, say swapping GQA with MLA, dense FFNs with MoE, attention layers with Mamba2 or Gated DeltaNet, or standard residual connections with attention residuals.\n\nCurrently, it’s very messy even with LLM-assisted coding.\n\nIt could maybe be on top of PyTorch or CUDA directly, but it needs to be carefully engineered and maintained (versus quickly vibe-coded on a weekend) and efficient enough that people trust it to use in production (which is really a requirement to move beyond toy examples).\n\nMaybe some food for thought for a big, well-funded lab :)\n\n(There are some efforts that go into that direction, like torchtitan, torchtune, Megatron Core, OLMo-core, but they are not quite that level of abstraction, I'd say. \n\nAnd, as always, there’s the chicken-and-egg problem: it needs to be popular to get widely adopted, and it needs to get widely adopted to become popular.)",
+    "url": "https://x.com/rasbt/status/2122336040899711282",
+    "retweet_count": 94,
+    "like_count": 887
+  },
+  {
+    "id": "2121958665989083253",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sun Nov 15 13:29:04 +0000 2026",
+    "text": "(Finally) wrote up \"Understanding Positional Embeddings in Modern LLMs.\"\n\nA RoPE from-scratch tutorial missing from my LLM building blocks collection + what recent architectures do (NoPE, partial RoPE, hybrids).\n\nProb not the flashiest topic, but essential for understanding LLMs https://t.co/mkggue58t4",
+    "url": "https://x.com/rasbt/status/2121958665989083253",
+    "retweet_count": 248,
+    "like_count": 1984
+  },
+  {
+    "id": "2121613812990095543",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sat Nov 14 14:38:45 +0000 2026",
+    "text": "Inkling 2 Small took a while... but it's more interesting than I initially thought!\nUsing attention residuals (like Kimi K3), but without the linear-attention hybrid.\nFood for discussion for the end-of-the-year architecture trends analysis! https://t.co/2U4ctJa1yw",
+    "url": "https://x.com/rasbt/status/2121613812990095543",
+    "retweet_count": 109,
+    "like_count": 1344
+  },
+  {
+    "id": "2121397631192539435",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sat Nov 14 00:19:43 +0000 2026",
+    "text": "Seb's Law, co-signed by another Seb",
+    "url": "https://x.com/rasbt/status/2121397631192539435",
+    "retweet_count": 4,
+    "like_count": 116
+  },
+  {
+    "id": "2121320349837263230",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Fri Nov 13 19:12:38 +0000 2026",
+    "text": "Wow that escalated quickly. Was gone for a few weeks and now pretty much everyone launched their own decision model copycats:\n\n- Sep 23: Together AI, Tev1-4B\n- Sep 24: Alibaba Cloud, decision-model\n- Sep 29: Liquid AI, d1\n- Sep 30: Databricks, ai_decide\n- Oct 1: Amazon AWS, Strands Decider 2B\n- Oct 1: Cloudflare, Clef and Clef-flash (Clef-omni on Oct 9)\n- Oct 1: Perplexity, Decider (v1.3 on Nov 12)\n- Oct 6: OpenAI, Decisions API (GPT-6 Luna)\n- Oct 7: https://t.co/s8O5rwbq5z, H2O-Lightning-4B\n- Oct 7: Snowflake, Snowflake Decision\n- Oct 9: Microsoft, Microsoft-Decision-1\n- Oct 15: IBM, Granite Switch 4.1 with Decision adapter\n- Oct 21: Baseten, Mammoth-1 and Elephant-1\n- Nov 6: Salesforce, Koa Decisions\n- Nov 11: Google DeepMind, Gemini Decision 1\n\nAccording to a Vercel report, 26% of requests are now routed through decision models 📈",
+    "url": "https://x.com/rasbt/status/2121320349837263230",
+    "retweet_count": 82,
+    "like_count": 776
   },
   {
     "id": "2119114537442189652",
