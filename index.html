@@ -106,7 +106,7 @@
                 const response = await fetch('karpathy_intelligence.json?t=' + Date.now());
                 if (!response.ok) throw new Error('File not found');
                 allTweets = await response.json();
-                updateStatus('上線中 (即時資料 · ' + allTweets.length + ' 則)', 'success');
+                updateStatus('上線中 (排程快照 · ' + allTweets.length + ' 則)', 'success');
             } catch (error) {
                 console.warn('無法讀取 karpathy_intelligence.json，載入展示用 Mock 資料', error);
                 allTweets = getMockData();
@@ -118,24 +118,63 @@
             loadStatusBar();
         }
 
+        function safeHttpUrl(rawUrl, fallbackUrl) {
+            try {
+                const u = new URL(rawUrl || fallbackUrl);
+                if (u.protocol === 'https:' || u.protocol === 'http:') return u.href;
+            } catch (_) {}
+            return fallbackUrl || '#';
+        }
+
         async function loadStatusBar() {
             try {
                 const res = await fetch('status.json?t=' + Date.now());
                 if (!res.ok) return;
                 const st = await res.json();
+                quotaBar.innerHTML = '';
+
+                const leftSpan = document.createElement('span');
+                const coinIcon = document.createElement('i');
+                coinIcon.className = 'fa-solid fa-coins text-yellow-400 mr-1.5';
+                leftSpan.appendChild(coinIcon);
+                leftSpan.appendChild(document.createTextNode('本次花費 '));
+
+                const costStrong = document.createElement('strong');
+                costStrong.className = 'text-white';
+                costStrong.textContent = '$' + Number(st.this_run_usd || 0).toFixed(4);
+                leftSpan.appendChild(costStrong);
+
                 const bal = st.balance;
-                let leftHtml = `<span><i class="fa-solid fa-coins text-yellow-400 mr-1.5"></i>本次花費 <strong class="text-white">$${(st.this_run_usd || 0).toFixed(4)}</strong>`;
                 if (bal) {
-                    leftHtml += ` · 本月已用 <strong class="text-white">$${bal.monthly_used_usd.toFixed(4)}</strong> / 剩餘 <strong class="text-emerald-400">$${bal.monthly_remaining_usd.toFixed(4)}</strong>（額度 $${bal.monthly_limit_usd.toFixed(2)}，至 ${bal.cycle_end}）`;
-                }
-                leftHtml += '</span>';
+                    leftSpan.appendChild(document.createTextNode(' · 本月已用 '));
+                    const usedStrong = document.createElement('strong');
+                    usedStrong.className = 'text-white';
+                    usedStrong.textContent = '$' + Number(bal.monthly_used_usd).toFixed(4);
+                    leftSpan.appendChild(usedStrong);
 
-                let rightHtml = `<span class="text-gray-500">更新：${st.updated_at || '-'}</span>`;
+                    leftSpan.appendChild(document.createTextNode(' / 剩餘 '));
+                    const remStrong = document.createElement('strong');
+                    remStrong.className = 'text-emerald-400';
+                    remStrong.textContent = '$' + Number(bal.monthly_remaining_usd).toFixed(4);
+                    leftSpan.appendChild(remStrong);
+
+                    leftSpan.appendChild(document.createTextNode('（週期至 ' + (bal.cycle_end || '-') + '）'));
+                }
+
+                const rightSpan = document.createElement('span');
                 if (st.warnings && st.warnings.length > 0) {
-                    rightHtml = `<span class="text-amber-400 font-medium"><i class="fa-solid fa-triangle-exclamation mr-1"></i>${st.warnings.join('；')}</span>`;
+                    rightSpan.className = 'text-amber-400 font-medium';
+                    const warnIcon = document.createElement('i');
+                    warnIcon.className = 'fa-solid fa-triangle-exclamation mr-1';
+                    rightSpan.appendChild(warnIcon);
+                    rightSpan.appendChild(document.createTextNode(st.warnings.join('；')));
+                } else {
+                    rightSpan.className = 'text-gray-500';
+                    rightSpan.textContent = '最後成功：' + (st.last_success_at || st.updated_at || '-');
                 }
 
-                quotaBar.innerHTML = leftHtml + rightHtml;
+                quotaBar.appendChild(leftSpan);
+                quotaBar.appendChild(rightSpan);
                 quotaBar.classList.remove('hidden');
             } catch (e) {
                 console.debug('status.json 尚未產生', e);
@@ -211,47 +250,102 @@
 
                 const handle = tweet.handle || 'karpathy';
                 const author = tweet.author || (handle === 'karpathy' ? 'Andrej Karpathy' : handle);
-                const avatar = tweet.avatar || 'https://unavatar.io/x/' + handle;
-                const formattedText = (tweet.text || '').replace(/\n/g, '<br>');
-                const tweetUrl = tweet.url || ('https://x.com/' + handle + '/status/' + tweet.id);
+                const avatar = safeHttpUrl(tweet.avatar, 'https://unavatar.io/x/' + encodeURIComponent(handle));
+                const tweetUrl = safeHttpUrl(tweet.url, 'https://x.com/' + encodeURIComponent(handle) + '/status/' + encodeURIComponent(tweet.id || ''));
 
                 const card = document.createElement('div');
                 card.className = 'bg-cyber-card border border-cyber-border rounded-xl p-5 hover:border-cyber-primary/50 transition-colors shadow-lg';
-                card.innerHTML = `
-                    <div class="flex justify-between items-start mb-3">
-                        <div class="flex items-center gap-2">
-                            <div class="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center overflow-hidden">
-                                <img src="${avatar}" alt="${author}" class="w-full h-full object-cover" onerror="this.style.display='none'">
-                            </div>
-                            <div>
-                                <div class="font-bold text-cyber-highlight text-sm">${author}</div>
-                                <div class="text-xs text-gray-500">@${handle}</div>
-                            </div>
-                        </div>
-                        <div class="text-xs text-gray-500 flex items-center gap-1">
-                            <i class="fa-regular fa-clock"></i> ${dateStr}
-                        </div>
-                    </div>
 
-                    <div class="tweet-text text-sm md:text-base text-gray-300 leading-relaxed mb-4">
-                        ${formattedText}
-                    </div>
+                // Header
+                const topRow = document.createElement('div');
+                topRow.className = 'flex justify-between items-start mb-3';
 
-                    <div class="flex items-center justify-between border-t border-cyber-border pt-3">
-                        <div class="flex gap-4 text-xs text-gray-400">
-                            <span class="hover:text-green-400 transition-colors cursor-help" title="Retweets">
-                                <i class="fa-solid fa-retweet mr-1"></i> ${formatNumber(tweet.retweet_count)}
-                            </span>
-                            <span class="hover:text-red-400 transition-colors cursor-help" title="Likes">
-                                <i class="fa-regular fa-heart mr-1"></i> ${formatNumber(tweet.like_count)}
-                            </span>
-                        </div>
-                        <a href="${tweetUrl}" target="_blank"
-                           class="text-xs text-cyber-primary hover:text-white transition-colors bg-cyber-primary/10 px-3 py-1.5 rounded-full border border-cyber-primary/30 hover:bg-cyber-primary/30">
-                            <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> 查看原文
-                        </a>
-                    </div>
-                `;
+                const authorWrap = document.createElement('div');
+                authorWrap.className = 'flex items-center gap-2';
+
+                const avatarWrap = document.createElement('div');
+                avatarWrap.className = 'w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center overflow-hidden';
+                const avatarImg = document.createElement('img');
+                avatarImg.src = avatar;
+                avatarImg.alt = author;
+                avatarImg.className = 'w-full h-full object-cover';
+                avatarImg.addEventListener('error', () => { avatarImg.style.display = 'none'; });
+                avatarWrap.appendChild(avatarImg);
+
+                const nameWrap = document.createElement('div');
+                const nameEl = document.createElement('div');
+                nameEl.className = 'font-bold text-cyber-highlight text-sm';
+                nameEl.textContent = author;
+                const handleEl = document.createElement('div');
+                handleEl.className = 'text-xs text-gray-500';
+                handleEl.textContent = '@' + handle;
+                nameWrap.appendChild(nameEl);
+                nameWrap.appendChild(handleEl);
+
+                authorWrap.appendChild(avatarWrap);
+                authorWrap.appendChild(nameWrap);
+
+                const timeEl = document.createElement('div');
+                timeEl.className = 'text-xs text-gray-500 flex items-center gap-1';
+                const clockIcon = document.createElement('i');
+                clockIcon.className = 'fa-regular fa-clock';
+                timeEl.appendChild(clockIcon);
+                timeEl.appendChild(document.createTextNode(' ' + dateStr));
+
+                topRow.appendChild(authorWrap);
+                topRow.appendChild(timeEl);
+
+                // Body (safe textContent + <br>)
+                const bodyEl = document.createElement('div');
+                bodyEl.className = 'tweet-text text-sm md:text-base text-gray-300 leading-relaxed mb-4';
+                const lines = String(tweet.text || '').split('\n');
+                lines.forEach((line, idx) => {
+                    bodyEl.appendChild(document.createTextNode(line));
+                    if (idx < lines.length - 1) bodyEl.appendChild(document.createElement('br'));
+                });
+
+                // Footer
+                const footRow = document.createElement('div');
+                footRow.className = 'flex items-center justify-between border-t border-cyber-border pt-3';
+
+                const metricsWrap = document.createElement('div');
+                metricsWrap.className = 'flex gap-4 text-xs text-gray-400';
+
+                const rtSpan = document.createElement('span');
+                rtSpan.className = 'hover:text-green-400 transition-colors cursor-help';
+                rtSpan.title = 'Retweets';
+                const rtIcon = document.createElement('i');
+                rtIcon.className = 'fa-solid fa-retweet mr-1';
+                rtSpan.appendChild(rtIcon);
+                rtSpan.appendChild(document.createTextNode(' ' + formatNumber(tweet.retweet_count)));
+
+                const likeSpan = document.createElement('span');
+                likeSpan.className = 'hover:text-red-400 transition-colors cursor-help';
+                likeSpan.title = 'Likes';
+                const likeIcon = document.createElement('i');
+                likeIcon.className = 'fa-regular fa-heart mr-1';
+                likeSpan.appendChild(likeIcon);
+                likeSpan.appendChild(document.createTextNode(' ' + formatNumber(tweet.like_count)));
+
+                metricsWrap.appendChild(rtSpan);
+                metricsWrap.appendChild(likeSpan);
+
+                const linkEl = document.createElement('a');
+                linkEl.href = tweetUrl;
+                linkEl.target = '_blank';
+                linkEl.rel = 'noopener noreferrer';
+                linkEl.className = 'text-xs text-cyber-primary hover:text-white transition-colors bg-cyber-primary/10 px-3 py-1.5 rounded-full border border-cyber-primary/30 hover:bg-cyber-primary/30';
+                const extIcon = document.createElement('i');
+                extIcon.className = 'fa-solid fa-arrow-up-right-from-square mr-1';
+                linkEl.appendChild(extIcon);
+                linkEl.appendChild(document.createTextNode(' 查看原文'));
+
+                footRow.appendChild(metricsWrap);
+                footRow.appendChild(linkEl);
+
+                card.appendChild(topRow);
+                card.appendChild(bodyEl);
+                card.appendChild(footRow);
                 feedContainer.appendChild(card);
             });
         }
