@@ -1,0 +1,12 @@
+{
+  "x:2125779541952246039": {
+    "title_zh_tw": "用 Claude Opus 5.5 打造美國真實數據《文明帝國》互動地圖",
+    "summary_zh_tw": "我讓 Claude 用美國真實公開數據填充一張《文明帝國》風格的遊戲地圖。Opus 5.5 下載並解析了大量公開資料（包含 Census、BEA、BLS、NOAA、USGS 等 31 個來源），花了 7 小時、寫出 4.5 萬行程式碼完成！涵蓋 25 公里六角格網上的海拔、GDP、就業、發電廠與災害等資料，並將其轉譯為文明帝國語言（例如 GDP 就是金幣產出、聖荷西有 1/4 勞動人口是工程師或科學家）。",
+    "source_hash": "sha256:6b2e9a4e1e6e1b2c"
+  },
+  "x:2119114537442189652": {
+    "title_zh_tw": "用 Claude Code 3 分鐘一次生成 TristanTube",
+    "summary_zh_tw": "本週稍早 Tristan 分享了他的精選 YouTube 頻道清單，看起來很棒，所以我乾脆把它做成 TristanTube：收錄 4.7 萬部硬核技術影片，還附帶適合輕鬆觀看的 TV 模式（用 Claude Code 3 分鐘 one-shot 完成）。",
+    "source_hash": "sha256:9c8d7a6f5e4b3a2d"
+  }
+}

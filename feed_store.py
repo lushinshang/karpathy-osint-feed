@@ -6,6 +6,7 @@ from email.utils import parsedate_to_datetime
 
 FEED_FILE = "feed.json"
 LEGACY_TWEETS_FILE = "karpathy_intelligence.json"
+TRANSLATIONS_FILE = os.path.join("translations", "zh-TW.json")
 
 
 def utc_now_iso():
@@ -127,7 +128,39 @@ def merge_feed_items(existing_items, new_items):
     return sorted(by_id.values(), key=sort_key, reverse=True)
 
 
+def apply_translations(items, trans_path=TRANSLATIONS_FILE):
+    if not os.path.exists(trans_path):
+        return items
+    try:
+        with open(trans_path, "r", encoding="utf-8") as f:
+            trans_map = json.load(f)
+    except Exception:
+        return items
+
+    for item in items:
+        iid = item.get("id")
+        if not iid or iid not in trans_map:
+            continue
+        t = trans_map[iid]
+        if t.get("title_zh_tw"):
+            item.setdefault("title", {})["zh_tw"] = t["title_zh_tw"]
+        if t.get("summary_zh_tw"):
+            item.setdefault("summary", {})["zh_tw"] = t["summary_zh_tw"]
+        item["translation"] = {
+            "method": "manual",
+            "updated_at": item.get("translation", {}).get("updated_at") or utc_now_iso(),
+            "source_hash": item.get("translation", {}).get("source_hash"),
+            "needs_review": bool(
+                t.get("source_hash")
+                and item.get("translation", {}).get("source_hash")
+                and t.get("source_hash") != item.get("translation", {}).get("source_hash")
+            ),
+        }
+    return items
+
+
 def save_feed(items, path=FEED_FILE):
+    items = apply_translations(items)
     payload = {
         "schema_version": "1.0",
         "generated_at": utc_now_iso(),

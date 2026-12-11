@@ -26,11 +26,9 @@
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-        .tweet-text a { color: #38BDF8; text-decoration: none; }
-        .tweet-text a:hover { text-decoration: underline; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif; }
         .glass-panel {
-            background: rgba(17, 24, 39, 0.78);
+            background: rgba(17, 24, 39, 0.82);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(31, 41, 55, 1);
         }
@@ -46,16 +44,19 @@
                     <i class="fa-solid fa-robot"></i>
                 </div>
                 <div>
-                    <h1 class="text-xl font-bold text-cyber-highlight tracking-wide">AI Leaders OSINT Feed</h1>
-                    <p class="text-xs text-cyber-primary">Agentic Intelligence Dashboard</p>
+                    <h1 id="appTitle" class="text-xl font-bold text-cyber-highlight tracking-wide">AI Leaders OSINT Feed</h1>
+                    <p id="appSubtitle" class="text-xs text-cyber-primary">Multi-Source Intelligence Dashboard</p>
                 </div>
             </div>
 
-            <!-- 搜尋框 -->
-            <div class="relative w-full md:w-96">
-                <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
-                <input type="text" id="searchInput" placeholder="搜尋推文關鍵字 (例: LLM, agent, Claude)..."
-                       class="w-full bg-gray-900 border border-cyber-border text-sm rounded-lg focus:ring-cyber-primary focus:border-cyber-primary block pl-10 p-2.5 text-white placeholder-gray-500 transition-colors">
+            <!-- 搜尋框 + 介面語系切換 -->
+            <div class="flex items-center gap-2 w-full md:w-auto">
+                <div class="relative flex-1 md:w-80">
+                    <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
+                    <input type="text" id="searchInput" placeholder="搜尋標題、內文或作者 (中/英)..."
+                           class="w-full bg-gray-900 border border-cyber-border text-sm rounded-lg focus:ring-cyber-primary focus:border-cyber-primary block pl-10 p-2.5 text-white placeholder-gray-500 transition-colors">
+                </div>
+                <button id="uiLangBtn" class="px-3 py-2.5 text-xs font-semibold rounded-lg bg-gray-800 text-gray-200 border border-cyber-border hover:border-cyber-primary whitespace-nowrap">EN / 繁中</button>
             </div>
         </div>
     </header>
@@ -64,59 +65,93 @@
     <main class="max-w-5xl mx-auto px-4 py-8">
 
         <div class="flex flex-wrap justify-between items-center gap-3 mb-4">
-            <h2 class="text-lg font-semibold text-cyber-highlight">
+            <h2 id="sectionHeading" class="text-lg font-semibold text-cyber-highlight">
                 <i class="fa-solid fa-satellite-dish mr-2 text-cyber-primary"></i>最新攔截情資
             </h2>
             <div class="flex flex-wrap items-center gap-2">
                 <a href="./twitter_pipeline_architecture.html" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">
-                    <i class="fa-solid fa-diagram-project mr-1"></i> 系統流程圖
+                    <i class="fa-solid fa-diagram-project mr-1"></i> <span id="navArch">系統流程圖</span>
                 </a>
                 <a href="./PRD.html" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">PRD</a>
                 <a href="./SDD.html" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">SDD</a>
-                <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md" target="_blank" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">README</a>
+                <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">README</a>
                 <span id="statusBadge" class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">
                     <i class="fa-solid fa-circle-notch fa-spin mr-1"></i> 載入中...
                 </span>
             </div>
         </div>
 
-        <!-- 動態作者篩選標籤 -->
-        <div id="authorFilters" class="flex flex-wrap items-center gap-2 mb-4"></div>
+        <!-- 來源類型篩選 + 雙語顯示模式切換 -->
+        <div class="flex flex-wrap justify-between items-center gap-3 mb-3">
+            <div id="typeFilters" class="flex flex-wrap items-center gap-2"></div>
+            <div id="bilingualToggle" class="flex items-center gap-1 bg-gray-900 p-1 rounded-full border border-cyber-border"></div>
+        </div>
+
+        <!-- 細項來源 / 作者篩選標籤 -->
+        <div id="subFilters" class="flex flex-wrap items-center gap-1.5 mb-4"></div>
 
         <!-- 額度與上限狀態列 -->
         <div id="quotaBar" class="hidden mb-6 px-4 py-2.5 rounded-xl bg-gray-900/80 border border-cyber-border text-xs text-gray-400 flex flex-wrap items-center justify-between gap-2"></div>
 
-        <!-- 推文卡片列表 -->
+        <!-- 情資卡片列表 -->
         <div id="feedContainer" class="space-y-4"></div>
 
     </main>
 
     <script>
+        const I18N = {
+            'zh-TW': {
+                heading: '最新攔截情資',
+                navArch: '系統流程圖',
+                searchPh: '搜尋標題、內文或作者 (中/英)...',
+                all: '全部',
+                types: { post: 'X 動態', paper: 'HF 論文', repository: 'GitHub 開源', article: '技術長文' },
+                modes: { original: '原文', zh_tw: '繁中', both: '中英並列' },
+                noTrans: '尚無繁中譯文（顯示原文）',
+                manualBadge: '人工繁中',
+                reviewBadge: '譯文待複核',
+                snapshotLabel: '榜單快照',
+                viewOriginal: '查看原文',
+                empty: '沒有符合的情資',
+                onlinePrefix: '上線中 (排程快照 · ',
+                onlineSuffix: ' 則)',
+                loadFail: '載入失敗 (請透過 HTTP 伺服器或 GitHub Pages 開啟)'
+            },
+            'en': {
+                heading: 'Latest OSINT Feed',
+                navArch: 'Architecture',
+                searchPh: 'Search title, content, or author...',
+                all: 'All',
+                types: { post: 'X Posts', paper: 'HF Papers', repository: 'GitHub', article: 'Articles' },
+                modes: { original: 'Original', zh_tw: 'ZH-TW', both: 'Side-by-Side' },
+                noTrans: 'No ZH-TW translation yet (showing original)',
+                manualBadge: 'Manual ZH-TW',
+                reviewBadge: 'Review Needed',
+                snapshotLabel: 'Snapshot',
+                viewOriginal: 'Source',
+                empty: 'No matching items',
+                onlinePrefix: 'Live (Scheduled · ',
+                onlineSuffix: ' items)',
+                loadFail: 'Failed to load feed.json (use HTTP server or GitHub Pages)'
+            }
+        };
+
         const feedContainer = document.getElementById('feedContainer');
         const searchInput = document.getElementById('searchInput');
         const statusBadge = document.getElementById('statusBadge');
-        const authorFiltersEl = document.getElementById('authorFilters');
+        const typeFiltersEl = document.getElementById('typeFilters');
+        const subFiltersEl = document.getElementById('subFilters');
+        const bilingualToggleEl = document.getElementById('bilingualToggle');
         const quotaBar = document.getElementById('quotaBar');
+        const uiLangBtn = document.getElementById('uiLangBtn');
 
-        let allTweets = [];
-        let selectedHandle = 'ALL';
+        let allItems = [];
+        let selectedType = 'ALL';
+        let selectedSub = 'ALL';
+        let displayMode = 'both'; // 'original' | 'zh_tw' | 'both'
+        let uiLang = 'zh-TW';
 
-        async function init() {
-            try {
-                const response = await fetch('karpathy_intelligence.json?t=' + Date.now());
-                if (!response.ok) throw new Error('File not found');
-                allTweets = await response.json();
-                updateStatus('上線中 (排程快照 · ' + allTweets.length + ' 則)', 'success');
-            } catch (error) {
-                console.warn('無法讀取 karpathy_intelligence.json，載入展示用 Mock 資料', error);
-                allTweets = getMockData();
-                updateStatus('展示模式 (Mock Data)', 'warning');
-            }
-
-            renderAuthorFilters();
-            applyFilters();
-            loadStatusBar();
-        }
+        function tDict() { return I18N[uiLang]; }
 
         function safeHttpUrl(rawUrl, fallbackUrl) {
             try {
@@ -124,6 +159,422 @@
                 if (u.protocol === 'https:' || u.protocol === 'http:') return u.href;
             } catch (_) {}
             return fallbackUrl || '#';
+        }
+
+        function formatNumber(num) {
+            if (!num) return '0';
+            if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
+            if (num >= 1000) return (num / 1000).toFixed(1) + 'K';
+            return String(num);
+        }
+
+        function applyUiLang() {
+            const d = tDict();
+            searchInput.placeholder = d.searchPh;
+            document.getElementById('navArch').textContent = d.navArch;
+            const headingEl = document.getElementById('sectionHeading');
+            headingEl.innerHTML = '';
+            const icon = document.createElement('i');
+            icon.className = 'fa-solid fa-satellite-dish mr-2 text-cyber-primary';
+            headingEl.appendChild(icon);
+            headingEl.appendChild(document.createTextNode(d.heading));
+            if (allItems.length > 0) {
+                updateStatus(d.onlinePrefix + allItems.length + d.onlineSuffix, 'success');
+            }
+        }
+
+        uiLangBtn.addEventListener('click', () => {
+            uiLang = uiLang === 'zh-TW' ? 'en' : 'zh-TW';
+            applyUiLang();
+            renderTypeFilters();
+            renderBilingualToggle();
+            renderSubFilters();
+            applyFilters();
+        });
+
+        async function init() {
+            applyUiLang();
+            try {
+                const response = await fetch('feed.json?t=' + Date.now());
+                if (!response.ok) throw new Error('feed.json not found');
+                const data = await response.json();
+                allItems = Array.isArray(data) ? data : (data.items || []);
+                updateStatus(tDict().onlinePrefix + allItems.length + tDict().onlineSuffix, 'success');
+            } catch (error) {
+                console.error('載入 feed.json 失敗:', error);
+                updateStatus(tDict().loadFail, 'error');
+                allItems = [];
+            }
+
+            renderTypeFilters();
+            renderBilingualToggle();
+            renderSubFilters();
+            applyFilters();
+            loadStatusBar();
+        }
+
+        function renderBilingualToggle() {
+            const d = tDict();
+            bilingualToggleEl.innerHTML = '';
+            ['original', 'zh_tw', 'both'].forEach(mode => {
+                const btn = document.createElement('button');
+                const active = displayMode === mode;
+                btn.className = active
+                    ? 'px-2.5 py-1 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors'
+                    : 'px-2.5 py-1 text-xs font-medium rounded-full text-gray-400 hover:text-white transition-colors';
+                btn.textContent = d.modes[mode];
+                btn.addEventListener('click', () => {
+                    displayMode = mode;
+                    renderBilingualToggle();
+                    applyFilters();
+                });
+                bilingualToggleEl.appendChild(btn);
+            });
+        }
+
+        function renderTypeFilters() {
+            const d = tDict();
+            const counts = { ALL: allItems.length };
+            allItems.forEach(it => {
+                const st = it.source_type || 'post';
+                counts[st] = (counts[st] || 0) + 1;
+            });
+
+            typeFiltersEl.innerHTML = '';
+            const order = ['ALL', 'post', 'paper', 'repository', 'article'];
+            order.forEach(typeKey => {
+                if (typeKey !== 'ALL' && !counts[typeKey]) return;
+                const label = typeKey === 'ALL'
+                    ? `${d.all} (${counts.ALL})`
+                    : `${d.types[typeKey] || typeKey} (${counts[typeKey]})`;
+                const btn = document.createElement('button');
+                const active = selectedType === typeKey;
+                btn.className = active
+                    ? 'px-3 py-1.5 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors'
+                    : 'px-3 py-1.5 text-xs font-medium rounded-full bg-cyber-card text-gray-300 border border-cyber-border hover:border-cyber-primary/60 transition-colors';
+                btn.textContent = label;
+                btn.addEventListener('click', () => {
+                    selectedType = typeKey;
+                    selectedSub = 'ALL';
+                    renderTypeFilters();
+                    renderSubFilters();
+                    applyFilters();
+                });
+                typeFiltersEl.appendChild(btn);
+            });
+        }
+
+        function renderSubFilters() {
+            const d = tDict();
+            const pool = selectedType === 'ALL'
+                ? allItems
+                : allItems.filter(it => it.source_type === selectedType);
+
+            const subCounts = new Map();
+            pool.forEach(it => {
+                const key = it.source_name || it.source_id || 'other';
+                subCounts.set(key, (subCounts.get(key) || 0) + 1);
+            });
+
+            subFiltersEl.innerHTML = '';
+            if (subCounts.size <= 1) return;
+
+            const allSubBtn = document.createElement('button');
+            allSubBtn.className = selectedSub === 'ALL'
+                ? 'px-2.5 py-1 text-xs rounded-md bg-sky-500/20 text-sky-300 border border-sky-500/40'
+                : 'px-2.5 py-1 text-xs rounded-md bg-gray-900 text-gray-400 border border-gray-800 hover:border-gray-600';
+            allSubBtn.textContent = `${d.all} (${pool.length})`;
+            allSubBtn.addEventListener('click', () => {
+                selectedSub = 'ALL';
+                renderSubFilters();
+                applyFilters();
+            });
+            subFiltersEl.appendChild(allSubBtn);
+
+            subCounts.forEach((cnt, name) => {
+                const btn = document.createElement('button');
+                const active = selectedSub === name;
+                btn.className = active
+                    ? 'px-2.5 py-1 text-xs rounded-md bg-sky-500/20 text-sky-300 border border-sky-500/40'
+                    : 'px-2.5 py-1 text-xs rounded-md bg-gray-900 text-gray-400 border border-gray-800 hover:border-gray-600';
+                btn.textContent = `${name} (${cnt})`;
+                btn.addEventListener('click', () => {
+                    selectedSub = name;
+                    renderSubFilters();
+                    applyFilters();
+                });
+                subFiltersEl.appendChild(btn);
+            });
+        }
+
+        function applyFilters() {
+            const keyword = searchInput.value.toLowerCase().trim();
+            const filtered = allItems.filter(it => {
+                const matchType = selectedType === 'ALL' || it.source_type === selectedType;
+                const subKey = it.source_name || it.source_id || 'other';
+                const matchSub = selectedSub === 'ALL' || subKey === selectedSub;
+                if (!matchType || !matchSub) return false;
+                if (!keyword) return true;
+
+                const haystack = [
+                    it.title && it.title.original,
+                    it.title && it.title.zh_tw,
+                    it.summary && it.summary.original,
+                    it.summary && it.summary.zh_tw,
+                    it.source_name,
+                    (it.authors || []).join(' '),
+                    (it.tags || []).join(' ')
+                ].filter(Boolean).join(' ').toLowerCase();
+                return haystack.includes(keyword);
+            });
+            renderFeed(filtered);
+        }
+
+        function appendMultilineText(container, text) {
+            const lines = String(text || '').split('\n');
+            lines.forEach((line, idx) => {
+                container.appendChild(document.createTextNode(line));
+                if (idx < lines.length - 1) container.appendChild(document.createElement('br'));
+            });
+        }
+
+        function renderFeed(items) {
+            const d = tDict();
+            feedContainer.innerHTML = '';
+
+            if (items.length === 0) {
+                const emptyBox = document.createElement('div');
+                emptyBox.className = 'text-center py-12 bg-cyber-card rounded-xl border border-cyber-border';
+                const ghost = document.createElement('i');
+                ghost.className = 'fa-solid fa-ghost text-4xl text-gray-600 mb-3 block';
+                const p = document.createElement('p');
+                p.className = 'text-gray-500';
+                p.textContent = d.empty;
+                emptyBox.appendChild(ghost);
+                emptyBox.appendChild(p);
+                feedContainer.appendChild(emptyBox);
+                return;
+            }
+
+            const typeBadgeColors = {
+                post: 'bg-sky-500/15 text-sky-300 border-sky-500/30',
+                paper: 'bg-purple-500/15 text-purple-300 border-purple-500/30',
+                repository: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
+                article: 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+            };
+
+            items.forEach(item => {
+                const stype = item.source_type || 'post';
+                const card = document.createElement('div');
+                card.className = 'bg-cyber-card border border-cyber-border rounded-xl p-5 hover:border-cyber-primary/50 transition-colors shadow-lg';
+
+                // Top row
+                const topRow = document.createElement('div');
+                topRow.className = 'flex flex-wrap justify-between items-start gap-2 mb-3';
+
+                const leftMeta = document.createElement('div');
+                leftMeta.className = 'flex items-center gap-2.5';
+
+                if (item.avatar) {
+                    const avWrap = document.createElement('div');
+                    avWrap.className = 'w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center overflow-hidden shrink-0';
+                    const img = document.createElement('img');
+                    img.src = safeHttpUrl(item.avatar, '');
+                    img.alt = item.source_name || '';
+                    img.className = 'w-full h-full object-cover';
+                    img.addEventListener('error', () => { avWrap.style.display = 'none'; });
+                    avWrap.appendChild(img);
+                    leftMeta.appendChild(avWrap);
+                }
+
+                const titleMeta = document.createElement('div');
+                const typeBadge = document.createElement('span');
+                typeBadge.className = 'inline-block px-2 py-0.5 text-[11px] font-semibold rounded border mr-2 ' + (typeBadgeColors[stype] || typeBadgeColors.post);
+                typeBadge.textContent = d.types[stype] || stype;
+
+                const srcSpan = document.createElement('span');
+                srcSpan.className = 'font-semibold text-cyber-highlight text-sm';
+                srcSpan.textContent = item.source_name || item.source_id;
+
+                titleMeta.appendChild(typeBadge);
+                titleMeta.appendChild(srcSpan);
+
+                if (item.authors && item.authors.length > 0 && stype !== 'post') {
+                    const authorLine = document.createElement('div');
+                    authorLine.className = 'text-xs text-gray-500 mt-0.5';
+                    authorLine.textContent = item.authors.join(', ');
+                    titleMeta.appendChild(authorLine);
+                }
+                leftMeta.appendChild(titleMeta);
+
+                // Time display
+                const timeEl = document.createElement('div');
+                timeEl.className = 'text-xs text-gray-500 flex items-center gap-1';
+                const clockIcon = document.createElement('i');
+                clockIcon.className = 'fa-regular fa-clock';
+                timeEl.appendChild(clockIcon);
+                if (item.published_at) {
+                    const dt = new Date(item.published_at);
+                    const str = isNaN(dt) ? item.published_at : dt.toLocaleString(uiLang, {
+                        month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+                    });
+                    timeEl.appendChild(document.createTextNode(' ' + str));
+                } else {
+                    const snapDate = (item.source_metadata && item.source_metadata.snapshot_date) || (item.first_seen_at || '').slice(0, 10);
+                    timeEl.appendChild(document.createTextNode(' ' + d.snapshotLabel + ' ' + snapDate));
+                }
+
+                topRow.appendChild(leftMeta);
+                topRow.appendChild(timeEl);
+                card.appendChild(topRow);
+
+                // Title & Summary (Bilingual safe rendering)
+                const origTitle = (item.title && item.title.original) || '';
+                const zhTitle = (item.title && item.title.zh_tw) || null;
+                const origSum = (item.summary && item.summary.original) || '';
+                const zhSum = (item.summary && item.summary.zh_tw) || null;
+                const hasZh = Boolean(zhTitle || zhSum);
+
+                if (displayMode === 'zh_tw' && hasZh) {
+                    if (stype !== 'post' && (zhTitle || origTitle)) {
+                        const h3 = document.createElement('h3');
+                        h3.className = 'text-base font-bold text-white mb-2';
+                        h3.textContent = zhTitle || origTitle;
+                        card.appendChild(h3);
+                    }
+                    const p = document.createElement('div');
+                    p.className = 'text-sm md:text-base text-gray-200 leading-relaxed mb-3';
+                    appendMultilineText(p, zhSum || origSum);
+                    card.appendChild(p);
+                } else if (displayMode === 'both' && hasZh) {
+                    // Chinese block
+                    const zhBox = document.createElement('div');
+                    zhBox.className = 'mb-3 p-3 rounded-lg bg-sky-950/30 border border-sky-800/40';
+                    const zhBadge = document.createElement('span');
+                    zhBadge.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 mb-1.5';
+                    zhBadge.textContent = d.manualBadge;
+                    zhBox.appendChild(zhBadge);
+
+                    if (item.translation && item.translation.needs_review) {
+                        const rev = document.createElement('span');
+                        rev.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 ml-1.5 mb-1.5';
+                        rev.textContent = d.reviewBadge;
+                        zhBox.appendChild(rev);
+                    }
+                    if (zhTitle && stype !== 'post') {
+                        const h3 = document.createElement('h3');
+                        h3.className = 'text-base font-bold text-white mb-1';
+                        h3.textContent = zhTitle;
+                        zhBox.appendChild(h3);
+                    }
+                    if (zhSum) {
+                        const zp = document.createElement('div');
+                        zp.className = 'text-sm text-gray-200 leading-relaxed';
+                        appendMultilineText(zp, zhSum);
+                        zhBox.appendChild(zp);
+                    }
+                    card.appendChild(zhBox);
+
+                    // Original block
+                    if (stype !== 'post' && origTitle) {
+                        const oh3 = document.createElement('h4');
+                        oh3.className = 'text-sm font-semibold text-gray-400 mb-1';
+                        oh3.textContent = origTitle;
+                        card.appendChild(oh3);
+                    }
+                    if (origSum) {
+                        const op = document.createElement('div');
+                        op.className = 'text-xs md:text-sm text-gray-400 leading-relaxed mb-3';
+                        appendMultilineText(op, origSum);
+                        card.appendChild(op);
+                    }
+                } else {
+                    // Original mode or fallback when no zh_tw exists
+                    if (displayMode === 'zh_tw' && !hasZh) {
+                        const hint = document.createElement('div');
+                        hint.className = 'text-[11px] text-amber-400/90 mb-1.5';
+                        hint.textContent = d.noTrans;
+                        card.appendChild(hint);
+                    }
+                    if (stype !== 'post' && origTitle) {
+                        const h3 = document.createElement('h3');
+                        h3.className = 'text-base font-bold text-white mb-2';
+                        h3.textContent = origTitle;
+                        card.appendChild(h3);
+                    }
+                    if (origSum) {
+                        const p = document.createElement('div');
+                        p.className = 'text-sm md:text-base text-gray-300 leading-relaxed mb-3';
+                        appendMultilineText(p, origSum);
+                        card.appendChild(p);
+                    }
+                }
+
+                // Footer metrics & link
+                const foot = document.createElement('div');
+                foot.className = 'flex flex-wrap items-center justify-between gap-2 border-t border-cyber-border pt-3';
+
+                const metricsEl = document.createElement('div');
+                metricsEl.className = 'flex flex-wrap gap-3 text-xs text-gray-400';
+                const m = item.metrics || {};
+
+                if (stype === 'post') {
+                    metricsEl.appendChild(makeMetric('fa-solid fa-retweet', formatNumber(m.retweet_count)));
+                    metricsEl.appendChild(makeMetric('fa-regular fa-heart', formatNumber(m.like_count)));
+                } else if (stype === 'paper') {
+                    metricsEl.appendChild(makeMetric('fa-solid fa-arrow-up', formatNumber(m.upvotes) + ' upvotes'));
+                } else if (stype === 'repository') {
+                    metricsEl.appendChild(makeMetric('fa-solid fa-star text-yellow-400', formatNumber(m.stars_today) + ' today'));
+                    metricsEl.appendChild(makeMetric('fa-regular fa-star', formatNumber(m.total_stars) + ' total'));
+                    const langs = (item.source_metadata && item.source_metadata.trending_languages) || [];
+                    if (langs.length > 0) {
+                        const langTag = document.createElement('span');
+                        langTag.className = 'px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30';
+                        langTag.textContent = langs.join(' / ');
+                        metricsEl.appendChild(langTag);
+                    }
+                }
+
+                const linkEl = document.createElement('a');
+                linkEl.href = safeHttpUrl(item.canonical_url, '#');
+                linkEl.target = '_blank';
+                linkEl.rel = 'noopener noreferrer';
+                linkEl.className = 'text-xs text-cyber-primary hover:text-white transition-colors bg-cyber-primary/10 px-3 py-1.5 rounded-full border border-cyber-primary/30 hover:bg-cyber-primary/30';
+                const extIcon = document.createElement('i');
+                extIcon.className = 'fa-solid fa-arrow-up-right-from-square mr-1';
+                linkEl.appendChild(extIcon);
+                linkEl.appendChild(document.createTextNode(' ' + d.viewOriginal));
+
+                foot.appendChild(metricsEl);
+                foot.appendChild(linkEl);
+                card.appendChild(foot);
+                feedContainer.appendChild(card);
+            });
+        }
+
+        function makeMetric(iconClass, text) {
+            const sp = document.createElement('span');
+            const ic = document.createElement('i');
+            ic.className = iconClass + ' mr-1';
+            sp.appendChild(ic);
+            sp.appendChild(document.createTextNode(text));
+            return sp;
+        }
+
+        searchInput.addEventListener('input', applyFilters);
+
+        function updateStatus(text, type) {
+            statusBadge.innerHTML = '';
+            const ic = document.createElement('i');
+            if (type === 'success') {
+                statusBadge.className = 'px-3 py-1 text-xs rounded-full bg-green-500/10 text-green-400 border border-green-500/30';
+                ic.className = 'fa-solid fa-check-circle mr-1';
+            } else {
+                statusBadge.className = 'px-3 py-1 text-xs rounded-full bg-red-500/10 text-red-400 border border-red-500/30';
+                ic.className = 'fa-solid fa-triangle-exclamation mr-1';
+            }
+            statusBadge.appendChild(ic);
+            statusBadge.appendChild(document.createTextNode(' ' + text));
         }
 
         async function loadStatusBar() {
@@ -137,7 +588,7 @@
                 const coinIcon = document.createElement('i');
                 coinIcon.className = 'fa-solid fa-coins text-yellow-400 mr-1.5';
                 leftSpan.appendChild(coinIcon);
-                leftSpan.appendChild(document.createTextNode('本次花費 '));
+                leftSpan.appendChild(document.createTextNode('本次 Apify 花費 '));
 
                 const costStrong = document.createElement('strong');
                 costStrong.className = 'text-white';
@@ -162,15 +613,16 @@
                 }
 
                 const rightSpan = document.createElement('span');
-                if (st.warnings && st.warnings.length > 0) {
+                const allWarnings = [...(st.warnings || []), ...(st.free_sources_warnings || [])];
+                if (allWarnings.length > 0) {
                     rightSpan.className = 'text-amber-400 font-medium';
                     const warnIcon = document.createElement('i');
                     warnIcon.className = 'fa-solid fa-triangle-exclamation mr-1';
                     rightSpan.appendChild(warnIcon);
-                    rightSpan.appendChild(document.createTextNode(st.warnings.join('；')));
+                    rightSpan.appendChild(document.createTextNode(allWarnings.join('；')));
                 } else {
                     rightSpan.className = 'text-gray-500';
-                    rightSpan.textContent = '最後成功：' + (st.last_success_at || st.updated_at || '-');
+                    rightSpan.textContent = '最後更新：' + (st.free_sources_updated_at || st.last_success_at || st.updated_at || '-');
                 }
 
                 quotaBar.appendChild(leftSpan);
@@ -179,209 +631,6 @@
             } catch (e) {
                 console.debug('status.json 尚未產生', e);
             }
-        }
-
-        function renderAuthorFilters() {
-            const handlesMap = new Map();
-            allTweets.forEach(t => {
-                const handle = t.handle || 'karpathy';
-                const author = t.author || handle;
-                if (!handlesMap.has(handle)) {
-                    handlesMap.set(handle, { handle, author, count: 0 });
-                }
-                handlesMap.get(handle).count += 1;
-            });
-
-            authorFiltersEl.innerHTML = '';
-
-            const allBtn = createFilterBtn('ALL', '全部 (' + allTweets.length + ')');
-            authorFiltersEl.appendChild(allBtn);
-
-            handlesMap.forEach(info => {
-                const label = '@' + info.handle + ' (' + info.count + ')';
-                authorFiltersEl.appendChild(createFilterBtn(info.handle, label));
-            });
-        }
-
-        function createFilterBtn(handle, label) {
-            const btn = document.createElement('button');
-            const isActive = selectedHandle === handle;
-            btn.className = isActive
-                ? 'px-3 py-1.5 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors'
-                : 'px-3 py-1.5 text-xs font-medium rounded-full bg-cyber-card text-gray-300 border border-cyber-border hover:border-cyber-primary/60 transition-colors';
-            btn.textContent = label;
-            btn.addEventListener('click', () => {
-                selectedHandle = handle;
-                renderAuthorFilters();
-                applyFilters();
-            });
-            return btn;
-        }
-
-        function applyFilters() {
-            const keyword = searchInput.value.toLowerCase().trim();
-            const filtered = allTweets.filter(t => {
-                const handle = t.handle || 'karpathy';
-                const matchAuthor = selectedHandle === 'ALL' || handle === selectedHandle;
-                const haystack = (t.text + ' ' + (t.author || '') + ' ' + handle).toLowerCase();
-                const matchKeyword = !keyword || haystack.includes(keyword);
-                return matchAuthor && matchKeyword;
-            });
-            renderFeed(filtered);
-        }
-
-        function renderFeed(tweets) {
-            feedContainer.innerHTML = '';
-
-            if (tweets.length === 0) {
-                feedContainer.innerHTML = `
-                    <div class="text-center py-12 bg-cyber-card rounded-xl border border-cyber-border">
-                        <i class="fa-solid fa-ghost text-4xl text-gray-600 mb-3"></i>
-                        <p class="text-gray-500">沒有符合的情資</p>
-                    </div>`;
-                return;
-            }
-
-            tweets.forEach(tweet => {
-                const dateObj = new Date(tweet.created_at);
-                const dateStr = isNaN(dateObj) ? tweet.created_at : dateObj.toLocaleString('zh-TW', {
-                    month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
-                });
-
-                const handle = tweet.handle || 'karpathy';
-                const author = tweet.author || (handle === 'karpathy' ? 'Andrej Karpathy' : handle);
-                const avatar = safeHttpUrl(tweet.avatar, 'https://unavatar.io/x/' + encodeURIComponent(handle));
-                const tweetUrl = safeHttpUrl(tweet.url, 'https://x.com/' + encodeURIComponent(handle) + '/status/' + encodeURIComponent(tweet.id || ''));
-
-                const card = document.createElement('div');
-                card.className = 'bg-cyber-card border border-cyber-border rounded-xl p-5 hover:border-cyber-primary/50 transition-colors shadow-lg';
-
-                // Header
-                const topRow = document.createElement('div');
-                topRow.className = 'flex justify-between items-start mb-3';
-
-                const authorWrap = document.createElement('div');
-                authorWrap.className = 'flex items-center gap-2';
-
-                const avatarWrap = document.createElement('div');
-                avatarWrap.className = 'w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center overflow-hidden';
-                const avatarImg = document.createElement('img');
-                avatarImg.src = avatar;
-                avatarImg.alt = author;
-                avatarImg.className = 'w-full h-full object-cover';
-                avatarImg.addEventListener('error', () => { avatarImg.style.display = 'none'; });
-                avatarWrap.appendChild(avatarImg);
-
-                const nameWrap = document.createElement('div');
-                const nameEl = document.createElement('div');
-                nameEl.className = 'font-bold text-cyber-highlight text-sm';
-                nameEl.textContent = author;
-                const handleEl = document.createElement('div');
-                handleEl.className = 'text-xs text-gray-500';
-                handleEl.textContent = '@' + handle;
-                nameWrap.appendChild(nameEl);
-                nameWrap.appendChild(handleEl);
-
-                authorWrap.appendChild(avatarWrap);
-                authorWrap.appendChild(nameWrap);
-
-                const timeEl = document.createElement('div');
-                timeEl.className = 'text-xs text-gray-500 flex items-center gap-1';
-                const clockIcon = document.createElement('i');
-                clockIcon.className = 'fa-regular fa-clock';
-                timeEl.appendChild(clockIcon);
-                timeEl.appendChild(document.createTextNode(' ' + dateStr));
-
-                topRow.appendChild(authorWrap);
-                topRow.appendChild(timeEl);
-
-                // Body (safe textContent + <br>)
-                const bodyEl = document.createElement('div');
-                bodyEl.className = 'tweet-text text-sm md:text-base text-gray-300 leading-relaxed mb-4';
-                const lines = String(tweet.text || '').split('\n');
-                lines.forEach((line, idx) => {
-                    bodyEl.appendChild(document.createTextNode(line));
-                    if (idx < lines.length - 1) bodyEl.appendChild(document.createElement('br'));
-                });
-
-                // Footer
-                const footRow = document.createElement('div');
-                footRow.className = 'flex items-center justify-between border-t border-cyber-border pt-3';
-
-                const metricsWrap = document.createElement('div');
-                metricsWrap.className = 'flex gap-4 text-xs text-gray-400';
-
-                const rtSpan = document.createElement('span');
-                rtSpan.className = 'hover:text-green-400 transition-colors cursor-help';
-                rtSpan.title = 'Retweets';
-                const rtIcon = document.createElement('i');
-                rtIcon.className = 'fa-solid fa-retweet mr-1';
-                rtSpan.appendChild(rtIcon);
-                rtSpan.appendChild(document.createTextNode(' ' + formatNumber(tweet.retweet_count)));
-
-                const likeSpan = document.createElement('span');
-                likeSpan.className = 'hover:text-red-400 transition-colors cursor-help';
-                likeSpan.title = 'Likes';
-                const likeIcon = document.createElement('i');
-                likeIcon.className = 'fa-regular fa-heart mr-1';
-                likeSpan.appendChild(likeIcon);
-                likeSpan.appendChild(document.createTextNode(' ' + formatNumber(tweet.like_count)));
-
-                metricsWrap.appendChild(rtSpan);
-                metricsWrap.appendChild(likeSpan);
-
-                const linkEl = document.createElement('a');
-                linkEl.href = tweetUrl;
-                linkEl.target = '_blank';
-                linkEl.rel = 'noopener noreferrer';
-                linkEl.className = 'text-xs text-cyber-primary hover:text-white transition-colors bg-cyber-primary/10 px-3 py-1.5 rounded-full border border-cyber-primary/30 hover:bg-cyber-primary/30';
-                const extIcon = document.createElement('i');
-                extIcon.className = 'fa-solid fa-arrow-up-right-from-square mr-1';
-                linkEl.appendChild(extIcon);
-                linkEl.appendChild(document.createTextNode(' 查看原文'));
-
-                footRow.appendChild(metricsWrap);
-                footRow.appendChild(linkEl);
-
-                card.appendChild(topRow);
-                card.appendChild(bodyEl);
-                card.appendChild(footRow);
-                feedContainer.appendChild(card);
-            });
-        }
-
-        searchInput.addEventListener('input', applyFilters);
-
-        function updateStatus(text, type) {
-            if (type === 'success') {
-                statusBadge.className = 'px-3 py-1 text-xs rounded-full bg-green-500/10 text-green-400 border border-green-500/30';
-                statusBadge.innerHTML = `<i class="fa-solid fa-check-circle mr-1"></i> ${text}`;
-            } else {
-                statusBadge.className = 'px-3 py-1 text-xs rounded-full bg-yellow-500/10 text-yellow-400 border border-yellow-500/30';
-                statusBadge.innerHTML = `<i class="fa-solid fa-triangle-exclamation mr-1"></i> ${text}`;
-            }
-        }
-
-        function formatNumber(num) {
-            if (!num) return 0;
-            if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
-            if (num >= 1000) return (num / 1000).toFixed(1) + 'K';
-            return num;
-        }
-
-        function getMockData() {
-            return [
-                {
-                    id: 'mock1',
-                    handle: 'karpathy',
-                    author: 'Andrej Karpathy',
-                    created_at: new Date().toISOString(),
-                    text: 'Programming is changing rapidly. We are moving into vibe coding.',
-                    url: 'https://x.com/karpathy',
-                    retweet_count: 1245,
-                    like_count: 8540
-                }
-            ];
         }
 
         init();
