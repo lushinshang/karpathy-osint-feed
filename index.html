@@ -94,7 +94,7 @@
         async function init() {
             try {
                 // 嘗試讀取本地 JSON 檔 (由 Python 腳本產生)
-                const response = await fetch('karpathy_intelligence.json');
+                const response = await fetch('karpathy_intelligence.json?t=' + Date.now());
                 if (!response.ok) throw new Error('File not found');
                 
                 allTweets = await response.json();
@@ -132,6 +132,8 @@
                 // 將換行符號轉為 <br>
                 const formattedText = tweet.text.replace(/\n/g, '<br>');
 
+                const tweetUrl = tweet.url || ('https://x.com/karpathy/status/' + tweet.id);
+
                 const card = document.createElement('div');
                 card.className = "bg-cyber-card border border-cyber-border rounded-xl p-5 hover:border-cyber-primary/50 transition-colors shadow-lg";
                 card.innerHTML = `
@@ -163,7 +165,7 @@
                                 <i class="fa-regular fa-heart mr-1"></i> ${formatNumber(tweet.like_count)}
                             </span>
                         </div>
-                        <a href="${tweet.url || \`https://twitter.com/karpathy/status/\${tweet.id}\`}" target="_blank" 
+                        <a href="${tweetUrl}" target="_blank" 
                            class="text-xs text-cyber-primary hover:text-white transition-colors bg-cyber-primary/10 px-3 py-1.5 rounded-full border border-cyber-primary/30 hover:bg-cyber-primary/30">
                             <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> 查看原文
                         </a>
