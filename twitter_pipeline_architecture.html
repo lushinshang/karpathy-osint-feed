@@ -255,8 +255,8 @@
         </div>
         <div class="actions">
             <button id="playBtn" class="btn-primary">▶ 自動導覽流程</button>
-            <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/PRD.md" target="_blank" class="btn-link">PRD</a>
-            <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/SDD.md" target="_blank" class="btn-link">SDD</a>
+            <a href="./PRD.html" class="btn-link">PRD</a>
+            <a href="./SDD.html" class="btn-link">SDD</a>
             <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md" target="_blank" class="btn-link">README</a>
             <a href="./index.html" class="btn-link">開啟情資看板 →</a>
         </div>
@@ -324,7 +324,7 @@
                     <rect class="step-pill" x="47" y="64" width="54" height="18" />
                     <text class="step-pill-text" x="74" y="77">STEP 1</text>
                     <text class="node-title" x="47" y="101">GitHub Actions 定時排程</text>
-                    <text class="node-sub" x="47" y="119">每天台灣時間 16:00 醒來（或手動觸發）</text>
+                    <text class="node-sub" x="47" y="119">每天台灣時間 08:00 與 20:00 各跑一次</text>
                 </g>
 
                 <!-- 節點 2: Python 腳本 -->
@@ -332,8 +332,8 @@
                     <rect class="box" x="35" y="175" width="290" height="76" />
                     <rect class="step-pill" x="47" y="185" width="54" height="18" />
                     <text class="step-pill-text" x="74" y="198">STEP 2</text>
-                    <text class="node-title" x="47" y="222">fetch_tweets.py 清洗器</text>
-                    <text class="node-sub" x="47" y="240">呼叫爬蟲、輪詢進度、過濾純回覆</text>
+                    <text class="node-title" x="47" y="222">fetch_tweets.py 增量清洗</text>
+                    <text class="node-sub" x="47" y="240">讀 targets.json、ID 去重、查額度與上限</text>
                 </g>
 
                 <!-- 節點 3: Apify Cloud -->
@@ -350,8 +350,8 @@
                     <rect class="box" x="95" y="402" width="380" height="76" />
                     <rect class="step-pill" x="107" y="412" width="54" height="18" />
                     <text class="step-pill-text" x="134" y="425">STEP 4</text>
-                    <text class="node-title" x="107" y="449">karpathy_intelligence.json</text>
-                    <text class="node-sub" x="107" y="467">有新推文才自動 git commit &amp; push 回 main</text>
+                    <text class="node-title" x="107" y="449">karpathy_intelligence.json + status.json</text>
+                    <text class="node-sub" x="107" y="467">增量合併推文與本月餘額、自動 commit 回 main</text>
                 </g>
 
                 <!-- 節點 5: GitHub Pages index.html -->
@@ -393,8 +393,8 @@
     const STEPS = {
         "1": {
             tag: "STEP 1｜自動化起點",
-            title: "GitHub Actions 定時排程",
-            desc: "每天 UTC 08:00（台灣時間下午 4 點）自動啟動一台 Ubuntu 容器，也可以到 GitHub Actions 分頁手動按下 Run workflow 立即更新。",
+            title: "GitHub Actions 一日兩次排程",
+            desc: "每天 UTC 00:00 與 12:00（台灣時間 08:00 與 20:00）自動啟動 Ubuntu 容器，也可以到 Actions 分頁手動按下 Run workflow 立即更新。",
             file: ".github/workflows/update_feed.yml",
             io: "輸入：Repo Secrets 裡的 APIFY_TOKEN → 輸出：啟動 fetch_tweets.py 並自動 commit",
             lines: ["line-1", "line-secret"]
@@ -409,34 +409,34 @@
         },
         "2": {
             tag: "STEP 2｜核心邏輯",
-            title: "fetch_tweets.py 資料清洗",
-            desc: "發送 POST 啟動 Apify 爬蟲後，每 5 秒輪詢一次狀態直到 SUCCEEDED。抓回資料後會自動剃除 isReply=true 的零碎回覆，只留有價值的貼文。",
-            file: "fetch_tweets.py",
-            io: "輸入：Apify Dataset 原始陣列 → 輸出：精簡 6 欄位的 karpathy_intelligence.json",
+            title: "fetch_tweets.py 增量清洗與檢查",
+            desc: "讀取 targets.json 名單並算出每位作者最新日期作為 start；抓回後以 id 去重合併保留歷史，若單次抓滿 10 則會發出上限警告並查詢帳號剩餘額度。",
+            file: "fetch_tweets.py + targets.json",
+            io: "輸入：targets.json ＋ 舊 JSON → 輸出：karpathy_intelligence.json ＋ status.json",
             lines: ["line-2", "line-3", "line-4"]
         },
         "3": {
             tag: "STEP 3｜突破封鎖",
             title: "Apify Cloud (apidojo/tweet-scraper)",
-            desc: "因為 X 封鎖一般 curl 並要求 JS 與登入態，改由 Apify 雲端無頭瀏覽器代抓最新 20 則推文（Free Tier 每月 $5 免費額度可抓約 12,500 則）。",
+            desc: "查詢帶入 -filter:replies 直接在源頭省下回覆費用（保留轉推）。免費方案每月 $5 額度（$0.40/千則），單次執行硬上限為 10 則。",
             file: "Actor: apidojo~tweet-scraper",
-            io: "輸入：searchTerms: ['from:karpathy'] → 輸出：完整推文結構化 JSON",
+            io: "輸入：from:{handle} -filter:replies ＋ start → 輸出：推文 JSON ＋ 本次花費",
             lines: ["line-2", "line-3"]
         },
         "4": {
             tag: "STEP 4｜單一真相來源",
-            title: "karpathy_intelligence.json",
-            desc: "GitHub Actions 會比對檔案是否有實質變動，有新推文才自動 commit & push 回 main 分支，同時保留完整的歷史變更紀錄。",
-            file: "karpathy_intelligence.json",
-            io: "輸入：Python 清洗結果 → 輸出：靜態 JSON 檔供 GitHub Pages 託管",
+            title: "情資 JSON ＋ 額度狀態檔",
+            desc: "將合併後的情資與 Apify 餘額、警告寫入 karpathy_intelligence.json 與 status.json，有變動就自動 commit & push 回 main 分支。",
+            file: "karpathy_intelligence.json / status.json",
+            io: "輸入：Python 清洗與帳務結果 → 輸出：靜態 JSON 檔供 GitHub Pages 託管",
             lines: ["line-4", "line-5"]
         },
         "5": {
             tag: "STEP 5｜前端展示",
             title: "GitHub Pages 靜態情資看板",
-            desc: "使用者打開網頁時，index.html 會用 fetch() 加上時間戳參數讀取最新 JSON，並提供即時關鍵字過濾、互動數據與原文連結。",
+            desc: "index.html 讀取最新 JSON 與 status.json，自動產生作者篩選標籤（@karpathy / @AndrewYNg），支援關鍵字搜尋並即時顯示本月已用與剩餘額度。",
             file: "index.html",
-            io: "輸入：karpathy_intelligence.json?t=... → 輸出：深色主題情資卡片列表",
+            io: "輸入：karpathy_intelligence.json ＋ status.json → 輸出：互動式情資看板",
             lines: ["line-5"]
         }
     };

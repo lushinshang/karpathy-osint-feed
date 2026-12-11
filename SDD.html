@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDD 系統設計文件｜AI Leaders OSINT Feed</title>
+    <style>
+        :root {
+            --bg: #0b0f19;
+            --panel: #111827;
+            --card: #1e293b;
+            --border: #334155;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+            --sky: #38bdf8;
+            --emerald: #34d399;
+            --amber: #fbbf24;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 24px 16px 60px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+            line-height: 1.65;
+        }
+        .wrap { max-width: 1020px; margin: 0 auto; }
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+        h1 { margin: 0; font-size: 1.5rem; color: #f8fafc; }
+        .sub { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; }
+        .nav a {
+            text-decoration: none;
+            color: var(--text);
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+        .nav a:hover { border-color: var(--sky); color: #fff; }
+        .nav a.active { border-color: var(--emerald); color: var(--emerald); background: rgba(52,211,153,0.12); }
+
+        .panel {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 20px;
+        }
+        h2 { margin: 0 0 14px; font-size: 1.15rem; color: var(--emerald); }
+        svg { width: 100%; height: auto; display: block; }
+        .flow-line {
+            fill: none;
+            stroke: var(--sky);
+            stroke-width: 2.5;
+            stroke-dasharray: 8 8;
+            animation: dash 1.2s linear infinite;
+        }
+        .flow-line.warn { stroke: var(--amber); }
+        .flow-line.ok { stroke: var(--emerald); }
+        @keyframes dash {
+            from { stroke-dashoffset: 32; }
+            to { stroke-dashoffset: 0; }
+        }
+        .sdd-box {
+            fill: #1e293b;
+            stroke: #475569;
+            stroke-width: 2;
+            rx: 12;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .sdd-box:hover, .sdd-box.active {
+            stroke: var(--emerald);
+            fill: #11352b;
+            filter: drop-shadow(0 0 10px rgba(52,211,153,0.35));
+        }
+        .sdd-title { fill: #f8fafc; font-size: 13px; font-weight: 700; pointer-events: none; }
+        .sdd-sub { fill: #94a3b8; font-size: 11px; pointer-events: none; }
+        .detail-box {
+            margin-top: 14px;
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: #0b0f19;
+            border: 1px solid #334155;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+        .detail-box strong { color: var(--sky); }
+        pre {
+            margin: 0;
+            padding: 14px;
+            border-radius: 10px;
+            background: #0b0f19;
+            border: 1px solid #1e293b;
+            overflow-x: auto;
+            font-size: 0.82rem;
+            color: #93c5fd;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 10px 12px;
+            border-bottom: 1px solid #1e293b;
+        }
+        th { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
+        code { color: var(--emerald); font-family: ui-monospace, Menlo, monospace; font-size: 0.83rem; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <div>
+            <h1>SDD｜系統設計文件（AI Leaders OSINT Feed）</h1>
+            <p class="sub">技術架構、增量輪詢狀態機、資料模型與實測帳務邊界</p>
+        </div>
+        <nav class="nav">
+            <a href="./index.html">情資看板</a>
+            <a href="./twitter_pipeline_architecture.html">系統流程圖</a>
+            <a href="./PRD.html">PRD</a>
+            <a href="./SDD.html" class="active">SDD</a>
+            <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md" target="_blank">README</a>
+        </nav>
+    </header>
+
+    <section class="panel">
+        <h2>1. 增量抓取與額度檢查狀態機（點擊模組檢視實作細節）</h2>
+        <svg viewBox="0 0 920 310" aria-label="SDD 狀態機圖">
+            <defs>
+                <marker id="arr-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+                </marker>
+                <marker id="arr-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" />
+                </marker>
+                <marker id="arr-y" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24" />
+                </marker>
+            </defs>
+
+            <path class="flow-line" d="M 210 75 L 255 75" marker-end="url(#arr-b)" />
+            <path class="flow-line" d="M 455 75 L 500 75" marker-end="url(#arr-b)" />
+            <path class="flow-line ok" d="M 700 75 L 745 75" marker-end="url(#arr-g)" />
+            <path class="flow-line warn" d="M 600 125 L 600 185" marker-end="url(#arr-y)" />
+            <path class="flow-line ok" d="M 830 125 L 830 185" marker-end="url(#arr-g)" />
+
+            <g class="sdd-node" data-key="targets">
+                <rect class="sdd-box active" x="15" y="30" width="195" height="90" />
+                <text class="sdd-title" x="28" y="60">1. 讀取追蹤名單</text>
+                <text class="sdd-sub" x="28" y="80">targets.json + 舊 JSON</text>
+                <text class="sdd-sub" x="28" y="98">算出每位作者最新日期</text>
+            </g>
+
+            <g class="sdd-node" data-key="apify">
+                <rect class="sdd-box" x="255" y="30" width="200" height="90" />
+                <text class="sdd-title" x="268" y="60">2. Apify 輪詢抓取</text>
+                <text class="sdd-sub" x="268" y="80">from:{h} -filter:replies</text>
+                <text class="sdd-sub" x="268" y="98">帶 start + 每 5 秒查狀態</text>
+            </g>
+
+            <g class="sdd-node" data-key="merge">
+                <rect class="sdd-box" x="500" y="30" width="200" height="90" />
+                <text class="sdd-title" x="513" y="60">3. ID 去重合併排序</text>
+                <text class="sdd-sub" x="513" y="80">by_id[tid] 覆寫更新</text>
+                <text class="sdd-sub" x="513" y="98">寫入 karpathy_intelligence</text>
+            </g>
+
+            <g class="sdd-node" data-key="limits">
+                <rect class="sdd-box" x="745" y="30" width="160" height="90" />
+                <text class="sdd-title" x="758" y="60">4. 查詢帳號餘額</text>
+                <text class="sdd-sub" x="758" y="80">GET /users/me/limits</text>
+                <text class="sdd-sub" x="758" y="98">寫入 status.json</text>
+            </g>
+
+            <g class="sdd-node" data-key="cap">
+                <rect class="sdd-box" x="480" y="185" width="240" height="90" />
+                <text class="sdd-title" x="493" y="215">上限提醒（&gt;= 10 則）</text>
+                <text class="sdd-sub" x="493" y="235">寫入 GITHUB_STEP_SUMMARY</text>
+                <text class="sdd-sub" x="493" y="253">與 status.warnings 警告列</text>
+            </g>
+
+            <g class="sdd-node" data-key="pages">
+                <rect class="sdd-box" x="745" y="185" width="160" height="90" />
+                <text class="sdd-title" x="758" y="215">5. GitHub Pages</text>
+                <text class="sdd-sub" x="758" y="235">index.html fetch 兩檔</text>
+                <text class="sdd-sub" x="758" y="253">?t= 防快取即時渲染</text>
+            </g>
+        </svg>
+        <div class="detail-box" id="sddDetail">
+            <strong>1. 讀取追蹤名單：</strong><code>load_targets()</code> 支援帳號字串或完整 X URL；<code>get_latest_date_for_handle()</code> 個別算出每位作者在本地 JSON 裡的最新發文日期（<code>YYYY-MM-DD</code>），新加入的作者則不設限從最新開始抓。
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>2. 資料模型（Schema）</h2>
+        <p style="font-size:0.88rem;color:#94a3b8;margin-top:0;">主資料檔 <code>karpathy_intelligence.json</code> 與狀態檔 <code>status.json</code> 結構：</p>
+        <pre>{
+  "id": "2125779541952246039",
+  "handle": "karpathy",
+  "author": "Andrej Karpathy",
+  "avatar": "https://pbs.twimg.com/profile_images/...jpg",
+  "created_at": "Thu Nov 26 02:31:52 +0000 2026",
+  "text": "I asked Claude to populate a Civilization-style game map...",
+  "url": "https://x.com/karpathy/status/2125779541952246039",
+  "retweet_count": 2539,
+  "like_count": 29926
+}</pre>
+    </section>
+
+    <section class="panel">
+        <h2>3. 技術選型與實測邊界</h2>
+        <table>
+            <thead>
+                <tr><th>項目</th><th>實作方案</th><th>實測數據 / 邊界</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>爬蟲端</td><td>Apify <code>apidojo/tweet-scraper</code></td><td><code>$0.0004 / 則</code>（Compute Units 扣 <code>0</code>）；免費方案單次硬上限 <code>10 則</code>。</td></tr>
+                <tr><td>排程端</td><td>GitHub Actions (<code>0 0,12 * * *</code>)</td><td>台灣時間 08:00 與 20:00 自動執行；<code>git diff --quiet</code> 避免空提交。</td></tr>
+                <tr><td>資安控管</td><td>GitHub Repository Secrets</td><td>已排除初期明文 Token 觸發 <code>GH013</code> 問題；Token 效期至 <code>2027-03-12</code>。</td></tr>
+                <tr><td>前端渲染</td><td>原生 HTML/JS + Tailwind CDN</td><td>零建置流程；透過 <code>?t=Date.now()</code> 繞過瀏覽器舊快取，通過 <code>node --check</code>。</td></tr>
+            </tbody>
+        </table>
+    </section>
+</div>
+
+<script>
+    const SDD_INFO = {
+        targets: "<strong>1. 讀取追蹤名單：</strong><code>load_targets()</code> 支援帳號字串或完整 X URL；<code>get_latest_date_for_handle()</code> 個別算出每位作者在本地 JSON 裡的最新發文日期（<code>YYYY-MM-DD</code>），新加入的作者則不設限從最新開始抓。",
+        apify: "<strong>2. Apify 輪詢抓取：</strong>POST 至 <code>apidojo~tweet-scraper</code>，查詢帶入 <code>-filter:replies</code> 在源頭省下 70% 回覆費用；每 5 秒查一次狀態直到 <code>SUCCEEDED</code>，並記下該次 <code>usageTotalUsd</code>。",
+        merge: "<strong>3. ID 去重合併排序：</strong>以推文 <code>id</code> 作為 Dictionary Key 合併新舊資料（同步更新最新的愛心/轉推數），依 <code>created_at</code> 由新到舊排序寫回 <code>karpathy_intelligence.json</code>。",
+        limits: "<strong>4. 查詢帳號餘額：</strong>呼叫 <code>GET /v2/users/me/limits</code> 取得本月真實已用額度、剩餘 USD 與週期結束日，寫入 <code>status.json</code> 隨同提交。",
+        cap: "<strong>上限提醒：</strong>若增量抓取回傳筆數 <code>&gt;= 10</code>，表示撞到免費方案單次 10 則天花板，自動將警告寫入 Actions Summary 與 <code>status.json</code>。",
+        pages: "<strong>5. GitHub Pages：</strong><code>index.html</code> 讀取兩份 JSON，動態產生作者切換按鈕與額度狀態列，任何 <code>targets.json</code> 的變動都不需改寫前端。"
+    };
+    const box = document.getElementById('sddDetail');
+    const nodes = document.querySelectorAll('.sdd-node');
+    nodes.forEach(n => {
+        n.addEventListener('click', () => {
+            nodes.forEach(x => x.querySelector('.sdd-box').classList.remove('active'));
+            n.querySelector('.sdd-box').classList.add('active');
+            box.innerHTML = SDD_INFO[n.dataset.key];
+        });
+    });
+</script>
+</body>
+</html>

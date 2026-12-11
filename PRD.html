@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRD 產品需求文件｜AI Leaders OSINT Feed</title>
+    <style>
+        :root {
+            --bg: #0b0f19;
+            --panel: #111827;
+            --card: #1e293b;
+            --border: #334155;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+            --sky: #38bdf8;
+            --emerald: #34d399;
+            --amber: #fbbf24;
+            --purple: #c084fc;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 24px 16px 60px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+            line-height: 1.65;
+        }
+        .wrap { max-width: 1020px; margin: 0 auto; }
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+        h1 { margin: 0; font-size: 1.5rem; color: #f8fafc; }
+        .sub { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+        .nav { display: flex; flex-wrap: wrap; gap: 8px; }
+        .nav a {
+            text-decoration: none;
+            color: var(--text);
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            transition: border-color 0.2s;
+        }
+        .nav a:hover { border-color: var(--sky); color: #fff; }
+        .nav a.active { border-color: var(--sky); color: var(--sky); background: rgba(56,189,248,0.12); }
+
+        .panel {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            margin: 0 0 14px;
+            font-size: 1.15rem;
+            color: var(--sky);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        svg { width: 100%; height: auto; display: block; }
+        .flow-line {
+            fill: none;
+            stroke: var(--sky);
+            stroke-width: 2.5;
+            stroke-dasharray: 8 8;
+            animation: dash 1.3s linear infinite;
+        }
+        .flow-line.future { stroke: var(--purple); opacity: 0.65; }
+        .flow-line.ok { stroke: var(--emerald); }
+        @keyframes dash {
+            from { stroke-dashoffset: 32; }
+            to { stroke-dashoffset: 0; }
+        }
+        .svg-box {
+            fill: #1e293b;
+            stroke: #475569;
+            stroke-width: 2;
+            rx: 12;
+            transition: all 0.25s ease;
+            cursor: pointer;
+        }
+        .svg-box:hover, .svg-box.active {
+            stroke: var(--sky);
+            fill: #1b314b;
+            filter: drop-shadow(0 0 10px rgba(56,189,248,0.35));
+        }
+        .svg-box.phase2 { stroke: var(--purple); stroke-dasharray: 5 4; }
+        .svg-title { fill: #f8fafc; font-size: 13.5px; font-weight: 700; pointer-events: none; }
+        .svg-sub { fill: #94a3b8; font-size: 11px; pointer-events: none; }
+        .pill { fill: #0284c7; rx: 6; }
+        .pill.p2 { fill: #7e22ce; }
+        .pill-text { fill: #fff; font-size: 10px; font-weight: 700; text-anchor: middle; pointer-events: none; }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 14px;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+        }
+        .card .tag {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: rgba(56,189,248,0.16);
+            color: var(--sky);
+            margin-bottom: 8px;
+        }
+        .card h3 { margin: 0 0 6px; font-size: 0.98rem; color: #fff; }
+        .card p { margin: 0; font-size: 0.86rem; color: #cbd5e1; }
+        .detail-box {
+            margin-top: 14px;
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: #0b0f19;
+            border: 1px solid #334155;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+        .detail-box strong { color: var(--emerald); }
+        ul { margin: 8px 0 0; padding-left: 20px; color: #cbd5e1; font-size: 0.9rem; }
+        li { margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <div>
+            <h1>PRD｜產品需求文件（AI Leaders OSINT Feed）</h1>
+            <p class="sub">版本：v1.2（支援多作者名單、增量去重、一日兩次排程、10 則上限提醒與額度追蹤）</p>
+        </div>
+        <nav class="nav">
+            <a href="./index.html">情資看板</a>
+            <a href="./twitter_pipeline_architecture.html">系統流程圖</a>
+            <a href="./PRD.html" class="active">PRD</a>
+            <a href="./SDD.html">SDD</a>
+            <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md" target="_blank">README</a>
+        </nav>
+    </header>
+
+    <section class="panel">
+        <h2>1. 產品演進與痛點解決路徑（點擊節點檢視詳情）</h2>
+        <svg viewBox="0 0 920 260" aria-label="PRD 演進路徑圖">
+            <defs>
+                <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+                </marker>
+                <marker id="arr-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#c084fc" />
+                </marker>
+            </defs>
+
+            <path class="flow-line ok" d="M 215 110 L 265 110" marker-end="url(#arr)" />
+            <path class="flow-line ok" d="M 465 110 L 515 110" marker-end="url(#arr)" />
+            <path class="flow-line future" d="M 715 110 L 755 110" marker-end="url(#arr-p)" />
+
+            <g class="prd-node" data-key="pain">
+                <rect class="svg-box active" x="15" y="55" width="200" height="110" />
+                <rect class="pill" x="27" y="67" width="60" height="18" />
+                <text class="pill-text" x="57" y="80">痛點起點</text>
+                <text class="svg-title" x="27" y="108">X 封鎖傳統爬蟲</text>
+                <text class="svg-sub" x="27" y="128">curl 拿空殼、官方 API</text>
+                <text class="svg-sub" x="27" y="144">要 $100/月、回覆洗版</text>
+            </g>
+
+            <g class="prd-node" data-key="mvp1">
+                <rect class="svg-box" x="265" y="55" width="200" height="110" />
+                <rect class="pill" x="277" y="67" width="76" height="18" />
+                <text class="pill-text" x="315" y="80">PHASE 1.0</text>
+                <text class="svg-title" x="277" y="108">零主機靜態看板</text>
+                <text class="svg-sub" x="277" y="128">Apify + Actions + Pages</text>
+                <text class="svg-sub" x="277" y="144">即時搜尋、-filter:replies</text>
+            </g>
+
+            <g class="prd-node" data-key="mvp2">
+                <rect class="svg-box" x="515" y="55" width="200" height="110" />
+                <rect class="pill" x="527" y="67" width="88" height="18" />
+                <text class="pill-text" x="571" y="80">PHASE 1.2 (現行)</text>
+                <text class="svg-title" x="527" y="108">多名單與額度監控</text>
+                <text class="svg-sub" x="527" y="128">targets.json 增減作者</text>
+                <text class="svg-sub" x="527" y="144">增量去重、10則警告、餘額條</text>
+            </g>
+
+            <g class="prd-node" data-key="phase2">
+                <rect class="svg-box phase2" x="755" y="55" width="150" height="110" />
+                <rect class="pill p2" x="767" y="67" width="76" height="18" />
+                <text class="pill-text" x="805" y="80">PHASE 2</text>
+                <text class="svg-title" x="767" y="108">AI 週報萃取</text>
+                <text class="svg-sub" x="767" y="128">LLM 總結 +</text>
+                <text class="svg-sub" x="767" y="144">Webhook 推播</text>
+            </g>
+        </svg>
+        <div class="detail-box" id="prdDetail">
+            <strong>痛點起點：</strong>直接用 curl 抓 X 只會拿回要求 JS 執行的空殼，Syndication API 頻繁回傳 Rate limit；為追少數 AI 領袖（Karpathy、Andrew Ng）而自架瀏覽器或付費 $100/月官方 API 不符合成本效益。
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>2. 功能需求規格（Functional Requirements）</h2>
+        <div class="cards">
+            <div class="card">
+                <span class="tag">FR-1｜自動排程</span>
+                <h3>每日兩次雲端抓取</h3>
+                <p>透過 GitHub Actions 於台灣時間 08:00 與 20:00（UTC 00:00 / 12:00）自動執行，並支援手動觸發。</p>
+            </div>
+            <div class="card">
+                <span class="tag">FR-2｜多帳號名單</span>
+                <h3>targets.json 自由增減</h3>
+                <p>使用者只需編輯根目錄 <code>targets.json</code>（支援帳號或完整 X 網址），即可增減追蹤對象，免改程式。</p>
+            </div>
+            <div class="card">
+                <span class="tag">FR-3｜增量與降噪</span>
+                <h3>源頭過濾 ＋ ID 去重合併</h3>
+                <p>查詢帶入 <code>-filter:replies</code> 省額度並保留轉推；依各作者最新日期增量抓取，再以推文 <code>id</code> 合併保留歷史。</p>
+            </div>
+            <div class="card">
+                <span class="tag">FR-4｜上限提醒</span>
+                <h3>10 則免費天花板偵測</h3>
+                <p>實測確認 Apify 免費方案單次最多吐 10 則；增量抓取若抓滿 10 則，自動於 Actions Summary 與看板亮警告。</p>
+            </div>
+            <div class="card">
+                <span class="tag">FR-5｜額度透明化</span>
+                <h3>花費與剩餘額度即時查</h3>
+                <p>每次執行自動查詢帳號餘額並寫入 <code>status.json</code>，於看板顯示本次花費、本月已用與剩餘 USD。</p>
+            </div>
+            <div class="card">
+                <span class="tag">FR-6｜靜態看板</span>
+                <h3>作者切換 ＋ 關鍵字搜尋</h3>
+                <p>GitHub Pages 託管 <code>index.html</code>，依資料動態產生作者篩選標籤，支援跨作者即時關鍵字過濾。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>3. 非功能性需求與邊界限制</h2>
+        <ul>
+            <li><strong>資安防護</strong>：<code>APIFY_TOKEN</code> 嚴禁寫入程式碼或 Git 歷史，統一由 GitHub Repository Secrets 注入。</li>
+            <li><strong>零主機維運</strong>：運算（Actions）、儲存（Git JSON）、託管（Pages）全數跑在 GitHub 免費公開架構。</li>
+            <li><strong>成本與單次上限</strong>：<code>apidojo/tweet-scraper</code> 每 1,000 則 <code>$0.40</code>（每月 <code>$5.00</code> 免費額度約可抓 <code>12,500</code> 則）；免費方案單次執行上限 10 則，透過一天兩次排程將單人單日安全容納量提升至 20 則。</li>
+        </ul>
+    </section>
+</div>
+
+<script>
+    const INFO = {
+        pain: "<strong>痛點起點：</strong>直接用 curl 抓 X 只會拿回要求 JS 執行的空殼，Syndication API 頻繁回傳 Rate limit；為追少數 AI 領袖（Karpathy、Andrew Ng）而自架瀏覽器或付費 $100/月官方 API 不符合成本效益。",
+        mvp1: "<strong>Phase 1.0（已上線）：</strong>建立 Apify + Python + GitHub Actions + GitHub Pages 零伺服器管線，解決 file:// CORS 限制與 JS 語法問題，先確保穩定產出乾淨 JSON。",
+        mvp2: "<strong>Phase 1.2（目前版本）：</strong>抽離 targets.json 追蹤名單（Karpathy + Andrew Ng）、加上 -filter:replies 與 start 日期增量合併、一天兩次排程，並加入 10 則上限提醒與 status.json 餘額顯示。",
+        phase2: "<strong>Phase 2（後續規劃）：</strong>待歷史 JSON 累積穩定後，再接上 LLM 產出每週重點摘要 Markdown 與 Discord / Telegram 推播。"
+    };
+    const box = document.getElementById('prdDetail');
+    const nodes = document.querySelectorAll('.prd-node');
+    nodes.forEach(n => {
+        n.addEventListener('click', () => {
+            nodes.forEach(x => x.querySelector('.svg-box').classList.remove('active'));
+            n.querySelector('.svg-box').classList.add('active');
+            box.innerHTML = INFO[n.dataset.key];
+        });
+    });
+</script>
+</body>
+</html>
