@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-12-11 21:00:59 UTC",
+  "total_tweets": 14,
+  "this_run_usd": 0.0048,
+  "balance": {
+    "monthly_limit_usd": 5.0,
+    "monthly_used_usd": 0.0089,
+    "monthly_remaining_usd": 4.9911,
+    "cycle_end": "2027-01-10"
+  },
+  "runs": [],
+  "warnings": []
+}

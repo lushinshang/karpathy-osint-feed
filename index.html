@@ -81,7 +81,10 @@
         </div>
 
         <!-- 動態作者篩選標籤 -->
-        <div id="authorFilters" class="flex flex-wrap items-center gap-2 mb-6"></div>
+        <div id="authorFilters" class="flex flex-wrap items-center gap-2 mb-4"></div>
+
+        <!-- 額度與上限狀態列 -->
+        <div id="quotaBar" class="hidden mb-6 px-4 py-2.5 rounded-xl bg-gray-900/80 border border-cyber-border text-xs text-gray-400 flex flex-wrap items-center justify-between gap-2"></div>
 
         <!-- 推文卡片列表 -->
         <div id="feedContainer" class="space-y-4"></div>
@@ -93,6 +96,7 @@
         const searchInput = document.getElementById('searchInput');
         const statusBadge = document.getElementById('statusBadge');
         const authorFiltersEl = document.getElementById('authorFilters');
+        const quotaBar = document.getElementById('quotaBar');
 
         let allTweets = [];
         let selectedHandle = 'ALL';
@@ -111,6 +115,31 @@
 
             renderAuthorFilters();
             applyFilters();
+            loadStatusBar();
+        }
+
+        async function loadStatusBar() {
+            try {
+                const res = await fetch('status.json?t=' + Date.now());
+                if (!res.ok) return;
+                const st = await res.json();
+                const bal = st.balance;
+                let leftHtml = `<span><i class="fa-solid fa-coins text-yellow-400 mr-1.5"></i>本次花費 <strong class="text-white">$${(st.this_run_usd || 0).toFixed(4)}</strong>`;
+                if (bal) {
+                    leftHtml += ` · 本月已用 <strong class="text-white">$${bal.monthly_used_usd.toFixed(4)}</strong> / 剩餘 <strong class="text-emerald-400">$${bal.monthly_remaining_usd.toFixed(4)}</strong>（額度 $${bal.monthly_limit_usd.toFixed(2)}，至 ${bal.cycle_end}）`;
+                }
+                leftHtml += '</span>';
+
+                let rightHtml = `<span class="text-gray-500">更新：${st.updated_at || '-'}</span>`;
+                if (st.warnings && st.warnings.length > 0) {
+                    rightHtml = `<span class="text-amber-400 font-medium"><i class="fa-solid fa-triangle-exclamation mr-1"></i>${st.warnings.join('；')}</span>`;
+                }
+
+                quotaBar.innerHTML = leftHtml + rightHtml;
+                quotaBar.classList.remove('hidden');
+            } catch (e) {
+                console.debug('status.json 尚未產生', e);
+            }
         }
 
         function renderAuthorFilters() {
