@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karpathy Intelligence Feed</title>
-    <!-- 使用 Tailwind CSS 快速建構現代化且有科技感的 UI -->
+    <title>AI Leaders OSINT Feed</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -25,14 +24,13 @@
             }
         }
     </script>
-    <!-- 引入 FontAwesome 圖示 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
         .tweet-text a { color: #38BDF8; text-decoration: none; }
         .tweet-text a:hover { text-decoration: underline; }
         .glass-panel {
-            background: rgba(17, 24, 39, 0.7);
+            background: rgba(17, 24, 39, 0.78);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(31, 41, 55, 1);
         }
@@ -48,15 +46,15 @@
                     <i class="fa-solid fa-robot"></i>
                 </div>
                 <div>
-                    <h1 class="text-xl font-bold text-cyber-highlight tracking-wide">Karpathy OSINT Feed</h1>
+                    <h1 class="text-xl font-bold text-cyber-highlight tracking-wide">AI Leaders OSINT Feed</h1>
                     <p class="text-xs text-cyber-primary">Agentic Intelligence Dashboard</p>
                 </div>
             </div>
-            
+
             <!-- 搜尋框 -->
             <div class="relative w-full md:w-96">
                 <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
-                <input type="text" id="searchInput" placeholder="搜尋推文關鍵字 (例: LLM, agent, coding)..." 
+                <input type="text" id="searchInput" placeholder="搜尋推文關鍵字 (例: LLM, agent, Claude)..."
                        class="w-full bg-gray-900 border border-cyber-border text-sm rounded-lg focus:ring-cyber-primary focus:border-cyber-primary block pl-10 p-2.5 text-white placeholder-gray-500 transition-colors">
             </div>
         </div>
@@ -64,8 +62,8 @@
 
     <!-- 主要內容區 -->
     <main class="max-w-5xl mx-auto px-4 py-8">
-        
-        <div class="flex flex-wrap justify-between items-center gap-3 mb-6">
+
+        <div class="flex flex-wrap justify-between items-center gap-3 mb-4">
             <h2 class="text-lg font-semibold text-cyber-highlight">
                 <i class="fa-solid fa-satellite-dish mr-2 text-cyber-primary"></i>最新攔截情資
             </h2>
@@ -82,45 +80,91 @@
             </div>
         </div>
 
+        <!-- 動態作者篩選標籤 -->
+        <div id="authorFilters" class="flex flex-wrap items-center gap-2 mb-6"></div>
+
         <!-- 推文卡片列表 -->
-        <div id="feedContainer" class="space-y-4">
-            <!-- 卡片會由 JS 動態生成於此 -->
-        </div>
+        <div id="feedContainer" class="space-y-4"></div>
 
     </main>
 
     <script>
-        // DOM 元素
         const feedContainer = document.getElementById('feedContainer');
         const searchInput = document.getElementById('searchInput');
         const statusBadge = document.getElementById('statusBadge');
-        
-        // 存放原始資料
-        let allTweets = [];
+        const authorFiltersEl = document.getElementById('authorFilters');
 
-        // 初始化
+        let allTweets = [];
+        let selectedHandle = 'ALL';
+
         async function init() {
             try {
-                // 嘗試讀取本地 JSON 檔 (由 Python 腳本產生)
                 const response = await fetch('karpathy_intelligence.json?t=' + Date.now());
                 if (!response.ok) throw new Error('File not found');
-                
                 allTweets = await response.json();
-                updateStatus('上線中 (即時資料)', 'success');
+                updateStatus('上線中 (即時資料 · ' + allTweets.length + ' 則)', 'success');
             } catch (error) {
-                console.warn("無法讀取 karpathy_intelligence.json，載入展示用 Mock 資料", error);
-                // 備用展示資料 (當 JSON 還沒產生時，讓畫面有東西可看)
+                console.warn('無法讀取 karpathy_intelligence.json，載入展示用 Mock 資料', error);
                 allTweets = getMockData();
                 updateStatus('展示模式 (Mock Data)', 'warning');
             }
-            
-            renderFeed(allTweets);
+
+            renderAuthorFilters();
+            applyFilters();
         }
 
-        // 渲染列表
+        function renderAuthorFilters() {
+            const handlesMap = new Map();
+            allTweets.forEach(t => {
+                const handle = t.handle || 'karpathy';
+                const author = t.author || handle;
+                if (!handlesMap.has(handle)) {
+                    handlesMap.set(handle, { handle, author, count: 0 });
+                }
+                handlesMap.get(handle).count += 1;
+            });
+
+            authorFiltersEl.innerHTML = '';
+
+            const allBtn = createFilterBtn('ALL', '全部 (' + allTweets.length + ')');
+            authorFiltersEl.appendChild(allBtn);
+
+            handlesMap.forEach(info => {
+                const label = '@' + info.handle + ' (' + info.count + ')';
+                authorFiltersEl.appendChild(createFilterBtn(info.handle, label));
+            });
+        }
+
+        function createFilterBtn(handle, label) {
+            const btn = document.createElement('button');
+            const isActive = selectedHandle === handle;
+            btn.className = isActive
+                ? 'px-3 py-1.5 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors'
+                : 'px-3 py-1.5 text-xs font-medium rounded-full bg-cyber-card text-gray-300 border border-cyber-border hover:border-cyber-primary/60 transition-colors';
+            btn.textContent = label;
+            btn.addEventListener('click', () => {
+                selectedHandle = handle;
+                renderAuthorFilters();
+                applyFilters();
+            });
+            return btn;
+        }
+
+        function applyFilters() {
+            const keyword = searchInput.value.toLowerCase().trim();
+            const filtered = allTweets.filter(t => {
+                const handle = t.handle || 'karpathy';
+                const matchAuthor = selectedHandle === 'ALL' || handle === selectedHandle;
+                const haystack = (t.text + ' ' + (t.author || '') + ' ' + handle).toLowerCase();
+                const matchKeyword = !keyword || haystack.includes(keyword);
+                return matchAuthor && matchKeyword;
+            });
+            renderFeed(filtered);
+        }
+
         function renderFeed(tweets) {
             feedContainer.innerHTML = '';
-            
+
             if (tweets.length === 0) {
                 feedContainer.innerHTML = `
                     <div class="text-center py-12 bg-cyber-card rounded-xl border border-cyber-border">
@@ -131,39 +175,39 @@
             }
 
             tweets.forEach(tweet => {
-                // 簡單格式化時間
                 const dateObj = new Date(tweet.created_at);
                 const dateStr = isNaN(dateObj) ? tweet.created_at : dateObj.toLocaleString('zh-TW', {
                     month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
                 });
 
-                // 將換行符號轉為 <br>
-                const formattedText = tweet.text.replace(/\n/g, '<br>');
-
-                const tweetUrl = tweet.url || ('https://x.com/karpathy/status/' + tweet.id);
+                const handle = tweet.handle || 'karpathy';
+                const author = tweet.author || (handle === 'karpathy' ? 'Andrej Karpathy' : handle);
+                const avatar = tweet.avatar || 'https://unavatar.io/x/' + handle;
+                const formattedText = (tweet.text || '').replace(/\n/g, '<br>');
+                const tweetUrl = tweet.url || ('https://x.com/' + handle + '/status/' + tweet.id);
 
                 const card = document.createElement('div');
-                card.className = "bg-cyber-card border border-cyber-border rounded-xl p-5 hover:border-cyber-primary/50 transition-colors shadow-lg";
+                card.className = 'bg-cyber-card border border-cyber-border rounded-xl p-5 hover:border-cyber-primary/50 transition-colors shadow-lg';
                 card.innerHTML = `
                     <div class="flex justify-between items-start mb-3">
                         <div class="flex items-center gap-2">
                             <div class="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center overflow-hidden">
-                                <img src="https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg" alt="Avatar" class="w-full h-full object-cover">
+                                <img src="${avatar}" alt="${author}" class="w-full h-full object-cover" onerror="this.style.display='none'">
                             </div>
                             <div>
-                                <div class="font-bold text-cyber-highlight text-sm">Andrej Karpathy</div>
-                                <div class="text-xs text-gray-500">@karpathy</div>
+                                <div class="font-bold text-cyber-highlight text-sm">${author}</div>
+                                <div class="text-xs text-gray-500">@${handle}</div>
                             </div>
                         </div>
                         <div class="text-xs text-gray-500 flex items-center gap-1">
                             <i class="fa-regular fa-clock"></i> ${dateStr}
                         </div>
                     </div>
-                    
+
                     <div class="tweet-text text-sm md:text-base text-gray-300 leading-relaxed mb-4">
                         ${formattedText}
                     </div>
-                    
+
                     <div class="flex items-center justify-between border-t border-cyber-border pt-3">
                         <div class="flex gap-4 text-xs text-gray-400">
                             <span class="hover:text-green-400 transition-colors cursor-help" title="Retweets">
@@ -173,7 +217,7 @@
                                 <i class="fa-regular fa-heart mr-1"></i> ${formatNumber(tweet.like_count)}
                             </span>
                         </div>
-                        <a href="${tweetUrl}" target="_blank" 
+                        <a href="${tweetUrl}" target="_blank"
                            class="text-xs text-cyber-primary hover:text-white transition-colors bg-cyber-primary/10 px-3 py-1.5 rounded-full border border-cyber-primary/30 hover:bg-cyber-primary/30">
                             <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> 查看原文
                         </a>
@@ -183,25 +227,18 @@
             });
         }
 
-        // 搜尋監聽
-        searchInput.addEventListener('input', (e) => {
-            const keyword = e.target.value.toLowerCase();
-            const filtered = allTweets.filter(t => t.text.toLowerCase().includes(keyword));
-            renderFeed(filtered);
-        });
+        searchInput.addEventListener('input', applyFilters);
 
-        // 工具函數：狀態標籤更新
         function updateStatus(text, type) {
             if (type === 'success') {
-                statusBadge.className = "px-3 py-1 text-xs rounded-full bg-green-500/10 text-green-400 border border-green-500/30";
+                statusBadge.className = 'px-3 py-1 text-xs rounded-full bg-green-500/10 text-green-400 border border-green-500/30';
                 statusBadge.innerHTML = `<i class="fa-solid fa-check-circle mr-1"></i> ${text}`;
             } else {
-                statusBadge.className = "px-3 py-1 text-xs rounded-full bg-yellow-500/10 text-yellow-400 border border-yellow-500/30";
+                statusBadge.className = 'px-3 py-1 text-xs rounded-full bg-yellow-500/10 text-yellow-400 border border-yellow-500/30';
                 statusBadge.innerHTML = `<i class="fa-solid fa-triangle-exclamation mr-1"></i> ${text}`;
             }
         }
 
-        // 工具函數：數字格式化 (例如 1200 -> 1.2K)
         function formatNumber(num) {
             if (!num) return 0;
             if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
@@ -209,37 +246,21 @@
             return num;
         }
 
-        // 提供展示用假資料 (如果沒有 JSON 檔)
         function getMockData() {
             return [
                 {
-                    id: "mock1",
+                    id: 'mock1',
+                    handle: 'karpathy',
+                    author: 'Andrej Karpathy',
                     created_at: new Date().toISOString(),
-                    text: "Programming is changing rapidly. The era of writing code line by line is ending. We are moving into 'vibe coding', where humans define the constraints, write prompts, and let LLM Swarms handle the implementation details. 🌊🤖\\n\\nIf you're not using agents yet, you're missing out.",
-                    url: "https://x.com/karpathy",
+                    text: 'Programming is changing rapidly. We are moving into vibe coding.',
+                    url: 'https://x.com/karpathy',
                     retweet_count: 1245,
                     like_count: 8540
-                },
-                {
-                    id: "mock2",
-                    created_at: new Date(Date.now() - 86400000).toISOString(),
-                    text: "Building @EurekaLabsAI. We are trying to figure out what AI-native education looks like. It's not just a chatbot wrapped around a textbook. It's about highly personalized, infinitely patient teachers for everyone.",
-                    url: "https://x.com/karpathy",
-                    retweet_count: 890,
-                    like_count: 5120
-                },
-                {
-                    id: "mock3",
-                    created_at: new Date(Date.now() - 172800000).toISOString(),
-                    text: "A lot of my token throughput these days has shifted from generating code to knowledge synthesis. I use LLMs to continuously reshape and organize my personal notes.",
-                    url: "https://x.com/karpathy",
-                    retweet_count: 3210,
-                    like_count: 15400
                 }
             ];
         }
 
-        // 啟動
         init();
     </script>
 </body>

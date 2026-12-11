@@ -25,8 +25,9 @@ flowchart TD
 
 | 檔案 / 目錄 | 用途 |
 | --- | --- |
-| [index.html](./index.html) | 靜態情資看板前端（Tailwind CSS + 原生 JS，支援關鍵字即時過濾） |
-| [fetch_tweets.py](./fetch_tweets.py) | 呼叫 Apify `apidojo/tweet-scraper` 並過濾 `isReply` 的資料清洗腳本 |
+| [index.html](./index.html) | 靜態情資看板前端（支援多作者切換與關鍵字即時過濾） |
+| [targets.json](./targets.json) | 追蹤帳號清單（可隨時增減 X 帳號，支援直接貼 `@handle` 或網址） |
+| [fetch_tweets.py](./fetch_tweets.py) | 讀取 `targets.json`，以 `-filter:replies` ＋ 起始日期增量抓取並合併去重 |
 | [karpathy_intelligence.json](./karpathy_intelligence.json) | 清洗後的最新推文 JSON 資料集 |
 | [.github/workflows/update_feed.yml](./.github/workflows/update_feed.yml) | 每日排程（`0 8 * * *` UTC）與手動觸發自動化 Workflow |
 | [twitter_pipeline_architecture.html](./twitter_pipeline_architecture.html) | 可點擊節點與自動導覽的互動式系統架構圖 |

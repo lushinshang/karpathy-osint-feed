@@ -1,10 +1,57 @@
 [
   {
+    "id": "2131430554851811792",
+    "handle": "karpathy",
+    "author": "Andrej Karpathy",
+    "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg",
+    "created_at": "Fri Dec 11 16:46:58 +0000 2026",
+    "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
+    "url": "https://x.com/karpathy/status/2131430554851811792",
+    "retweet_count": 184,
+    "like_count": 0
+  },
+  {
+    "id": "2131164355777700156",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Thu Dec 10 23:09:12 +0000 2026",
+    "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
+    "url": "https://x.com/AndrewYNg/status/2131164355777700156",
+    "retweet_count": 595,
+    "like_count": 5434
+  },
+  {
+    "id": "2130005290460541181",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Mon Dec 07 18:23:29 +0000 2026",
+    "text": "We just launched “Agent Harness Engineering”, a short course on the basics of building an agent harness. New: This comes with a Practice Build environment (shown in the image) in which you can prompt a coding agent to build a harness; and as you build, a separate AI guide the green area) watches over your shoulder, gives suggestions, and cheers your progress. This is a new way to practice AI Engineering skills. Please check it out! \nhttps://t.co/SI3DV3NCrP",
+    "url": "https://x.com/AndrewYNg/status/2130005290460541181",
+    "retweet_count": 686,
+    "like_count": 5512
+  },
+  {
+    "id": "2127895067151225017",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Tue Dec 01 22:38:13 +0000 2026",
+    "text": "A great step for the open weight model movement!",
+    "url": "https://x.com/AndrewYNg/status/2127895067151225017",
+    "retweet_count": 202,
+    "like_count": 4519
+  },
+  {
     "id": "2127439959070277764",
+    "handle": "karpathy",
+    "author": "Andrej Karpathy",
+    "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg",
     "created_at": "Mon Nov 30 16:29:46 +0000 2026",
     "text": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now…",
     "url": "https://x.com/karpathy/status/2127439959070277764",
-    "retweet_count": 2395,
+    "retweet_count": 2397,
     "like_count": 0
   },
   {
@@ -13,7 +60,21 @@
     "text": "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :)\n\n- 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA, CDC...\n- Real elevation, land cover, GDP, jobs, power plants, mines, ports, airports, bases, parks, universities, freight flows, disasters; all reconciled onto one 25 km hex grid.\n- The data is converted into Civilization language, e.g. Gold yield is GDP. A city's districts are its real industry specializations: San Jose gets a Campus, Detroit is \"Motor city\". Its citizens are its real workforce: 1 in 4 San Jose workers are engineers, coders or scientists, against 1 in 14 nationally. Wonders are chosen by published rules, such as national parks by visitor numbers and universities by R&D spending, etc etc.\n- 19 lenses (income, degrees, faith, disasters…), a City View for 524 metros, and nine advisors plus an Explorer. The Explorer turns any column for any of 3,100+ counties into a table and scatter plot, linked to the map.\n- Claude decided to skip a few states and territories sry\n- Built using Claude Code desktop app, Opus 5.5 on medium and turning on ultracode.\n\nIt's deployed here: https://t.co/QMhmafXMj5 and the \"?\" has the source link too. I don't exactly know where I was going with this but it's really fun to browse and play with. Possibly it can be expanded or built into a game. I only have half of my weekly Claude quote left though so someone else will have to take over :D. Claude also made a trailer:",
     "url": "https://x.com/karpathy/status/2125779541952246039",
     "retweet_count": 2539,
-    "like_count": 29926
+    "like_count": 29926,
+    "handle": "karpathy",
+    "author": "Andrej Karpathy",
+    "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg"
+  },
+  {
+    "id": "2123632769897255165",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Fri Nov 20 04:21:22 +0000 2026",
+    "text": "RT @ClementDelangue: At @dealbook with @AndrewYNg to spread the open science and opensource AI gospel. More important than ever! https://t.…",
+    "url": "https://x.com/AndrewYNg/status/2123632769897255165",
+    "retweet_count": 30,
+    "like_count": 572
   },
   {
     "id": "2119114537442189652",
@@ -21,6 +82,75 @@
     "text": "Earlier this week Tristan published his top YouTube channels:\nhttps://t.co/NZ3UCNo6cT\nWhich looked excellent so clearly I had to turn it into TristanTube:\nhttps://t.co/l0KyW1WdNH\n47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes)",
     "url": "https://x.com/karpathy/status/2119114537442189652",
     "retweet_count": 813,
-    "like_count": 9776
+    "like_count": 9776,
+    "handle": "karpathy",
+    "author": "Andrej Karpathy",
+    "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg"
+  },
+  {
+    "id": "2118069849142558737",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Wed Nov 04 19:56:18 +0000 2026",
+    "text": "Join me and 2000 other AI engineers and builders at AI Dev in New York City, Nov 30-Dec 1!\n\nA LinkedIn study found that over July-September, the job title AI Engineer has been one of the 10 fastest-growing occupations in seven major economies. AI engineering has become a core skill for all software work, and AI Dev is designed to help you develop it.\n\nOur sessions give you hands-on practice with:\n- Coding agents and harness design: Harness tuning, repository context, autonomous coding\n- Agent memory and knowledge graphs: GraphRAG, vector search, persistent memory, hybrid retrieval\n- Agents in production: Evals, observability, simulated testing, browser and voice agents\n\n@ylecun and I will also talk about what’s next in world models and physical AI.\n\nI hope to see you there!\n\nTickets: https://t.co/i4bQevDG4i",
+    "url": "https://x.com/AndrewYNg/status/2118069849142558737",
+    "retweet_count": 34,
+    "like_count": 479
+  },
+  {
+    "id": "2104967263757713432",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Tue Sep 29 16:11:18 +0000 2026",
+    "text": "Workera is being acquired by Pearson! It's been a privilege to support CEO @kiankatan and the whole Workera team through this journey. Back in 2019, Kian had the insight that rigorous skills measurements would be important. With recent advances in AI, this is now more true than ever. Workera's technologies for rigorously measuring people's skills in different tasks and job roles are helping many businesses understand where their employees are strong and where there are areas for development. \n\nWith Workera and Pearson combining forces, I'm delighted that under @omarabbosh and Kian's leadership. Workera now has the potential to support an even larger number of people and businesses. Thank you, Kian and the Workera team for having me serve as the company's chairman, for launching Workera out of https://t.co/zpIxRSuky4 and AI Fund, for your friendship over the years, and for your important work advancing assessments.",
+    "url": "https://x.com/AndrewYNg/status/2104967263757713432",
+    "retweet_count": 27,
+    "like_count": 315
+  },
+  {
+    "id": "2104660347730969087",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Mon Sep 28 19:51:44 +0000 2026",
+    "text": "The OpenAI-Hugging Face hack was enabled by weak sandboxing. It is great that Nvidia is releasing open source tools for sandboxing AI agents. OpenWorker, our open-source agent harness supporting cybersecurity workflows, is proud to support this.\n\nA sandbox gives an agent limited permissions. OpenWorker is building on Nvidia OpenShell and will support running each agent's commands inside a sandbox. Only the files relevant to the task go in. Secret API keys, your web browser login credentials, the ability to access arbitrary websites, are inaccessible to the agent by default. These restrictions are implemented in deterministic code rather than by prompting an LLM, which can make mistakes or be susceptible to prompt injections. Further, all actions are logged for monitoring and audit.\n\nI'm grateful for @JensenHuang's leadership making AI agents more secure. OpenWorker (which @rohitcprasad and I are working on) will continue to improve security for agents.",
+    "url": "https://x.com/AndrewYNg/status/2104660347730969087",
+    "retweet_count": 383,
+    "like_count": 2984
+  },
+  {
+    "id": "2102452386698817972",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Tue Sep 22 17:38:05 +0000 2026",
+    "text": "RT @elonmusk: Interesting perspective",
+    "url": "https://x.com/AndrewYNg/status/2102452386698817972",
+    "retweet_count": 1202,
+    "like_count": 12814
+  },
+  {
+    "id": "2102140576498065758",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Mon Sep 21 20:59:03 +0000 2026",
+    "text": "The loudest voices stoking fears about AI dangers have made tremendous headway in the past two weeks. AI technology has not taken some unexpected, dangerous turn, but the hype around it — propelled by what appears to be a well orchestrated PR campaign — has drummed up considerable fear. I worry that it represents a setback for our field.\n\nI have written frequently that fears of AI are overhyped. AI’s capabilities can be uncannily human-like and unpredictable, and it’s rational to worry when people who are directly involved express concerns. But I see the problems as a sign of the engineering work that ahead, rather than insurmountable barriers or the sky falling. AI technology continues to advance — which is a good thing! — but technical advances, poorly understood by the public, give those who seek to generate hype repeated opportunities to do so.\n\nFirst, I don’t see any step up in the risk of human extinction from AI compared to a few months ago. The theories about this remain the same fantastical, science fiction scenarios as a few months ago. The biggest change in AI risk is its cybersecurity capabilities — a topic which we should take seriously — but this, too, will not lead to the end of the world.\n\nThe most notable recent event leading to increased fear was when an OpenAI team deployed an agent swarm that hacked into Hugging Face. Much of the popular press contained significant hype. For example, some publications reported that a swarm of 1,200 agents carried out the attack. While this was technically accurate, as I write this, I have about 1,300 processes running on my laptop. Yes, the ability to get large swarms of agents to work in parallel on a task is a significant technical advance, And, in computing, many processes run at the same time. So this shouldn’t be seen as some magical capability.\n\nAdditionally, OpenAI’s buggy sandboxing and monitoring processes were key to enabling this incident. Fixing these bugs and putting in place improved monitoring would be appropriate fixes, not pausing AI. There are many well known ways to attack software systems. The main advantage of AI agents is that they are relentless. They will tirelessly try many tactics — and have the patience to chain vulnerabilities together — that previously would have taken an infeasible amount of human effort. But in the long term, I believe the advantage will lie with defenders (because they have more information with which to identify bugs, which they can fix), but the cyber-threat landscape has changed significantly. There are still bottlenecks to identifying and exploiting a vulnerability. AI agents still have to try a lot of things to see what works, and taking these actions takes time and might be detected by defenders. This is why, even though it is now easy to obtain versions of leading open weight models that have had their guardrails removed or weakened, so they will not refuse to try to execute cyber attacks, the world has not ended.\n\nI am also concerned about the anthropomorphization of AI in a lot of reporting, where LLMs and agents are unnecessarily treated as if they were people. If I wield a hammer, miss a nail, and accidentally dent the wall, it’s not the fault of the hammer. The problem lies in how I used the hammer. Similarly, if I prompt an agent and it hacks into someone else’s system, the responsibility lies with me, not the agent.\n\nOf course, we want to build systems that are as safe and predictable as possible. (For example, an unsafe hammer would be one whose head randomly flies off under normal use.) Today’s agentic systems are not predictable, but I see no reason why, by applying sound engineering practices, we won’t be able to make them extremely safe to use. One new element in the forecasts of AI-enabled doom is AI companies disclaiming responsibility for their own products. “I didn’t do it; my out-of-control agent did!” There’s a balance to be struck between the responsibility of the tool maker and the tool user, but when something goes wrong, let’s hold the people building and/or using the hammer responsible, rather than the hammer. (By the way, if you’re worried about AI bioweapon risk, David Bellamy has a great post on why this, too, is overhyped. Briefly, the bottleneck in building a bioweapon is not intelligence, but lab work and manufacturing.)\n\nPausing AI progress will create much more harm than benefit. First, our adversaries will certainly not slow down. Second, engineering requires discovering problems empirically so we can fix them. If we pause AI by a decade, we will also delay finding and implementing safety engineering fixes by about the same duration.\n\nOf course, the incentive to stoke fears — for regulatory capture, to garner attention, or to make one’s technology seem more powerful — remains the same as before. Disclaiming responsibility is a new one. Taking a hard technical look at the actual risks however, I see little factual basis for the degree of fear that’s been stoked up. We still have hard research and engineering work ahead to improve AI safety, but the beneficial applications continue to vastly outweigh the risks, and we should keep building.\n\n[Original text (with links): https://t.co/jni2tWazAH ]",
+    "url": "https://x.com/AndrewYNg/status/2102140576498065758",
+    "retweet_count": 1843,
+    "like_count": 8840
+  },
+  {
+    "id": "2098459474608672916",
+    "handle": "AndrewYNg",
+    "author": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
+    "created_at": "Fri Sep 11 17:11:40 +0000 2026",
+    "text": "With AI Engineering skills, you actively shape the build: You influence what gets built, and drive the build loop. Here're key skills to do this. https://t.co/sysOYdzuZY",
+    "url": "https://x.com/AndrewYNg/status/2098459474608672916",
+    "retweet_count": 709,
+    "like_count": 4710
   }
 ]
