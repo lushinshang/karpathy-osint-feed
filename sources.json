@@ -15,7 +15,7 @@
       "source_type": "paper",
       "source_name": "Hugging Face Daily Papers",
       "adapter": "hf_papers",
-      "enabled": false,
+      "enabled": true,
       "endpoint": "https://huggingface.co/api/daily_papers?limit=15",
       "uses_apify_budget": false
     },
@@ -24,7 +24,7 @@
       "source_type": "repository",
       "source_name": "GitHub Trending",
       "adapter": "github_trending",
-      "enabled": false,
+      "enabled": true,
       "languages": ["python", "rust", "typescript"],
       "uses_apify_budget": false
     },
@@ -33,7 +33,7 @@
       "source_type": "article",
       "source_name": "電子報與官方部落格",
       "adapter": "rss",
-      "enabled": false,
+      "enabled": true,
       "feeds": [
         { "id": "latent-space", "name": "Latent Space", "url": "https://www.latent.space/feed" },
         { "id": "ahead-of-ai", "name": "Ahead of AI", "url": "https://magazine.sebastianraschka.com/feed" },

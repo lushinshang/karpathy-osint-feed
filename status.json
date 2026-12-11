@@ -9,5 +9,24 @@
     "cycle_end": "2027-01-10"
   },
   "runs": [],
-  "warnings": []
+  "warnings": [],
+  "sources": {
+    "huggingface-daily-papers": {
+      "state": "succeeded",
+      "fetched": 15,
+      "last_success_at": "2026-12-11T22:49:45Z"
+    },
+    "github-trending": {
+      "state": "succeeded",
+      "fetched": 24,
+      "last_success_at": "2026-12-11T22:49:45Z"
+    },
+    "rss-blogs": {
+      "state": "succeeded",
+      "fetched": 30,
+      "last_success_at": "2026-12-11T22:49:45Z"
+    }
+  },
+  "total_feed_items": 83,
+  "free_sources_updated_at": "2026-12-11T22:49:52Z"
 }

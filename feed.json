@@ -1,7 +1,1149 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T22:46:46Z",
+  "generated_at": "2026-12-11T22:49:52Z",
   "items": [
+    {
+      "id": "github:langbot-app/LangBot",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/langbot-app/LangBot",
+      "title": {
+        "original": "langbot-app/LangBot",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:8ea03b416bd8b187"
+      },
+      "authors": [
+        "langbot-app"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 1555,
+        "total_stars": 22987
+      },
+      "source_metadata": {
+        "repo": "langbot-app/LangBot",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 1
+      }
+    },
+    {
+      "id": "github:KKKKhazix/khazix-skills",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/KKKKhazix/khazix-skills",
+      "title": {
+        "original": "KKKKhazix/khazix-skills",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:c60ab779dcce45e0"
+      },
+      "authors": [
+        "KKKKhazix"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 175,
+        "total_stars": 23443
+      },
+      "source_metadata": {
+        "repo": "KKKKhazix/khazix-skills",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 2
+      }
+    },
+    {
+      "id": "github:hindsightai/hindsight",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/hindsightai/hindsight",
+      "title": {
+        "original": "hindsightai/hindsight",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Hindsight: Agent Memory That Learns",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:8eb7a5e5189b9ccf"
+      },
+      "authors": [
+        "hindsightai"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 1288,
+        "total_stars": 70770
+      },
+      "source_metadata": {
+        "repo": "hindsightai/hindsight",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 3
+      }
+    },
+    {
+      "id": "github:forcedotcom/sf-skills",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/forcedotcom/sf-skills",
+      "title": {
+        "original": "forcedotcom/sf-skills",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4b09e3ea28877498"
+      },
+      "authors": [
+        "forcedotcom"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 213,
+        "total_stars": 1502
+      },
+      "source_metadata": {
+        "repo": "forcedotcom/sf-skills",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 4
+      }
+    },
+    {
+      "id": "github:MervinPraison/PraisonAI",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/MervinPraison/PraisonAI",
+      "title": {
+        "original": "MervinPraison/PraisonAI",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:0f08724708a689eb"
+      },
+      "authors": [
+        "MervinPraison"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 24,
+        "total_stars": 10030
+      },
+      "source_metadata": {
+        "repo": "MervinPraison/PraisonAI",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 5
+      }
+    },
+    {
+      "id": "github:BitterSecurity/Decepticon",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/BitterSecurity/Decepticon",
+      "title": {
+        "original": "BitterSecurity/Decepticon",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Autonomous Hacking Agent for Red Team",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:212aaeb42973109d"
+      },
+      "authors": [
+        "BitterSecurity"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 461,
+        "total_stars": 11015
+      },
+      "source_metadata": {
+        "repo": "BitterSecurity/Decepticon",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 6
+      }
+    },
+    {
+      "id": "github:freqtrade/freqtrade",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/freqtrade/freqtrade",
+      "title": {
+        "original": "freqtrade/freqtrade",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Free, open source crypto trading bot",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:83f10988284a9bb9"
+      },
+      "authors": [
+        "freqtrade"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 50,
+        "total_stars": 57842
+      },
+      "source_metadata": {
+        "repo": "freqtrade/freqtrade",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 7
+      }
+    },
+    {
+      "id": "github:jamiepine/voicebox",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/jamiepine/voicebox",
+      "title": {
+        "original": "jamiepine/voicebox",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "The open-source AI voice studio. Clone, dictate, create.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:ec5e5803e88b00f2"
+      },
+      "authors": [
+        "jamiepine"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 119,
+        "total_stars": 62639
+      },
+      "source_metadata": {
+        "repo": "jamiepine/voicebox",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 8
+      }
+    },
+    {
+      "id": "github:zed-industries/gpui",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/zed-industries/gpui",
+      "title": {
+        "original": "zed-industries/gpui",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4580188e0b031bb8"
+      },
+      "authors": [
+        "zed-industries"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 1078,
+        "total_stars": 5362
+      },
+      "source_metadata": {
+        "repo": "zed-industries/gpui",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 1
+      }
+    },
+    {
+      "id": "github:magnitudedev/magnitude",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/magnitudedev/magnitude",
+      "title": {
+        "original": "magnitudedev/magnitude",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:494fa81456917691"
+      },
+      "authors": [
+        "magnitudedev"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 1473,
+        "total_stars": 17527
+      },
+      "source_metadata": {
+        "repo": "magnitudedev/magnitude",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 2
+      }
+    },
+    {
+      "id": "github:ruvnet/RuView",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/ruvnet/RuView",
+      "title": {
+        "original": "ruvnet/RuView",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e3f6a7edc5259a9c"
+      },
+      "authors": [
+        "ruvnet"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 251,
+        "total_stars": 107045
+      },
+      "source_metadata": {
+        "repo": "ruvnet/RuView",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 3
+      }
+    },
+    {
+      "id": "github:jub0t/Concat",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/jub0t/Concat",
+      "title": {
+        "original": "jub0t/Concat",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "The open-source CapCut alternative (with MCP).",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:37bf850e89f1f1f7"
+      },
+      "authors": [
+        "jub0t"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 419,
+        "total_stars": 26501
+      },
+      "source_metadata": {
+        "repo": "jub0t/Concat",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 4
+      }
+    },
+    {
+      "id": "github:GeorgeXie2333/usque-app",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/GeorgeXie2333/usque-app",
+      "title": {
+        "original": "GeorgeXie2333/usque-app",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:cf5986e377ab55ff"
+      },
+      "authors": [
+        "GeorgeXie2333"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 72,
+        "total_stars": 979
+      },
+      "source_metadata": {
+        "repo": "GeorgeXie2333/usque-app",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 5
+      }
+    },
+    {
+      "id": "github:ai-dynamo/dynamo",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/ai-dynamo/dynamo",
+      "title": {
+        "original": "ai-dynamo/dynamo",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A Datacenter Scale Distributed Inference Serving Framework",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:fda139b9f0d84c6f"
+      },
+      "authors": [
+        "ai-dynamo"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 9,
+        "total_stars": 8665
+      },
+      "source_metadata": {
+        "repo": "ai-dynamo/dynamo",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 6
+      }
+    },
+    {
+      "id": "github:longbridge/gpui-kit",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/longbridge/gpui-kit",
+      "title": {
+        "original": "longbridge/gpui-kit",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:15722b139c089408"
+      },
+      "authors": [
+        "longbridge"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 74,
+        "total_stars": 22315
+      },
+      "source_metadata": {
+        "repo": "longbridge/gpui-kit",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 7
+      }
+    },
+    {
+      "id": "github:juspay/hyperswitch",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/juspay/hyperswitch",
+      "title": {
+        "original": "juspay/hyperswitch",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4db0a3002d7a367f"
+      },
+      "authors": [
+        "juspay"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 99,
+        "total_stars": 46569
+      },
+      "source_metadata": {
+        "repo": "juspay/hyperswitch",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 8
+      }
+    },
+    {
+      "id": "github:koala73/worldmonitor",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/koala73/worldmonitor",
+      "title": {
+        "original": "koala73/worldmonitor",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:ce5d82d9c9f6d630"
+      },
+      "authors": [
+        "koala73"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 673,
+        "total_stars": 92904
+      },
+      "source_metadata": {
+        "repo": "koala73/worldmonitor",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 1
+      }
+    },
+    {
+      "id": "github:MiniMax-AI/minimax-code",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/MiniMax-AI/minimax-code",
+      "title": {
+        "original": "MiniMax-AI/minimax-code",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:8a4a980e6a6e90f6"
+      },
+      "authors": [
+        "MiniMax-AI"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 413,
+        "total_stars": 3315
+      },
+      "source_metadata": {
+        "repo": "MiniMax-AI/minimax-code",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 2
+      }
+    },
+    {
+      "id": "github:garrytan/gstack",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/garrytan/gstack",
+      "title": {
+        "original": "garrytan/gstack",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:851a2f4c657358fc"
+      },
+      "authors": [
+        "garrytan"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 290,
+        "total_stars": 143617
+      },
+      "source_metadata": {
+        "repo": "garrytan/gstack",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 3
+      }
+    },
+    {
+      "id": "github:genspark-ai/genoffice",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/genspark-ai/genoffice",
+      "title": {
+        "original": "genspark-ai/genoffice",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:d44cfe15147134d3"
+      },
+      "authors": [
+        "genspark-ai"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 377,
+        "total_stars": 14450
+      },
+      "source_metadata": {
+        "repo": "genspark-ai/genoffice",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 4
+      }
+    },
+    {
+      "id": "github:ahmedkhaleel2004/gitdiagram",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+      "title": {
+        "original": "ahmedkhaleel2004/gitdiagram",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:349ef99f69c01f44"
+      },
+      "authors": [
+        "ahmedkhaleel2004"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 101,
+        "total_stars": 19821
+      },
+      "source_metadata": {
+        "repo": "ahmedkhaleel2004/gitdiagram",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 5
+      }
+    },
+    {
+      "id": "github:anthropics/claude-code",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/anthropics/claude-code",
+      "title": {
+        "original": "anthropics/claude-code",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3c2d8b268969bd92"
+      },
+      "authors": [
+        "anthropics"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 186,
+        "total_stars": 159006
+      },
+      "source_metadata": {
+        "repo": "anthropics/claude-code",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 6
+      }
+    },
+    {
+      "id": "github:ArnasDon/wacrm",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/ArnasDon/wacrm",
+      "title": {
+        "original": "ArnasDon/wacrm",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:0f634cabf25c8b2c"
+      },
+      "authors": [
+        "ArnasDon"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 144,
+        "total_stars": 4393
+      },
+      "source_metadata": {
+        "repo": "ArnasDon/wacrm",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 7
+      }
+    },
+    {
+      "id": "github:arduino/arduino-ide",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/arduino/arduino-ide",
+      "title": {
+        "original": "arduino/arduino-ide",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Arduino IDE 2.x",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:dcf1fa20c585b704"
+      },
+      "authors": [
+        "arduino"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 20,
+        "total_stars": 3508
+      },
+      "source_metadata": {
+        "repo": "arduino/arduino-ide",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-11",
+        "rank": 8
+      }
+    },
+    {
+      "id": "rss:openai-news:c530ccf18939",
+      "source_id": "rss-openai-news",
+      "source_type": "article",
+      "source_name": "OpenAI News",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": {
+        "original": "Introducing GPT‑6.3 Astra",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:c804faf907a46baf"
+      },
+      "authors": [
+        "OpenAI News"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-11T19:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "openai-news"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "openai-news",
+        "feed_url": "https://openai.com/news/rss.xml"
+      }
+    },
     {
       "id": "x:2131430554851811792",
       "source_id": "x-leaders",
@@ -42,6 +1184,82 @@
         "tweet_id": "2131430554851811792",
         "handle": "karpathy",
         "raw_created_at": "Fri Dec 11 16:46:58 +0000 2026"
+      }
+    },
+    {
+      "id": "rss:deepmind-blog:34c9d7b5e73b",
+      "source_id": "rss-deepmind-blog",
+      "source_type": "article",
+      "source_name": "Google DeepMind Blog",
+      "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "title": {
+        "original": "Easing power grid congestion",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:14f01aa1eb456ad3"
+      },
+      "authors": [
+        "Google DeepMind Blog"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-11T14:59:34Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "deepmind-blog"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "deepmind-blog",
+        "feed_url": "https://deepmind.google/blog/rss.xml"
+      }
+    },
+    {
+      "id": "rss:openai-news:e81222d19300",
+      "source_id": "rss-openai-news",
+      "source_type": "article",
+      "source_name": "OpenAI News",
+      "canonical_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": {
+        "original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3a4805aef4863029"
+      },
+      "authors": [
+        "OpenAI News"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-11T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "openai-news"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "openai-news",
+        "feed_url": "https://openai.com/news/rss.xml"
       }
     },
     {
@@ -87,6 +1305,1015 @@
       }
     },
     {
+      "id": "rss:latent-space:fd63e183e1e5",
+      "source_id": "rss-latent-space",
+      "source_type": "article",
+      "source_name": "Latent Space",
+      "canonical_url": "https://latent.space/p/lovable/",
+      "title": {
+        "original": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:b38c47c30d8f537c"
+      },
+      "authors": [
+        "Latent.Space"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T21:51:50Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "latent-space"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "latent-space",
+        "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "rss:deepmind-blog:6aa30f785d4a",
+      "source_id": "rss-deepmind-blog",
+      "source_type": "article",
+      "source_name": "Google DeepMind Blog",
+      "canonical_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "title": {
+        "original": "Accurate, robust transcription for real-world audio",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:75f8f7b94c46b010"
+      },
+      "authors": [
+        "Google DeepMind Blog"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T17:06:40Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "deepmind-blog"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "deepmind-blog",
+        "feed_url": "https://deepmind.google/blog/rss.xml"
+      }
+    },
+    {
+      "id": "rss:openai-news:41662e5aecd5",
+      "source_id": "rss-openai-news",
+      "source_type": "article",
+      "source_name": "OpenAI News",
+      "canonical_url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": {
+        "original": "Investing in San Francisco",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:6b36d2f68856551d"
+      },
+      "authors": [
+        "OpenAI News"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T15:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "openai-news"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "openai-news",
+        "feed_url": "https://openai.com/news/rss.xml"
+      }
+    },
+    {
+      "id": "rss:latent-space:fe4855e28080",
+      "source_id": "rss-latent-space",
+      "source_type": "article",
+      "source_name": "Latent Space",
+      "canonical_url": "https://latent.space/p/decision-models-security/",
+      "title": {
+        "original": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:89e538ba73e9c577"
+      },
+      "authors": [
+        "Katrina Rai"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T14:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "latent-space"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "latent-space",
+        "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "rss:openai-news:cf030aa2cfc2",
+      "source_id": "rss-openai-news",
+      "source_type": "article",
+      "source_name": "OpenAI News",
+      "canonical_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": {
+        "original": "Honoring human rights defenders",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:fd277bc1b5933f88"
+      },
+      "authors": [
+        "OpenAI News"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T14:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "openai-news"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "openai-news",
+        "feed_url": "https://openai.com/news/rss.xml"
+      }
+    },
+    {
+      "id": "rss:deepmind-blog:454c1a6080b4",
+      "source_id": "rss-deepmind-blog",
+      "source_type": "article",
+      "source_name": "Google DeepMind Blog",
+      "canonical_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "title": {
+        "original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:9eb09d024e2d29a0"
+      },
+      "authors": [
+        "Google DeepMind Blog"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T13:59:25Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "deepmind-blog"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "deepmind-blog",
+        "feed_url": "https://deepmind.google/blog/rss.xml"
+      }
+    },
+    {
+      "id": "rss:openai-news:262bf506e3e1",
+      "source_id": "rss-openai-news",
+      "source_type": "article",
+      "source_name": "OpenAI News",
+      "canonical_url": "https://openai.com/policies/au-privacy-information",
+      "title": {
+        "original": "Additional privacy information for Australian users",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3c1e63ecabedeb76"
+      },
+      "authors": [
+        "OpenAI News"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T12:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "openai-news"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "openai-news",
+        "feed_url": "https://openai.com/news/rss.xml"
+      }
+    },
+    {
+      "id": "rss:openai-news:4009cd96dd72",
+      "source_id": "rss-openai-news",
+      "source_type": "article",
+      "source_name": "OpenAI News",
+      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title": {
+        "original": "Reconstructing molecular structures with AI",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:5bea7c037b0d271b"
+      },
+      "authors": [
+        "OpenAI News"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T08:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "openai-news"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "openai-news",
+        "feed_url": "https://openai.com/news/rss.xml"
+      }
+    },
+    {
+      "id": "rss:latent-space:8af8aacb4aef",
+      "source_id": "rss-latent-space",
+      "source_type": "article",
+      "source_name": "Latent Space",
+      "canonical_url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "title": {
+        "original": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:34476f53d0f26076"
+      },
+      "authors": [
+        "swyx .ai"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-10T04:44:23Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "latent-space"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "latent-space",
+        "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "hf-paper:2612.17284",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.17284",
+      "title": {
+        "original": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce tw...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:178c1ce2fa66a06e"
+      },
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 4
+      },
+      "source_metadata": {
+        "paper_id": "2612.17284"
+      }
+    },
+    {
+      "id": "hf-paper:2612.15931",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.15931",
+      "title": {
+        "original": "How to Train a Frontier LLM-based ASR Model",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively d...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:7f7a969494cd2365"
+      },
+      "authors": [
+        "Shiladitya Dutta",
+        "Zakaria Aldeneh",
+        "Shaoen Qin",
+        "Loren Lugosch",
+        "Zijin Gu"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 2
+      },
+      "source_metadata": {
+        "paper_id": "2612.15931"
+      }
+    },
+    {
+      "id": "hf-paper:2612.16508",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.16508",
+      "title": {
+        "original": "Flow Model Post-Training as Representation Distribution Matching",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighte...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:2ff5966779fedb82"
+      },
+      "authors": [
+        "Lan Feng",
+        "Peter Karkus",
+        "Maximilian Igl",
+        "Yuxiao Chen",
+        "Daniel Dauner"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 1
+      },
+      "source_metadata": {
+        "paper_id": "2612.16508"
+      }
+    },
+    {
+      "id": "hf-paper:2612.16694",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.16694",
+      "title": {
+        "original": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:dbada0051e96de21"
+      },
+      "authors": [
+        "Daneul Kim",
+        "Masato Ishii",
+        "Akio Hayakawa",
+        "Takashi Shibuya",
+        "Jaesik Park"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 23
+      },
+      "source_metadata": {
+        "paper_id": "2612.16694"
+      }
+    },
+    {
+      "id": "hf-paper:2612.16400",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.16400",
+      "title": {
+        "original": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible p...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:257cdc974f637286"
+      },
+      "authors": [
+        "Minsung Kim",
+        "Nakyeong Yang",
+        "Kang-il Lee",
+        "Seunghyun Yoon",
+        "Minbeom Kim"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 5
+      },
+      "source_metadata": {
+        "paper_id": "2612.16400"
+      }
+    },
+    {
+      "id": "hf-paper:2612.17132",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.17132",
+      "title": {
+        "original": "Real-Time VLAs with World Model Foresight",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framewo...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:1d13afb516537576"
+      },
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 19
+      },
+      "source_metadata": {
+        "paper_id": "2612.17132"
+      }
+    },
+    {
+      "id": "hf-paper:2612.16118",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.16118",
+      "title": {
+        "original": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators pr...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:932325fab11c6ec0"
+      },
+      "authors": [
+        "Zhongxiang Xie",
+        "Shuangxi Miao",
+        "Pinzhou Guan",
+        "Yelu Zeng",
+        "Wei Su"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 0
+      },
+      "source_metadata": {
+        "paper_id": "2612.16118"
+      }
+    },
+    {
+      "id": "rss:latent-space:07c097e08e35",
+      "source_id": "rss-latent-space",
+      "source_type": "article",
+      "source_name": "Latent Space",
+      "canonical_url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "title": {
+        "original": "[AINews] Nano Banana 3: Editability is All You Need",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3716834df9a91bb1"
+      },
+      "authors": [
+        "swyx .ai"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-09T12:07:44Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "latent-space"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "latent-space",
+        "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "hf-paper:2612.14114",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.14114",
+      "title": {
+        "original": "Preserving Task Principles in Recursive Self-Play",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task perform...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:83b2404acea5e873"
+      },
+      "authors": [
+        "Runsheng Yu",
+        "Shuxin Zhuang",
+        "Zhuoyang Song",
+        "Yanchen Deng",
+        "Tao Li"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 1
+      },
+      "source_metadata": {
+        "paper_id": "2612.14114"
+      }
+    },
+    {
+      "id": "hf-paper:2609.38492",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2609.38492",
+      "title": {
+        "original": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' S...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:1e5d9467b7ba6448"
+      },
+      "authors": [
+        "Volkan Dagli",
+        "Zerrin Dagli",
+        "Daghan Dagli",
+        "Volkan Dağlı"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 2
+      },
+      "source_metadata": {
+        "paper_id": "2609.38492"
+      }
+    },
+    {
+      "id": "hf-paper:2612.15277",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.15277",
+      "title": {
+        "original": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently throu...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:5ddb2e3e1307b57c"
+      },
+      "authors": [
+        "Hanyang Yu",
+        "Haitao Lin",
+        "Qijin She",
+        "Wun Lam Yeung",
+        "Yu Liu"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 5
+      },
+      "source_metadata": {
+        "paper_id": "2612.15277"
+      }
+    },
+    {
+      "id": "rss:latent-space:1e50d6ad4e53",
+      "source_id": "rss-latent-space",
+      "source_type": "article",
+      "source_name": "Latent Space",
+      "canonical_url": "https://latent.space/p/apify/",
+      "title": {
+        "original": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:ba636b9910af0a3d"
+      },
+      "authors": [
+        "Latent.Space"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-08T16:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "latent-space"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "latent-space",
+        "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "rss:latent-space:39ac8ad6e4f5",
+      "source_id": "rss-latent-space",
+      "source_type": "article",
+      "source_name": "Latent Space",
+      "canonical_url": "https://latent.space/p/time-travel/",
+      "title": {
+        "original": "How Web Time Travel Helps Post-Train Models in Forecasting",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:47ae09190dcf5a24"
+      },
+      "authors": [
+        "Richard MacManus"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-08T15:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "latent-space"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "latent-space",
+        "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "rss:deepmind-blog:bc6025967d0f",
+      "source_id": "rss-deepmind-blog",
+      "source_type": "article",
+      "source_name": "Google DeepMind Blog",
+      "canonical_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": {
+        "original": "Nano Banana 3 brings precise creative control to your images",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:ae06146409c8cdb0"
+      },
+      "authors": [
+        "Google DeepMind Blog"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-08T14:20:38Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "deepmind-blog"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "deepmind-blog",
+        "feed_url": "https://deepmind.google/blog/rss.xml"
+      }
+    },
+    {
+      "id": "hf-paper:2612.13194",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.13194",
+      "title": {
+        "original": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene optimization, and therefore retexture the input rather than red...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:bae4ed14d86c7de9"
+      },
+      "authors": [
+        "Wangze Xu",
+        "Yifan Zhan",
+        "Yifei Liu",
+        "Junfeng Lyu",
+        "Xingye Hu"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-08T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 4
+      },
+      "source_metadata": {
+        "paper_id": "2612.13194"
+      }
+    },
+    {
+      "id": "hf-paper:2612.07307",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.07307",
+      "title": {
+        "original": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pa...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:b6d2ba8cacb10e3d"
+      },
+      "authors": [
+        "Peiyang Liu",
+        "Liang Wang",
+        "Nan Yang",
+        "Furu Wei",
+        "Xi Wang"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-08T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 2
+      },
+      "source_metadata": {
+        "paper_id": "2612.07307"
+      }
+    },
+    {
       "id": "x:2130005290460541181",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -126,6 +2353,49 @@
         "tweet_id": "2130005290460541181",
         "handle": "AndrewYNg",
         "raw_created_at": "Mon Dec 07 18:23:29 +0000 2026"
+      }
+    },
+    {
+      "id": "hf-paper:2612.08451",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.08451",
+      "title": {
+        "original": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMe...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:531fe7781f2519d8"
+      },
+      "authors": [
+        "Hongjun Liu",
+        "Shuyu Chen",
+        "Kaiser Sun",
+        "Ruohao Li",
+        "Chen Zhao"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-05T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 1
+      },
+      "source_metadata": {
+        "paper_id": "2612.08451"
       }
     },
     {
@@ -171,6 +2441,82 @@
       }
     },
     {
+      "id": "rss:deepmind-blog:44bff40c9fe9",
+      "source_id": "rss-deepmind-blog",
+      "source_type": "article",
+      "source_name": "Google DeepMind Blog",
+      "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "title": {
+        "original": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:9e1ac72e6ad17250"
+      },
+      "authors": [
+        "Google DeepMind Blog"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-01T17:01:46Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "deepmind-blog"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "deepmind-blog",
+        "feed_url": "https://deepmind.google/blog/rss.xml"
+      }
+    },
+    {
+      "id": "rss:deepmind-blog:8865f1872d6a",
+      "source_id": "rss-deepmind-blog",
+      "source_type": "article",
+      "source_name": "Google DeepMind Blog",
+      "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "title": {
+        "original": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4cf00a9b9f1b5157"
+      },
+      "authors": [
+        "Google DeepMind Blog"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-01T16:58:29Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "deepmind-blog"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "deepmind-blog",
+        "feed_url": "https://deepmind.google/blog/rss.xml"
+      }
+    },
+    {
       "id": "x:2127439959070277764",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -210,6 +2556,92 @@
         "tweet_id": "2127439959070277764",
         "handle": "karpathy",
         "raw_created_at": "Mon Nov 30 16:29:46 +0000 2026"
+      }
+    },
+    {
+      "id": "hf-paper:2611.40844",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2611.40844",
+      "title": {
+        "original": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real us...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:f70100e921e680ca"
+      },
+      "authors": [
+        "Weizhi Zhang",
+        "Wei-Chieh Huang",
+        "Yueqing Liang",
+        "Liwei Jiang",
+        "Zhengxiang Wang"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-11-30T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 4
+      },
+      "source_metadata": {
+        "paper_id": "2611.40844"
+      }
+    },
+    {
+      "id": "hf-paper:2611.38678",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2611.38678",
+      "title": {
+        "original": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:880f1389a0521282"
+      },
+      "authors": [
+        "Jingyang Ou",
+        "Ziheng Chen",
+        "Hongzhou Zhu",
+        "Liangyu Yuan",
+        "Yicheng Ji"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-11-28T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 2
+      },
+      "source_metadata": {
+        "paper_id": "2611.38678"
       }
     },
     {
@@ -297,6 +2729,44 @@
       }
     },
     {
+      "id": "rss:ahead-of-ai:eba8c0480eb8",
+      "source_id": "rss-ahead-of-ai",
+      "source_type": "article",
+      "source_name": "Ahead of AI",
+      "canonical_url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+      "title": {
+        "original": "Understanding Positional Embeddings in Modern LLMs",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "The Methods Behind How LLMs Represent Token Positions",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e233e24cd7ab9a35"
+      },
+      "authors": [
+        "Sebastian Raschka, PhD"
+      ],
+      "avatar": null,
+      "published_at": "2026-11-15T12:10:37Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "ahead-of-ai"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "ahead-of-ai",
+        "feed_url": "https://magazine.sebastianraschka.com/feed"
+      }
+    },
+    {
       "id": "x:2119114537442189652",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -381,6 +2851,44 @@
       }
     },
     {
+      "id": "rss:ahead-of-ai:da8785cc5779",
+      "source_id": "rss-ahead-of-ai",
+      "source_type": "article",
+      "source_name": "Ahead of AI",
+      "canonical_url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+      "title": {
+        "original": "Building Reasoning Models from the Ground Up: A Full Video Course",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:7576c5d525a6fc5e"
+      },
+      "authors": [
+        "Sebastian Raschka, PhD"
+      ],
+      "avatar": null,
+      "published_at": "2026-10-24T11:14:32Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "ahead-of-ai"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "ahead-of-ai",
+        "feed_url": "https://magazine.sebastianraschka.com/feed"
+      }
+    },
+    {
       "id": "x:2104967263757713432",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -420,6 +2928,44 @@
         "tweet_id": "2104967263757713432",
         "handle": "AndrewYNg",
         "raw_created_at": "Tue Sep 29 16:11:18 +0000 2026"
+      }
+    },
+    {
+      "id": "rss:ahead-of-ai:3c3bfa327de0",
+      "source_id": "rss-ahead-of-ai",
+      "source_type": "article",
+      "source_name": "Ahead of AI",
+      "canonical_url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+      "title": {
+        "original": "Language Models for Text Classification: From Bag-of-Words to Jev",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:019897dddd836e77"
+      },
+      "authors": [
+        "Sebastian Raschka, PhD"
+      ],
+      "avatar": null,
+      "published_at": "2026-09-29T10:50:25Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "ahead-of-ai"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "ahead-of-ai",
+        "feed_url": "https://magazine.sebastianraschka.com/feed"
       }
     },
     {
@@ -588,6 +3134,348 @@
         "tweet_id": "2098459474608672916",
         "handle": "AndrewYNg",
         "raw_created_at": "Fri Sep 11 17:11:40 +0000 2026"
+      }
+    },
+    {
+      "id": "rss:ahead-of-ai:4ef1fa7cd057",
+      "source_id": "rss-ahead-of-ai",
+      "source_type": "article",
+      "source_name": "Ahead of AI",
+      "canonical_url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+      "title": {
+        "original": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3e2f63b2210a2c11"
+      },
+      "authors": [
+        "Sebastian Raschka, PhD"
+      ],
+      "avatar": null,
+      "published_at": "2026-09-09T11:14:25Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "ahead-of-ai"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "ahead-of-ai",
+        "feed_url": "https://magazine.sebastianraschka.com/feed"
+      }
+    },
+    {
+      "id": "rss:ahead-of-ai:ec1dae1d3407",
+      "source_id": "rss-ahead-of-ai",
+      "source_type": "article",
+      "source_name": "Ahead of AI",
+      "canonical_url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
+      "title": {
+        "original": "How Claude Watermarks AI-Generated Text",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:dd4bd99501912ee2"
+      },
+      "authors": [
+        "Sebastian Raschka, PhD"
+      ],
+      "avatar": null,
+      "published_at": "2026-08-22T11:11:39Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "ahead-of-ai"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "ahead-of-ai",
+        "feed_url": "https://magazine.sebastianraschka.com/feed"
+      }
+    },
+    {
+      "id": "rss:ahead-of-ai:fec51d95d54d",
+      "source_id": "rss-ahead-of-ai",
+      "source_type": "article",
+      "source_name": "Ahead of AI",
+      "canonical_url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
+      "title": {
+        "original": "Building an AI Text Detector From Scratch",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:58cacba4291c3095"
+      },
+      "authors": [
+        "Sebastian Raschka, PhD"
+      ],
+      "avatar": null,
+      "published_at": "2026-08-15T11:54:24Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "ahead-of-ai"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "ahead-of-ai",
+        "feed_url": "https://magazine.sebastianraschka.com/feed"
+      }
+    },
+    {
+      "id": "rss:lilian-weng:bc65587780a4",
+      "source_id": "rss-lilian-weng",
+      "source_type": "article",
+      "source_name": "Lilian Weng's Log",
+      "canonical_url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+      "title": {
+        "original": "Harness Engineering for Self-Improvement",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current int...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:a8a6e5e7975cb52a"
+      },
+      "authors": [
+        "Lilian Weng's Log"
+      ],
+      "avatar": null,
+      "published_at": "2026-07-04T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "lilian-weng"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "lilian-weng",
+        "feed_url": "https://lilianweng.github.io/index.xml"
+      }
+    },
+    {
+      "id": "rss:lilian-weng:d01eba4a3028",
+      "source_id": "rss-lilian-weng",
+      "source_type": "article",
+      "source_name": "Lilian Weng's Log",
+      "canonical_url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+      "title": {
+        "original": "Scaling Laws, Carefully",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:12347464d12fb8da"
+      },
+      "authors": [
+        "Lilian Weng's Log"
+      ],
+      "avatar": null,
+      "published_at": "2026-06-24T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "lilian-weng"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "lilian-weng",
+        "feed_url": "https://lilianweng.github.io/index.xml"
+      }
+    },
+    {
+      "id": "rss:lilian-weng:ebb155c1ad2c",
+      "source_id": "rss-lilian-weng",
+      "source_type": "article",
+      "source_name": "Lilian Weng's Log",
+      "canonical_url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+      "title": {
+        "original": "Why We Think",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to significant improvements in model performance, while raising many research questions. This post aims...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:a538e72bb1174705"
+      },
+      "authors": [
+        "Lilian Weng's Log"
+      ],
+      "avatar": null,
+      "published_at": "2025-05-01T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "lilian-weng"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "lilian-weng",
+        "feed_url": "https://lilianweng.github.io/index.xml"
+      }
+    },
+    {
+      "id": "rss:lilian-weng:570615e019d1",
+      "source_id": "rss-lilian-weng",
+      "source_type": "article",
+      "source_name": "Lilian Weng's Log",
+      "canonical_url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+      "title": {
+        "original": "Reward Hacking in Reinforcement Learning",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challenging to accurately specify a reward function. With the rise o...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:2a98b1bfc5d6a7a0"
+      },
+      "authors": [
+        "Lilian Weng's Log"
+      ],
+      "avatar": null,
+      "published_at": "2024-11-28T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "lilian-weng"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "lilian-weng",
+        "feed_url": "https://lilianweng.github.io/index.xml"
+      }
+    },
+    {
+      "id": "rss:lilian-weng:d342305e6881",
+      "source_id": "rss-lilian-weng",
+      "source_type": "article",
+      "source_name": "Lilian Weng's Log",
+      "canonical_url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "title": {
+        "original": "Extrinsic Hallucinations in LLMs",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. As a term, hallucination has been somewhat generalized to cases when the model makes mistakes. Here, I would like to narrow down the problem of hallucination to cases where the model output is fabricated and not grounded...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:1737f3b4264a79b2"
+      },
+      "authors": [
+        "Lilian Weng's Log"
+      ],
+      "avatar": null,
+      "published_at": "2024-07-07T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "lilian-weng"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "lilian-weng",
+        "feed_url": "https://lilianweng.github.io/index.xml"
+      }
+    },
+    {
+      "id": "rss:lilian-weng:001c923ae802",
+      "source_id": "rss-lilian-weng",
+      "source_type": "article",
+      "source_name": "Lilian Weng's Log",
+      "canonical_url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+      "title": {
+        "original": "Diffusion Models for Video Generation",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a harder task—using it for video generation. The task itself is a superset of the image case, since an image is a video of 1 frame, and it is much more challenging because: It has extra requirements on temporal consistency acr...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:0c84db58347313d4"
+      },
+      "authors": [
+        "Lilian Weng's Log"
+      ],
+      "avatar": null,
+      "published_at": "2024-04-12T00:00:00Z",
+      "first_seen_at": "2026-12-11T22:49:45Z",
+      "last_seen_at": "2026-12-11T22:49:45Z",
+      "tags": [
+        "article",
+        "lilian-weng"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "lilian-weng",
+        "feed_url": "https://lilianweng.github.io/index.xml"
       }
     }
   ]

@@ -25,9 +25,12 @@ jobs:
           python-version: '3.11'
 
       - name: 📦 Install dependencies
-        run: pip install requests
+        run: pip install requests feedparser beautifulsoup4
 
-      - name: 🚀 Run Twitter Scraper
+      - name: 🌐 Run Free Sources Scraper (HF / GitHub / RSS)
+        run: python fetch_free_sources.py
+
+      - name: 🚀 Run Twitter Scraper (Rollover Budget Gated)
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python fetch_tweets.py
