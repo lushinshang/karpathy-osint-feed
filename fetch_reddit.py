@@ -155,24 +155,18 @@ def normalize_reddit_item(raw, now_iso):
 
 
 def update_status_reddit(reddit_status, run_cost, post_balance, total_items):
-    st = {}
-    if os.path.exists(STATUS_FILE):
-        try:
-            st = json.load(open(STATUS_FILE, "r", encoding="utf-8"))
-        except Exception:
-            st = {}
-
-    sources = st.get("sources") or {}
-    sources["reddit-ai"] = reddit_status
-    st["sources"] = sources
-    st["total_feed_items"] = total_items
-    st["updated_at"] = feed_store.utc_now_iso()
-    st["this_run_usd"] = round(float(st.get("this_run_usd") or 0.0) + run_cost, 4)
+    now_iso = feed_store.utc_now_iso()
+    extra = {
+        "total_feed_items": total_items,
+        "updated_at": now_iso,
+    }
     if post_balance:
-        st["balance"] = post_balance
-
-    with open(STATUS_FILE, "w", encoding="utf-8") as f:
-        json.dump(st, f, ensure_ascii=False, indent=2)
+        extra["balance"] = post_balance
+    feed_store.update_status(
+        source_updates={"reddit-ai": reddit_status},
+        extra_fields=extra,
+        add_run_cost=run_cost,
+    )
 
 
 def main():

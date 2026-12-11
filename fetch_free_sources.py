@@ -193,26 +193,17 @@ def fetch_rss_blogs(source_cfg, now_iso):
 
 
 def update_status_sources(source_statuses, total_items, extra_warnings):
-    status_data = {}
-    if os.path.exists(STATUS_FILE):
-        try:
-            with open(STATUS_FILE, "r", encoding="utf-8") as f:
-                status_data = json.load(f)
-        except Exception:
-            status_data = {}
-
-    existing_sources = status_data.get("sources") or {}
-    existing_sources.update(source_statuses)
-    status_data["sources"] = existing_sources
-    status_data["total_feed_items"] = total_items
-    status_data["free_sources_updated_at"] = feed_store.utc_now_iso()
-    if extra_warnings:
-        status_data["free_sources_warnings"] = extra_warnings
-    else:
-        status_data.pop("free_sources_warnings", None)
-
-    with open(STATUS_FILE, "w", encoding="utf-8") as f:
-        json.dump(status_data, f, ensure_ascii=False, indent=2)
+    now_iso = feed_store.utc_now_iso()
+    extra = {
+        "total_feed_items": total_items,
+        "free_sources_updated_at": now_iso,
+        "free_sources_warnings": extra_warnings,
+    }
+    feed_store.update_status(
+        source_updates=source_statuses,
+        extra_fields=extra,
+        reset_run_cost=True,
+    )
 
 
 def main():

@@ -7,12 +7,9 @@ from email.utils import parsedate_to_datetime
 import feed_store
 
 APIFY_TOKEN = os.environ.get("APIFY_TOKEN")
-if not APIFY_TOKEN:
-    raise ValueError("環境變數 APIFY_TOKEN 尚未設定")
-
+SOURCES_FILE = "sources.json"
 TARGETS_FILE = "targets.json"
 OUTPUT_FILE = "karpathy_intelligence.json"
-STATUS_FILE = "status.json"
 FREE_TIER_CAP = 10
 DAILY_BUDGET_USD = 0.16
 MAX_POLL_SECONDS = 180
@@ -29,14 +26,34 @@ DEFAULT_META = {
 }
 
 
+def is_x_source_enabled():
+    if not os.path.exists(SOURCES_FILE):
+        return True
+    try:
+        with open(SOURCES_FILE, "r", encoding="utf-8") as f:
+            cfg = json.load(f)
+        for src in cfg.get("sources", []):
+            if src.get("source_id") == "x-leaders":
+                return bool(src.get("enabled", True))
+    except Exception:
+        return True
+    return True
+
+
 def parse_created_at(date_str):
     if not date_str:
         return datetime.min.replace(tzinfo=timezone.utc)
     try:
-        return parsedate_to_datetime(date_str)
+        dt = parsedate_to_datetime(date_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
     except Exception:
         try:
-            return datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+            dt = datetime.fromisoformat(str(date_str).replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(timezone.utc)
         except Exception:
             return datetime.min.replace(tzinfo=timezone.utc)
 
@@ -47,11 +64,13 @@ def load_targets():
     with open(TARGETS_FILE, "r", encoding="utf-8") as f:
         raw = json.load(f)
     handles = []
+    seen = set()
     for item in raw:
         h = str(item).strip().lstrip("@")
         if h.startswith("http"):
             h = h.rstrip("/").split("/")[-1].split("?")[0]
-        if h:
+        if h and h.lower() not in seen:
+            seen.add(h.lower())
             handles.append(h)
     return handles
 
@@ -89,6 +108,8 @@ def get_latest_date_for_handle(existing_by_id, handle):
 
 
 def fetch_apify_balance():
+    if not APIFY_TOKEN:
+        return None
     url = f"https://api.apify.com/v2/users/me/limits?token={APIFY_TOKEN}"
     try:
         res = requests.get(url, timeout=30)
@@ -241,10 +262,12 @@ def write_step_summary(status_payload):
             f"- **本月已用 / 剩餘額度**：`${bal['monthly_used_usd']:.4f}` / **`${bal['monthly_remaining_usd']:.4f}`**（上限 `${bal['monthly_limit_usd']:.2f}`，週期至 `{bal['cycle_end']}`）"
         )
 
-    if status_payload["runs"]:
+    if status_payload.get("runs"):
         lines.extend(["", "| 追蹤帳號 | 本次抓回 | 新增入庫 | 狀態 |", "| --- | --- | --- | --- |"])
         for r in status_payload["runs"]:
-            if r["state"] != "succeeded":
+            if r["state"] == "skipped_budget":
+                flag = "🛑 預算達限跳過"
+            elif r["state"] != "succeeded":
                 flag = f"❌ 失敗 ({r['state']})"
             elif r["hit_cap"]:
                 flag = "⚠️ 抓滿 10 則，可能截斷"
@@ -252,7 +275,7 @@ def write_step_summary(status_payload):
                 flag = "✅ 正常"
             lines.append(f"| @{r['handle']} | {r['fetched']} 則 | {r['added']} 則 | {flag} |")
 
-    if status_payload["warnings"]:
+    if status_payload.get("warnings"):
         lines.extend(["", "> ⚠️ **注意事項**："])
         for w in status_payload["warnings"]:
             lines.append(f"> - {w}")
@@ -262,44 +285,51 @@ def write_step_summary(status_payload):
 
 
 def main():
-    pre_balance = fetch_apify_balance()
-    gate = evaluate_rollover_budget(pre_balance)
-    print(f"🛡️ 滾動預算閘門：{gate['reason']}")
+    now_iso = feed_store.utc_now_iso()
+    if not is_x_source_enabled():
+        print("ℹ️ sources.json 中 x-leaders 已停用，跳過 X 抓取")
+        feed_store.update_status(
+            source_updates={"x-leaders": {"state": "disabled", "last_attempt_at": now_iso}},
+            extra_fields={"updated_at": now_iso},
+        )
+        return
+
+    if not APIFY_TOKEN:
+        raise ValueError("環境變數 APIFY_TOKEN 尚未設定")
 
     existing_by_id = load_existing_tweets()
     before_count = len(existing_by_id)
+    targets = load_targets()
 
     total_run_cost = 0.0
     runs_report = []
     warnings = []
-
-    if not gate["allowed"]:
-        warnings.append(gate["reason"])
-        status_payload = {
-            "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-            "last_success_at": None,
-            "total_tweets": before_count,
-            "this_run_usd": 0.0,
-            "balance": pre_balance,
-            "budget_gate": gate,
-            "runs": [],
-            "warnings": warnings,
-        }
-        if os.path.exists(STATUS_FILE):
-            try:
-                old_status = json.load(open(STATUS_FILE, "r", encoding="utf-8"))
-                status_payload["last_success_at"] = old_status.get("last_success_at") or old_status.get("updated_at")
-            except Exception:
-                pass
-        with open(STATUS_FILE, "w", encoding="utf-8") as f:
-            json.dump(status_payload, f, ensure_ascii=False, indent=2)
-        write_step_summary(status_payload)
-        return
-
-    targets = load_targets()
+    touched_tids = set()
     any_succeeded = False
+    last_gate = {"allowed": True, "reason": "尚未執行"}
+    last_balance = None
 
-    for handle in targets:
+    for idx, handle in enumerate(targets):
+        pre_balance = fetch_apify_balance()
+        last_balance = pre_balance or last_balance
+        gate = evaluate_rollover_budget(pre_balance)
+        last_gate = gate
+        print(f"🛡️ [@{handle}] 滾動預算閘門：{gate['reason']}")
+
+        if not gate["allowed"]:
+            warnings.append(gate["reason"])
+            for rem_handle in targets[idx:]:
+                runs_report.append({
+                    "handle": rem_handle,
+                    "start_date": get_latest_date_for_handle(existing_by_id, rem_handle),
+                    "fetched": 0,
+                    "added": 0,
+                    "cost_usd": 0.0,
+                    "hit_cap": False,
+                    "state": "skipped_budget",
+                })
+            break
+
         start_date = get_latest_date_for_handle(existing_by_id, handle)
         raw_tweets, run_cost, run_state = fetch_for_handle(handle, start_date=start_date)
         total_run_cost += run_cost
@@ -355,6 +385,7 @@ def main():
                 "retweet_count": tweet.get("retweetCount", 0),
                 "like_count": tweet.get("likeCount", 0),
             }
+            touched_tids.add(tid)
 
         runs_report.append({
             "handle": handle,
@@ -372,44 +403,52 @@ def main():
         reverse=True,
     )
 
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(merged, f, ensure_ascii=False, indent=2)
+    feed_store.atomic_write_json(OUTPUT_FILE, merged)
 
     feed_data = feed_store.load_feed()
-    converted = [feed_store.normalize_tweet_to_feed_item(t) for t in merged]
-    merged_feed = feed_store.merge_feed_items(feed_data.get("items", []), converted)
+    touched_items = [
+        feed_store.normalize_tweet_to_feed_item(existing_by_id[tid], now_iso=now_iso)
+        for tid in touched_tids
+        if tid in existing_by_id
+    ]
+    merged_feed = feed_store.merge_feed_items(feed_data.get("items", []), touched_items)
     feed_store.save_feed(merged_feed)
 
-    post_balance = fetch_apify_balance() or pre_balance
-    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+    post_balance = fetch_apify_balance() or last_balance
+    end_iso = feed_store.utc_now_iso()
+    x_source_patch = {
+        "state": "succeeded" if any_succeeded else ("skipped_budget" if not last_gate["allowed"] else "failed"),
+        "fetched": sum(r["fetched"] for r in runs_report),
+        "added": sum(r["added"] for r in runs_report),
+        "cost_usd": round(total_run_cost, 4),
+        "last_attempt_at": end_iso,
+    }
+    if any_succeeded:
+        x_source_patch["last_success_at"] = end_iso
 
-    last_success_at = now_utc if any_succeeded else None
-    if not last_success_at and os.path.exists(STATUS_FILE):
-        try:
-            old_status = json.load(open(STATUS_FILE, "r", encoding="utf-8"))
-            last_success_at = old_status.get("last_success_at") or old_status.get("updated_at")
-        except Exception:
-            pass
-
-    status_payload = {
-        "updated_at": now_utc,
-        "last_success_at": last_success_at,
+    extra_fields = {
+        "updated_at": end_iso,
         "total_tweets": len(merged),
-        "this_run_usd": round(total_run_cost, 4),
+        "total_feed_items": len(merged_feed),
         "balance": post_balance,
-        "budget_gate": gate,
+        "budget_gate": last_gate,
         "runs": runs_report,
         "warnings": warnings,
     }
-    with open(STATUS_FILE, "w", encoding="utf-8") as f:
-        json.dump(status_payload, f, ensure_ascii=False, indent=2)
+    if any_succeeded:
+        extra_fields["last_success_at"] = end_iso
 
-    write_step_summary(status_payload)
+    st = feed_store.update_status(
+        source_updates={"x-leaders": x_source_patch},
+        extra_fields=extra_fields,
+        add_run_cost=total_run_cost,
+    )
+    write_step_summary(st)
 
     print(f"🎉 完成！原有 {before_count} 筆，合併後共 {len(merged)} 筆。")
     if post_balance:
         print(
-            f"💰 本次花費 ${total_run_cost:.4f}｜本月已用 ${post_balance['monthly_used_usd']:.4f} / 剩餘 ${post_balance['monthly_remaining_usd']:.4f}"
+            f"💰 本次 X 花費 ${total_run_cost:.4f}｜本月已用 ${post_balance['monthly_used_usd']:.4f} / 剩餘 ${post_balance['monthly_remaining_usd']:.4f}"
         )
 
 

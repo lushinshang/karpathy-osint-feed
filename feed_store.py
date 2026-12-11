@@ -1,11 +1,13 @@
 import os
 import json
 import hashlib
+import tempfile
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 FEED_FILE = "feed.json"
 LEGACY_TWEETS_FILE = "karpathy_intelligence.json"
+STATUS_FILE = "status.json"
 TRANSLATIONS_FILE = os.path.join("translations", "zh-TW.json")
 
 
@@ -159,6 +161,71 @@ def apply_translations(items, trans_path=TRANSLATIONS_FILE):
     return items
 
 
+def atomic_write_json(path, data):
+    abs_path = os.path.abspath(path)
+    parent = os.path.dirname(abs_path) or "."
+    os.makedirs(parent, exist_ok=True)
+    fd, tmp_path = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=parent)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_path, abs_path)
+    except Exception:
+        if os.path.exists(tmp_path):
+            os.unlink(tmp_path)
+        raise
+
+
+def load_status(path=STATUS_FILE):
+    if not os.path.exists(path):
+        return {"schema_version": "1.0", "sources": {}, "warnings": []}
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            st = json.load(f)
+        if not isinstance(st, dict):
+            return {"schema_version": "1.0", "sources": {}, "warnings": []}
+        st.setdefault("schema_version", "1.0")
+        st.setdefault("sources", {})
+        return st
+    except Exception:
+        return {"schema_version": "1.0", "sources": {}, "warnings": []}
+
+
+def update_status(
+    source_updates=None,
+    extra_fields=None,
+    add_run_cost=0.0,
+    reset_run_cost=False,
+    path=STATUS_FILE,
+):
+    st = load_status(path)
+    if reset_run_cost:
+        st["this_run_usd"] = 0.0
+    if add_run_cost:
+        st["this_run_usd"] = round(float(st.get("this_run_usd") or 0.0) + float(add_run_cost), 4)
+
+    if source_updates:
+        sources = st.setdefault("sources", {})
+        for sid, patch in source_updates.items():
+            prev = sources.get(sid) or {}
+            merged = dict(prev)
+            merged.update(patch)
+            if "last_success_at" not in patch and "last_success_at" in prev:
+                merged["last_success_at"] = prev["last_success_at"]
+            sources[sid] = merged
+
+    if extra_fields:
+        for k, v in extra_fields.items():
+            if v is None and k in ("last_success_at", "balance") and st.get(k) is not None:
+                continue
+            st[k] = v
+
+    atomic_write_json(path, st)
+    return st
+
+
 def save_feed(items, path=FEED_FILE):
     items = apply_translations(items)
     payload = {
@@ -166,8 +233,7 @@ def save_feed(items, path=FEED_FILE):
         "generated_at": utc_now_iso(),
         "items": items,
     }
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+    atomic_write_json(path, payload)
     return payload
 
 
