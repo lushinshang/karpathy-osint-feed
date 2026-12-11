@@ -11,7 +11,7 @@ SOURCES_FILE = "sources.json"
 TARGETS_FILE = "targets.json"
 OUTPUT_FILE = "karpathy_intelligence.json"
 X_ACTOR_ID = "kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest"
-PER_HANDLE_MAX_ITEMS = 5
+PER_HANDLE_MAX_ITEMS = 20
 DAILY_BUDGET_USD = 0.16
 MAX_POLL_SECONDS = 180
 
