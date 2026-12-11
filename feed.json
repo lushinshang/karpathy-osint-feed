@@ -1,7 +1,49 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T23:28:33Z",
+  "generated_at": "2026-12-11T23:32:50Z",
   "items": [
+    {
+      "id": "x:2131530575043493916",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@simonw)",
+      "canonical_url": "https://x.com/simonw/status/2131530575043493916",
+      "title": {
+        "original": "I'm deeply disappointed by every SF billionaire who fails to rebuild the Sutro Baths, so I...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "I'm deeply disappointed by every SF billionaire who fails to rebuild the Sutro Baths, so I guess this will have to do for the moment",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e0bdecd785d4016a"
+      },
+      "authors": [
+        "Simon Willison"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+      "published_at": "2026-12-11T23:24:25Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "simonw"
+      ],
+      "metrics": {
+        "retweet_count": 0,
+        "like_count": 21
+      },
+      "source_metadata": {
+        "tweet_id": "2131530575043493916",
+        "handle": "simonw",
+        "raw_created_at": "Fri Dec 11 23:24:25 +0000 2026"
+      }
+    },
     {
       "id": "github:langbot-app/LangBot",
       "source_id": "github-trending",
@@ -1174,19 +1216,61 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T21:20:21Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:28:02Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
         "retweet_count": 4,
-        "like_count": 6
+        "like_count": 7
       },
       "source_metadata": {
         "tweet_id": "2131499351608533373",
         "handle": "hwchase17",
         "raw_created_at": "Fri Dec 11 21:20:21 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131497608992678109",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@simonw)",
+      "canonical_url": "https://x.com/simonw/status/2131497608992678109",
+      "title": {
+        "original": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the bac...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the back foot and pedal in front of the tire when it should be behind it https://t.co/ICOcBPqTDY",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:67e62c2c9bc926b0"
+      },
+      "authors": [
+        "Simon Willison"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+      "published_at": "2026-12-11T21:13:25Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "simonw"
+      ],
+      "metrics": {
+        "retweet_count": 8,
+        "like_count": 124
+      },
+      "source_metadata": {
+        "tweet_id": "2131497608992678109",
+        "handle": "simonw",
+        "raw_created_at": "Fri Dec 11 21:13:25 +0000 2026"
       }
     },
     {
@@ -1295,7 +1379,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T18:44:40Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:28:02Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
       "tags": [
         "x",
         "hwchase17"
@@ -1337,7 +1421,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-11T18:44:23Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:28:02Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
       "tags": [
         "x",
         "hwchase17"
@@ -1379,14 +1463,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg",
       "published_at": "2026-12-11T16:46:58Z",
       "first_seen_at": "2026-12-11T22:46:46Z",
-      "last_seen_at": "2026-12-11T23:28:02Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
       "tags": [
         "x",
         "karpathy"
       ],
       "metrics": {
         "retweet_count": 199,
-        "like_count": 1153
+        "like_count": 1157
       },
       "source_metadata": {
         "tweet_id": "2131430554851811792",
@@ -1462,19 +1546,61 @@
       "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
       "published_at": "2026-12-11T15:03:55Z",
       "first_seen_at": "2026-12-11T23:28:02Z",
-      "last_seen_at": "2026-12-11T23:28:02Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
       "tags": [
         "x",
         "rasbt"
       ],
       "metrics": {
         "retweet_count": 39,
-        "like_count": 444
+        "like_count": 445
       },
       "source_metadata": {
         "tweet_id": "2131404621071413378",
         "handle": "rasbt",
         "raw_created_at": "Fri Dec 11 15:03:55 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131404269261934637",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2131404269261934637",
+      "title": {
+        "original": "RT @cherepanov_ai: Harrison Chase: the industry is moving to persistent agents. LangChain'...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @cherepanov_ai: Harrison Chase: the industry is moving to persistent agents. LangChain's annual survey backs it: latency as a concern fe…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:a061bcffb4081dc7"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-11T15:02:32Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 1,
+        "like_count": 5
+      },
+      "source_metadata": {
+        "tweet_id": "2131404269261934637",
+        "handle": "hwchase17",
+        "raw_created_at": "Fri Dec 11 15:02:32 +0000 2026"
       }
     },
     {
@@ -1598,6 +1724,90 @@
       }
     },
     {
+      "id": "x:2131382249505632315",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@soumithchintala)",
+      "canonical_url": "https://x.com/soumithchintala/status/2131382249505632315",
+      "title": {
+        "original": "RT @jiayq: Having worked at NVIDIA and on open source, I find such statement appalling. Th...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @jiayq: Having worked at NVIDIA and on open source, I find such statement appalling. The simple principle is: if you want better underst…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:dc04c07c32e406f5"
+      },
+      "authors": [
+        "Soumith Chintala"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+      "published_at": "2026-12-11T13:35:02Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "soumithchintala"
+      ],
+      "metrics": {
+        "retweet_count": 434,
+        "like_count": 3286
+      },
+      "source_metadata": {
+        "tweet_id": "2131382249505632315",
+        "handle": "soumithchintala",
+        "raw_created_at": "Fri Dec 11 13:35:02 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131380823467442212",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2131380823467442212",
+      "title": {
+        "original": "RT @Hrushikeshhhh: good signs, everyone writing more evals this year. the need for agent a...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @Hrushikeshhhh: good signs, everyone writing more evals this year. the need for agent as judge is huge as we produce more persistent age…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:ff779a6d7926e96b"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-11T13:29:22Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 2,
+        "like_count": 20
+      },
+      "source_metadata": {
+        "tweet_id": "2131380823467442212",
+        "handle": "hwchase17",
+        "raw_created_at": "Fri Dec 11 13:29:22 +0000 2026"
+      }
+    },
+    {
       "id": "reddit:1yi9qw5",
       "source_id": "reddit-ai",
       "source_type": "community",
@@ -1718,6 +1928,48 @@
       }
     },
     {
+      "id": "x:2131174526633599465",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@simonw)",
+      "canonical_url": "https://x.com/simonw/status/2131174526633599465",
+      "title": {
+        "original": "sqlite-utils supports database migrations, so you can create a sequence of migrations and ...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite https://t.co/HBYcxxfEyy",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e55f77ea5fed970c"
+      },
+      "authors": [
+        "Simon Willison"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+      "published_at": "2026-12-10T23:49:37Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "simonw"
+      ],
+      "metrics": {
+        "retweet_count": 4,
+        "like_count": 86
+      },
+      "source_metadata": {
+        "tweet_id": "2131174526633599465",
+        "handle": "simonw",
+        "raw_created_at": "Thu Dec 10 23:49:37 +0000 2026"
+      }
+    },
+    {
       "id": "x:2131164355777700156",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -1744,14 +1996,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
       "published_at": "2026-12-10T23:09:12Z",
       "first_seen_at": "2026-12-11T22:46:46Z",
-      "last_seen_at": "2026-12-11T23:28:02Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
       "tags": [
         "x",
         "AndrewYNg"
       ],
       "metrics": {
         "retweet_count": 609,
-        "like_count": 5619
+        "like_count": 5623
       },
       "source_metadata": {
         "tweet_id": "2131164355777700156",
@@ -1795,6 +2047,216 @@
       "source_metadata": {
         "feed_id": "latent-space",
         "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "x:2131132902088081901",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@soumithchintala)",
+      "canonical_url": "https://x.com/soumithchintala/status/2131132902088081901",
+      "title": {
+        "original": "RT @MichaelLevin: Open weight models are free speech",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @MichaelLevin: Open weight models are free speech",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:c98456cec12f72b4"
+      },
+      "authors": [
+        "Soumith Chintala"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+      "published_at": "2026-12-10T21:04:13Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "soumithchintala"
+      ],
+      "metrics": {
+        "retweet_count": 1603,
+        "like_count": 11546
+      },
+      "source_metadata": {
+        "tweet_id": "2131132902088081901",
+        "handle": "soumithchintala",
+        "raw_created_at": "Thu Dec 10 21:04:13 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131115836630872400",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@soumithchintala)",
+      "canonical_url": "https://x.com/soumithchintala/status/2131115836630872400",
+      "title": {
+        "original": "RT @ID_AA_Carmack: Even those that question the value of, or take issue with the uses of, ...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @ID_AA_Carmack: Even those that question the value of, or take issue with the uses of, current AI should agree that restricting it to on…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:b6382b0b3e5c85e0"
+      },
+      "authors": [
+        "Soumith Chintala"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+      "published_at": "2026-12-10T19:56:24Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "soumithchintala"
+      ],
+      "metrics": {
+        "retweet_count": 650,
+        "like_count": 4683
+      },
+      "source_metadata": {
+        "tweet_id": "2131115836630872400",
+        "handle": "soumithchintala",
+        "raw_created_at": "Thu Dec 10 19:56:24 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131107301176324223",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@soumithchintala)",
+      "canonical_url": "https://x.com/soumithchintala/status/2131107301176324223",
+      "title": {
+        "original": "RT @LRudL_: I’ve talked to many people who seem confused why there’s any reason at all to ...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @LRudL_: I’ve talked to many people who seem confused why there’s any reason at all to favor open weights, so here is the case in favor:…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:6feb6b818032a193"
+      },
+      "authors": [
+        "Soumith Chintala"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+      "published_at": "2026-12-10T19:22:29Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "soumithchintala"
+      ],
+      "metrics": {
+        "retweet_count": 99,
+        "like_count": 529
+      },
+      "source_metadata": {
+        "tweet_id": "2131107301176324223",
+        "handle": "soumithchintala",
+        "raw_created_at": "Thu Dec 10 19:22:29 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131105499487887415",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@bcherny)",
+      "canonical_url": "https://x.com/bcherny/status/2131105499487887415",
+      "title": {
+        "original": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either ha...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:fc3aa09c5167b3bf"
+      },
+      "authors": [
+        "Boris Cherny"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+      "published_at": "2026-12-10T19:15:19Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "bcherny"
+      ],
+      "metrics": {
+        "retweet_count": 81,
+        "like_count": 2379
+      },
+      "source_metadata": {
+        "tweet_id": "2131105499487887415",
+        "handle": "bcherny",
+        "raw_created_at": "Thu Dec 10 19:15:19 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2131096958047485995",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@soumithchintala)",
+      "canonical_url": "https://x.com/soumithchintala/status/2131096958047485995",
+      "title": {
+        "original": "RT @thdxr: a lot of regulatory capture includes language like “only applies to companies w...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @thdxr: a lot of regulatory capture includes language like “only applies to companies with $1B in revenue”\n\nand they’ll say see this doe…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:caa09a947c26633b"
+      },
+      "authors": [
+        "Soumith Chintala"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+      "published_at": "2026-12-10T18:41:23Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "soumithchintala"
+      ],
+      "metrics": {
+        "retweet_count": 67,
+        "like_count": 1074
+      },
+      "source_metadata": {
+        "tweet_id": "2131096958047485995",
+        "handle": "soumithchintala",
+        "raw_created_at": "Thu Dec 10 18:41:23 +0000 2026"
       }
     },
     {
@@ -1871,6 +2333,48 @@
       "source_metadata": {
         "feed_id": "openai-news",
         "feed_url": "https://openai.com/news/rss.xml"
+      }
+    },
+    {
+      "id": "x:2131033941788524745",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@simonw)",
+      "canonical_url": "https://x.com/simonw/status/2131033941788524745",
+      "title": {
+        "original": "Another example of why agent transparency is so important: agents need to actively make wh...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Another example of why agent transparency is so important: agents need to actively make what they're doing visible to their users, so we can spot things like searches that target a forgone conclusion",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:9b626a0636697dbd"
+      },
+      "authors": [
+        "Simon Willison"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+      "published_at": "2026-12-10T14:30:59Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "simonw"
+      ],
+      "metrics": {
+        "retweet_count": 38,
+        "like_count": 553
+      },
+      "source_metadata": {
+        "tweet_id": "2131033941788524745",
+        "handle": "simonw",
+        "raw_created_at": "Thu Dec 10 14:30:59 +0000 2026"
       }
     },
     {
@@ -2141,6 +2645,48 @@
       "source_metadata": {
         "feed_id": "latent-space",
         "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "x:2130831125681693005",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@simonw)",
+      "canonical_url": "https://x.com/simonw/status/2130831125681693005",
+      "title": {
+        "original": "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent -...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards\n\nVideo also introduces the new datasette-llama-server plugin for running local modals https://t.co/nmaEfDEPi3",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:ebf7715af92d0651"
+      },
+      "authors": [
+        "Simon Willison"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+      "published_at": "2026-12-10T01:05:03Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "simonw"
+      ],
+      "metrics": {
+        "retweet_count": 16,
+        "like_count": 252
+      },
+      "source_metadata": {
+        "tweet_id": "2130831125681693005",
+        "handle": "simonw",
+        "raw_created_at": "Thu Dec 10 01:05:03 +0000 2026"
       }
     },
     {
@@ -2442,6 +2988,174 @@
       },
       "source_metadata": {
         "paper_id": "2612.16118"
+      }
+    },
+    {
+      "id": "x:2130810200756281351",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@bcherny)",
+      "canonical_url": "https://x.com/bcherny/status/2130810200756281351",
+      "title": {
+        "original": "RT @ClaudeDevs: From June to October we merged 7x as many changes across Claude Code and o...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @ClaudeDevs: From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:07b5704c57bc2050"
+      },
+      "authors": [
+        "Boris Cherny"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+      "published_at": "2026-12-09T23:41:55Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "bcherny"
+      ],
+      "metrics": {
+        "retweet_count": 260,
+        "like_count": 4799
+      },
+      "source_metadata": {
+        "tweet_id": "2130810200756281351",
+        "handle": "bcherny",
+        "raw_created_at": "Wed Dec 09 23:41:55 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2130776914809979363",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@bcherny)",
+      "canonical_url": "https://x.com/bcherny/status/2130776914809979363",
+      "title": {
+        "original": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, a...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked.\n\nI wrote about that sandwich, my grandfather's punch cards, and where I think AI is headed for the New York Times.\n\nI'm not sure where this all goes, but I'm hopeful. https://t.co/bKrKDD21Pw",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:94459b9eb530d953"
+      },
+      "authors": [
+        "Boris Cherny"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+      "published_at": "2026-12-09T21:29:39Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "bcherny"
+      ],
+      "metrics": {
+        "retweet_count": 49,
+        "like_count": 1621
+      },
+      "source_metadata": {
+        "tweet_id": "2130776914809979363",
+        "handle": "bcherny",
+        "raw_created_at": "Wed Dec 09 21:29:39 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2130776114276778181",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@bcherny)",
+      "canonical_url": "https://x.com/bcherny/status/2130776114276778181",
+      "title": {
+        "original": "RT @jarredsumner: Claude Code is now compiled ahead of time to native code with Bun",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @jarredsumner: Claude Code is now compiled ahead of time to native code with Bun\n\n- 40% less memory\n- 40% less CPU\n- 20% faster startup…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:c5ab934b92de84f5"
+      },
+      "authors": [
+        "Boris Cherny"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+      "published_at": "2026-12-09T21:26:28Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "bcherny"
+      ],
+      "metrics": {
+        "retweet_count": 184,
+        "like_count": 4825
+      },
+      "source_metadata": {
+        "tweet_id": "2130776114276778181",
+        "handle": "bcherny",
+        "raw_created_at": "Wed Dec 09 21:26:28 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2130776097923256482",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@bcherny)",
+      "canonical_url": "https://x.com/bcherny/status/2130776097923256482",
+      "title": {
+        "original": "RT @claudeai: Introducing Explore, a new page in Claude for finding artifacts people share...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @claudeai: Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:2b477b45432a267a"
+      },
+      "authors": [
+        "Boris Cherny"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+      "published_at": "2026-12-09T21:26:24Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "bcherny"
+      ],
+      "metrics": {
+        "retweet_count": 1932,
+        "like_count": 25759
+      },
+      "source_metadata": {
+        "tweet_id": "2130776097923256482",
+        "handle": "bcherny",
+        "raw_created_at": "Wed Dec 09 21:26:24 +0000 2026"
       }
     },
     {
@@ -3396,6 +4110,48 @@
       },
       "source_metadata": {
         "paper_id": "2612.09231"
+      }
+    },
+    {
+      "id": "x:2128973970611552674",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@chipro)",
+      "canonical_url": "https://x.com/chipro/status/2128973970611552674",
+      "title": {
+        "original": "Gpt-5 level model running on an iPhone.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Gpt-5 level model running on an iPhone.\n\n177B param under 6GB RAM.\n\nImpressive number on agentic benchmarks.\n\nLove the idea of resident experts and extremely aggressive quantization (I'm shocked it still works).\n\nDone by a single engineer under $10k compute.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4940b966cb090381"
+      },
+      "authors": [
+        "Chip Huyen"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+      "published_at": "2026-12-04T22:05:23Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "chipro"
+      ],
+      "metrics": {
+        "retweet_count": 15,
+        "like_count": 163
+      },
+      "source_metadata": {
+        "tweet_id": "2128973970611552674",
+        "handle": "chipro",
+        "raw_created_at": "Fri Dec 04 22:05:23 +0000 2026"
       }
     },
     {
@@ -4485,6 +5241,48 @@
       }
     },
     {
+      "id": "x:2125265607491047793",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@DrJimFan)",
+      "canonical_url": "https://x.com/DrJimFan/status/2125265607491047793",
+      "title": {
+        "original": "Congrats to Prof. Yuke Zhu!! Princeton is so lucky to have you 🙌",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Congrats to Prof. Yuke Zhu!! Princeton is so lucky to have you 🙌",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:312ad505f6513716"
+      },
+      "authors": [
+        "Jim Fan"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+      "published_at": "2026-11-24T16:29:41Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "DrJimFan"
+      ],
+      "metrics": {
+        "retweet_count": 9,
+        "like_count": 508
+      },
+      "source_metadata": {
+        "tweet_id": "2125265607491047793",
+        "handle": "DrJimFan",
+        "raw_created_at": "Tue Nov 24 16:29:41 +0000 2026"
+      }
+    },
+    {
       "id": "x:2125249956495953973",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -4566,6 +5364,90 @@
         "tweet_id": "2125245138641490324",
         "handle": "rasbt",
         "raw_created_at": "Tue Nov 24 15:08:20 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2124950255003476279",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@DrJimFan)",
+      "canonical_url": "https://x.com/DrJimFan/status/2124950255003476279",
+      "title": {
+        "original": "It was the worst of times, it is the best of times. It was the season of Darkness, it is t...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "It was the worst of times, it is the best of times. It was the season of Darkness, it is the season of Light. It was the Winter of despair, it is the Spring of hope.\n\nToday is, perhaps, the end of the beginning.\n\nSummer is coming. Congrats to humanity. 💚💚💚 https://t.co/1EyXipf6th",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:840df7e72d667490"
+      },
+      "authors": [
+        "Jim Fan"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+      "published_at": "2026-11-23T19:36:35Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "DrJimFan"
+      ],
+      "metrics": {
+        "retweet_count": 278,
+        "like_count": 3514
+      },
+      "source_metadata": {
+        "tweet_id": "2124950255003476279",
+        "handle": "DrJimFan",
+        "raw_created_at": "Mon Nov 23 19:36:35 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2124879047578865925",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@DrJimFan)",
+      "canonical_url": "https://x.com/DrJimFan/status/2124879047578865925",
+      "title": {
+        "original": "Jensen 2.0 LFG!!! 💚💚💚",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Jensen 2.0 LFG!!! 💚💚💚",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:eb40be62cddcdca1"
+      },
+      "authors": [
+        "Jim Fan"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+      "published_at": "2026-11-23T14:53:37Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "DrJimFan"
+      ],
+      "metrics": {
+        "retweet_count": 63,
+        "like_count": 1369
+      },
+      "source_metadata": {
+        "tweet_id": "2124879047578865925",
+        "handle": "DrJimFan",
+        "raw_created_at": "Mon Nov 23 14:53:37 +0000 2026"
       }
     },
     {
@@ -4779,6 +5661,48 @@
       }
     },
     {
+      "id": "x:2123820604256288978",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@DrJimFan)",
+      "canonical_url": "https://x.com/DrJimFan/status/2123820604256288978",
+      "title": {
+        "original": "What did I say last month?! Congrats to @__alpoge__ . I hope it’s true. Now, the ball is i...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "What did I say last month?! Congrats to @__alpoge__ . I hope it’s true. Now, the ball is in roboticists’ court. We gotta lock in harder!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:5b1797cab3551062"
+      },
+      "authors": [
+        "Jim Fan"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+      "published_at": "2026-11-20T16:47:45Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "DrJimFan"
+      ],
+      "metrics": {
+        "retweet_count": 21,
+        "like_count": 553
+      },
+      "source_metadata": {
+        "tweet_id": "2123820604256288978",
+        "handle": "DrJimFan",
+        "raw_created_at": "Fri Nov 20 16:47:45 +0000 2026"
+      }
+    },
+    {
       "id": "x:2123632769897255165",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -4818,6 +5742,48 @@
         "tweet_id": "2123632769897255165",
         "handle": "AndrewYNg",
         "raw_created_at": "Fri Nov 20 04:21:22 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2123470587259732200",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@DrJimFan)",
+      "canonical_url": "https://x.com/DrJimFan/status/2123470587259732200",
+      "title": {
+        "original": "Autonomous, uncut, 1x speed. This is GR00T 2 controlling real dexterous hands, end to end....",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Autonomous, uncut, 1x speed. This is GR00T 2 controlling real dexterous hands, end to end. https://t.co/0a6g27fnDq",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:2cb11bcd66d317b8"
+      },
+      "authors": [
+        "Jim Fan"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+      "published_at": "2026-11-19T17:36:54Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "DrJimFan"
+      ],
+      "metrics": {
+        "retweet_count": 72,
+        "like_count": 749
+      },
+      "source_metadata": {
+        "tweet_id": "2123470587259732200",
+        "handle": "DrJimFan",
+        "raw_created_at": "Thu Nov 19 17:36:54 +0000 2026"
       }
     },
     {
@@ -5237,6 +6203,90 @@
       }
     },
     {
+      "id": "x:2120934195019370635",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@chipro)",
+      "canonical_url": "https://x.com/chipro/status/2120934195019370635",
+      "title": {
+        "original": "should a ceo be fired for personal affairs?",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "should a ceo be fired for personal affairs?",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:d90bac8fc24b79aa"
+      },
+      "authors": [
+        "Chip Huyen"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+      "published_at": "2026-11-12T17:38:11Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "chipro"
+      ],
+      "metrics": {
+        "retweet_count": 1,
+        "like_count": 70
+      },
+      "source_metadata": {
+        "tweet_id": "2120934195019370635",
+        "handle": "chipro",
+        "raw_created_at": "Thu Nov 12 17:38:11 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2120289514740645987",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@chipro)",
+      "canonical_url": "https://x.com/chipro/status/2120289514740645987",
+      "title": {
+        "original": "has anyone been able to get \"/goal\" in codex to work reliably? every single time i turn it...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "has anyone been able to get \"/goal\" in codex to work reliably? every single time i turn it on it just wastes an enormous amount of time and tokens",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:77e0ec33d9dbd739"
+      },
+      "authors": [
+        "Chip Huyen"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+      "published_at": "2026-11-10T22:56:28Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "chipro"
+      ],
+      "metrics": {
+        "retweet_count": 2,
+        "like_count": 264
+      },
+      "source_metadata": {
+        "tweet_id": "2120289514740645987",
+        "handle": "chipro",
+        "raw_created_at": "Tue Nov 10 22:56:28 +0000 2026"
+      }
+    },
+    {
       "id": "x:2119114537442189652",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -5357,6 +6407,48 @@
       "source_metadata": {
         "feed_id": "ahead-of-ai",
         "feed_url": "https://magazine.sebastianraschka.com/feed"
+      }
+    },
+    {
+      "id": "x:2112624842109518264",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@chipro)",
+      "canonical_url": "https://x.com/chipro/status/2112624842109518264",
+      "title": {
+        "original": "Braden and team are great! Highly recommend this program for independent researchers worki...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Braden and team are great! Highly recommend this program for independent researchers working on cool stuff!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:cd031d415ab38c28"
+      },
+      "authors": [
+        "Chip Huyen"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+      "published_at": "2026-10-20T19:19:47Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "chipro"
+      ],
+      "metrics": {
+        "retweet_count": 1,
+        "like_count": 51
+      },
+      "source_metadata": {
+        "tweet_id": "2112624842109518264",
+        "handle": "chipro",
+        "raw_created_at": "Tue Oct 20 19:19:47 +0000 2026"
       }
     },
     {
@@ -5563,6 +6655,48 @@
         "tweet_id": "2102140576498065758",
         "handle": "AndrewYNg",
         "raw_created_at": "Mon Sep 21 20:59:03 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2099980710090248306",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@chipro)",
+      "canonical_url": "https://x.com/chipro/status/2099980710090248306",
+      "title": {
+        "original": "Interesting approach. Models can't output freeform text but can choose from a set of prede...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Interesting approach. Models can't output freeform text but can choose from a set of predefined values. Could be useful for data labeling and tasks with a fixed list of possible actions.\n\nUnclear how reasoning would work though, but it's super cheap (output tokens are free!) https://t.co/E25J3IqWqu",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:a2514db57b3a8be5"
+      },
+      "authors": [
+        "Chip Huyen"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+      "published_at": "2026-09-15T21:56:31Z",
+      "first_seen_at": "2026-12-11T23:31:49Z",
+      "last_seen_at": "2026-12-11T23:31:49Z",
+      "tags": [
+        "x",
+        "chipro"
+      ],
+      "metrics": {
+        "retweet_count": 28,
+        "like_count": 500
+      },
+      "source_metadata": {
+        "tweet_id": "2099980710090248306",
+        "handle": "chipro",
+        "raw_created_at": "Tue Sep 15 21:56:31 +0000 2026"
       }
     },
     {

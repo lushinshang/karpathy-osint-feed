@@ -1,5 +1,16 @@
 [
   {
+    "id": "2131530575043493916",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Fri Dec 11 23:24:25 +0000 2026",
+    "text": "I'm deeply disappointed by every SF billionaire who fails to rebuild the Sutro Baths, so I guess this will have to do for the moment",
+    "url": "https://x.com/simonw/status/2131530575043493916",
+    "retweet_count": 0,
+    "like_count": 21
+  },
+  {
     "id": "2131499351608533373",
     "handle": "hwchase17",
     "author": "Harrison Chase",
@@ -8,7 +19,18 @@
     "text": "RT @LiamBush20: Langsmith engine will do all of this for you and will show you the tested pr in slack\n\nhttps://t.co/yr2iu5TwnT",
     "url": "https://x.com/hwchase17/status/2131499351608533373",
     "retweet_count": 4,
-    "like_count": 6
+    "like_count": 7
+  },
+  {
+    "id": "2131497608992678109",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Fri Dec 11 21:13:25 +0000 2026",
+    "text": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the back foot and pedal in front of the tire when it should be behind it https://t.co/ICOcBPqTDY",
+    "url": "https://x.com/simonw/status/2131497608992678109",
+    "retweet_count": 8,
+    "like_count": 124
   },
   {
     "id": "2131460172417843521",
@@ -41,7 +63,7 @@
     "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
     "url": "https://x.com/karpathy/status/2131430554851811792",
     "retweet_count": 199,
-    "like_count": 1153
+    "like_count": 1157
   },
   {
     "id": "2131404621071413378",
@@ -52,7 +74,51 @@
     "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs definitely help. \n\nHowever, in my view, this is not a new breakthrough here. We saw the same thing for Astra many months ago (also a looped architecture).\n\nAlso, it doesn’t mean that CoT is dead. This plot shows the performance of models without CoT. A looped transformer that uses CoT reasoning, in addition to the increased computation (reasoning) in latent space, can be even better.",
     "url": "https://x.com/rasbt/status/2131404621071413378",
     "retweet_count": 39,
-    "like_count": 444
+    "like_count": 445
+  },
+  {
+    "id": "2131404269261934637",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 11 15:02:32 +0000 2026",
+    "text": "RT @cherepanov_ai: Harrison Chase: the industry is moving to persistent agents. LangChain's annual survey backs it: latency as a concern fe…",
+    "url": "https://x.com/hwchase17/status/2131404269261934637",
+    "retweet_count": 1,
+    "like_count": 5
+  },
+  {
+    "id": "2131382249505632315",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Fri Dec 11 13:35:02 +0000 2026",
+    "text": "RT @jiayq: Having worked at NVIDIA and on open source, I find such statement appalling. The simple principle is: if you want better underst…",
+    "url": "https://x.com/soumithchintala/status/2131382249505632315",
+    "retweet_count": 434,
+    "like_count": 3286
+  },
+  {
+    "id": "2131380823467442212",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 11 13:29:22 +0000 2026",
+    "text": "RT @Hrushikeshhhh: good signs, everyone writing more evals this year. the need for agent as judge is huge as we produce more persistent age…",
+    "url": "https://x.com/hwchase17/status/2131380823467442212",
+    "retweet_count": 2,
+    "like_count": 20
+  },
+  {
+    "id": "2131174526633599465",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Thu Dec 10 23:49:37 +0000 2026",
+    "text": "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite https://t.co/HBYcxxfEyy",
+    "url": "https://x.com/simonw/status/2131174526633599465",
+    "retweet_count": 4,
+    "like_count": 86
   },
   {
     "id": "2131164355777700156",
@@ -63,7 +129,73 @@
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
     "retweet_count": 609,
-    "like_count": 5619
+    "like_count": 5623
+  },
+  {
+    "id": "2131132902088081901",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Thu Dec 10 21:04:13 +0000 2026",
+    "text": "RT @MichaelLevin: Open weight models are free speech",
+    "url": "https://x.com/soumithchintala/status/2131132902088081901",
+    "retweet_count": 1603,
+    "like_count": 11546
+  },
+  {
+    "id": "2131115836630872400",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Thu Dec 10 19:56:24 +0000 2026",
+    "text": "RT @ID_AA_Carmack: Even those that question the value of, or take issue with the uses of, current AI should agree that restricting it to on…",
+    "url": "https://x.com/soumithchintala/status/2131115836630872400",
+    "retweet_count": 650,
+    "like_count": 4683
+  },
+  {
+    "id": "2131107301176324223",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Thu Dec 10 19:22:29 +0000 2026",
+    "text": "RT @LRudL_: I’ve talked to many people who seem confused why there’s any reason at all to favor open weights, so here is the case in favor:…",
+    "url": "https://x.com/soumithchintala/status/2131107301176324223",
+    "retweet_count": 99,
+    "like_count": 529
+  },
+  {
+    "id": "2131105499487887415",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Thu Dec 10 19:15:19 +0000 2026",
+    "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
+    "url": "https://x.com/bcherny/status/2131105499487887415",
+    "retweet_count": 81,
+    "like_count": 2379
+  },
+  {
+    "id": "2131096958047485995",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Thu Dec 10 18:41:23 +0000 2026",
+    "text": "RT @thdxr: a lot of regulatory capture includes language like “only applies to companies with $1B in revenue”\n\nand they’ll say see this doe…",
+    "url": "https://x.com/soumithchintala/status/2131096958047485995",
+    "retweet_count": 67,
+    "like_count": 1074
+  },
+  {
+    "id": "2131033941788524745",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Thu Dec 10 14:30:59 +0000 2026",
+    "text": "Another example of why agent transparency is so important: agents need to actively make what they're doing visible to their users, so we can spot things like searches that target a forgone conclusion",
+    "url": "https://x.com/simonw/status/2131033941788524745",
+    "retweet_count": 38,
+    "like_count": 553
   },
   {
     "id": "2131031386173661613",
@@ -75,6 +207,61 @@
     "url": "https://x.com/rasbt/status/2131031386173661613",
     "retweet_count": 22,
     "like_count": 424
+  },
+  {
+    "id": "2130831125681693005",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Thu Dec 10 01:05:03 +0000 2026",
+    "text": "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards\n\nVideo also introduces the new datasette-llama-server plugin for running local modals https://t.co/nmaEfDEPi3",
+    "url": "https://x.com/simonw/status/2130831125681693005",
+    "retweet_count": 16,
+    "like_count": 252
+  },
+  {
+    "id": "2130810200756281351",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Wed Dec 09 23:41:55 +0000 2026",
+    "text": "RT @ClaudeDevs: From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds…",
+    "url": "https://x.com/bcherny/status/2130810200756281351",
+    "retweet_count": 260,
+    "like_count": 4799
+  },
+  {
+    "id": "2130776914809979363",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Wed Dec 09 21:29:39 +0000 2026",
+    "text": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked.\n\nI wrote about that sandwich, my grandfather's punch cards, and where I think AI is headed for the New York Times.\n\nI'm not sure where this all goes, but I'm hopeful. https://t.co/bKrKDD21Pw",
+    "url": "https://x.com/bcherny/status/2130776914809979363",
+    "retweet_count": 49,
+    "like_count": 1621
+  },
+  {
+    "id": "2130776114276778181",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Wed Dec 09 21:26:28 +0000 2026",
+    "text": "RT @jarredsumner: Claude Code is now compiled ahead of time to native code with Bun\n\n- 40% less memory\n- 40% less CPU\n- 20% faster startup…",
+    "url": "https://x.com/bcherny/status/2130776114276778181",
+    "retweet_count": 184,
+    "like_count": 4825
+  },
+  {
+    "id": "2130776097923256482",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Wed Dec 09 21:26:24 +0000 2026",
+    "text": "RT @claudeai: Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team…",
+    "url": "https://x.com/bcherny/status/2130776097923256482",
+    "retweet_count": 1932,
+    "like_count": 25759
   },
   {
     "id": "2130739687555739946",
@@ -185,6 +372,17 @@
     "url": "https://x.com/rasbt/status/2129235544391434373",
     "retweet_count": 13,
     "like_count": 494
+  },
+  {
+    "id": "2128973970611552674",
+    "handle": "chipro",
+    "author": "Chip Huyen",
+    "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+    "created_at": "Fri Dec 04 22:05:23 +0000 2026",
+    "text": "Gpt-5 level model running on an iPhone.\n\n177B param under 6GB RAM.\n\nImpressive number on agentic benchmarks.\n\nLove the idea of resident experts and extremely aggressive quantization (I'm shocked it still works).\n\nDone by a single engineer under $10k compute.",
+    "url": "https://x.com/chipro/status/2128973970611552674",
+    "retweet_count": 15,
+    "like_count": 163
   },
   {
     "id": "2128877203689521377",
@@ -418,6 +616,17 @@
     "like_count": 405
   },
   {
+    "id": "2125265607491047793",
+    "handle": "DrJimFan",
+    "author": "Jim Fan",
+    "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+    "created_at": "Tue Nov 24 16:29:41 +0000 2026",
+    "text": "Congrats to Prof. Yuke Zhu!! Princeton is so lucky to have you 🙌",
+    "url": "https://x.com/DrJimFan/status/2125265607491047793",
+    "retweet_count": 9,
+    "like_count": 508
+  },
+  {
     "id": "2125249956495953973",
     "handle": "rasbt",
     "author": "Sebastian Raschka",
@@ -438,6 +647,28 @@
     "url": "https://x.com/rasbt/status/2125245138641490324",
     "retweet_count": 24,
     "like_count": 477
+  },
+  {
+    "id": "2124950255003476279",
+    "handle": "DrJimFan",
+    "author": "Jim Fan",
+    "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+    "created_at": "Mon Nov 23 19:36:35 +0000 2026",
+    "text": "It was the worst of times, it is the best of times. It was the season of Darkness, it is the season of Light. It was the Winter of despair, it is the Spring of hope.\n\nToday is, perhaps, the end of the beginning.\n\nSummer is coming. Congrats to humanity. 💚💚💚 https://t.co/1EyXipf6th",
+    "url": "https://x.com/DrJimFan/status/2124950255003476279",
+    "retweet_count": 278,
+    "like_count": 3514
+  },
+  {
+    "id": "2124879047578865925",
+    "handle": "DrJimFan",
+    "author": "Jim Fan",
+    "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+    "created_at": "Mon Nov 23 14:53:37 +0000 2026",
+    "text": "Jensen 2.0 LFG!!! 💚💚💚",
+    "url": "https://x.com/DrJimFan/status/2124879047578865925",
+    "retweet_count": 63,
+    "like_count": 1369
   },
   {
     "id": "2124876694830166515",
@@ -495,6 +726,17 @@
     "like_count": 346
   },
   {
+    "id": "2123820604256288978",
+    "handle": "DrJimFan",
+    "author": "Jim Fan",
+    "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+    "created_at": "Fri Nov 20 16:47:45 +0000 2026",
+    "text": "What did I say last month?! Congrats to @__alpoge__ . I hope it’s true. Now, the ball is in roboticists’ court. We gotta lock in harder!",
+    "url": "https://x.com/DrJimFan/status/2123820604256288978",
+    "retweet_count": 21,
+    "like_count": 553
+  },
+  {
     "id": "2123632769897255165",
     "handle": "AndrewYNg",
     "author": "Andrew Ng",
@@ -504,6 +746,17 @@
     "url": "https://x.com/AndrewYNg/status/2123632769897255165",
     "retweet_count": 30,
     "like_count": 572
+  },
+  {
+    "id": "2123470587259732200",
+    "handle": "DrJimFan",
+    "author": "Jim Fan",
+    "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
+    "created_at": "Thu Nov 19 17:36:54 +0000 2026",
+    "text": "Autonomous, uncut, 1x speed. This is GR00T 2 controlling real dexterous hands, end to end. https://t.co/0a6g27fnDq",
+    "url": "https://x.com/DrJimFan/status/2123470587259732200",
+    "retweet_count": 72,
+    "like_count": 749
   },
   {
     "id": "2123433827234111659",
@@ -605,6 +858,28 @@
     "like_count": 776
   },
   {
+    "id": "2120934195019370635",
+    "handle": "chipro",
+    "author": "Chip Huyen",
+    "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+    "created_at": "Thu Nov 12 17:38:11 +0000 2026",
+    "text": "should a ceo be fired for personal affairs?",
+    "url": "https://x.com/chipro/status/2120934195019370635",
+    "retweet_count": 1,
+    "like_count": 70
+  },
+  {
+    "id": "2120289514740645987",
+    "handle": "chipro",
+    "author": "Chip Huyen",
+    "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+    "created_at": "Tue Nov 10 22:56:28 +0000 2026",
+    "text": "has anyone been able to get \"/goal\" in codex to work reliably? every single time i turn it on it just wastes an enormous amount of time and tokens",
+    "url": "https://x.com/chipro/status/2120289514740645987",
+    "retweet_count": 2,
+    "like_count": 264
+  },
+  {
     "id": "2119114537442189652",
     "created_at": "Sat Nov 07 17:07:31 +0000 2026",
     "text": "Earlier this week Tristan published his top YouTube channels:\nhttps://t.co/NZ3UCNo6cT\nWhich looked excellent so clearly I had to turn it into TristanTube:\nhttps://t.co/l0KyW1WdNH\n47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes)",
@@ -625,6 +900,17 @@
     "url": "https://x.com/AndrewYNg/status/2118069849142558737",
     "retweet_count": 34,
     "like_count": 479
+  },
+  {
+    "id": "2112624842109518264",
+    "handle": "chipro",
+    "author": "Chip Huyen",
+    "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+    "created_at": "Tue Oct 20 19:19:47 +0000 2026",
+    "text": "Braden and team are great! Highly recommend this program for independent researchers working on cool stuff!",
+    "url": "https://x.com/chipro/status/2112624842109518264",
+    "retweet_count": 1,
+    "like_count": 51
   },
   {
     "id": "2104967263757713432",
@@ -669,6 +955,17 @@
     "url": "https://x.com/AndrewYNg/status/2102140576498065758",
     "retweet_count": 1843,
     "like_count": 8840
+  },
+  {
+    "id": "2099980710090248306",
+    "handle": "chipro",
+    "author": "Chip Huyen",
+    "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
+    "created_at": "Tue Sep 15 21:56:31 +0000 2026",
+    "text": "Interesting approach. Models can't output freeform text but can choose from a set of predefined values. Could be useful for data labeling and tasks with a fixed list of possible actions.\n\nUnclear how reasoning would work though, but it's super cheap (output tokens are free!) https://t.co/E25J3IqWqu",
+    "url": "https://x.com/chipro/status/2099980710090248306",
+    "retweet_count": 28,
+    "like_count": 500
   },
   {
     "id": "2098459474608672916",

@@ -11,7 +11,7 @@ SOURCES_FILE = "sources.json"
 TARGETS_FILE = "targets.json"
 OUTPUT_FILE = "karpathy_intelligence.json"
 X_ACTOR_ID = "kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest"
-FREE_TIER_CAP = 50
+PER_HANDLE_MAX_ITEMS = 5
 DAILY_BUDGET_USD = 0.16
 MAX_POLL_SECONDS = 180
 
@@ -178,21 +178,16 @@ def evaluate_rollover_budget(balance):
     }
 
 
-def fetch_for_handles(handles, per_handle_dates):
-    search_terms = []
-    for h in handles:
-        sd = per_handle_dates.get(h)
-        term = f"from:{h} -filter:replies"
-        if sd:
-            term += f" since:{sd}"
-        search_terms.append(term)
-
-    print(f"🚀 準備使用 kaitoeasyapi 單次抓取 {len(handles)} 位 X 領袖...")
+def fetch_for_handle(handle, start_date=None):
+    term = f"from:{handle} -filter:replies"
+    if start_date:
+        term += f" since:{start_date}"
+    print(f"🚀 準備抓取 @{handle}（start={start_date or '不限'}）...")
     run_url = f"https://api.apify.com/v2/acts/{X_ACTOR_ID}/runs?token={APIFY_TOKEN}"
 
     payload = {
-        "searchTerms": search_terms,
-        "maxItems": 45,
+        "searchTerms": [term],
+        "maxItems": PER_HANDLE_MAX_ITEMS,
         "queryType": "Latest",
         "lang": "en",
     }
@@ -200,16 +195,16 @@ def fetch_for_handles(handles, per_handle_dates):
     try:
         response = requests.post(run_url, json=payload, timeout=30)
         if response.status_code != 201:
-            print(f"❌ X 合併啟動失敗 (HTTP {response.status_code}): {response.text[:200]}")
+            print(f"❌ @{handle} 啟動失敗 (HTTP {response.status_code}): {response.text[:200]}")
             return [], 0.0, "start_failed"
         run_data = response.json()["data"]
     except Exception as e:
-        print(f"❌ X 合併啟動例外: {e}")
+        print(f"❌ @{handle} 啟動例外: {e}")
         return [], 0.0, "start_error"
 
     run_id = run_data["id"]
     dataset_id = run_data["defaultDatasetId"]
-    print(f"✅ X 合併任務已啟動 (Run ID: {run_id})")
+    print(f"✅ @{handle} 任務已啟動 (Run ID: {run_id})")
 
     status_url = f"https://api.apify.com/v2/actor-runs/{run_id}?token={APIFY_TOKEN}"
     run_cost_usd = 0.0
@@ -217,7 +212,7 @@ def fetch_for_handles(handles, per_handle_dates):
 
     while True:
         if time.monotonic() > deadline:
-            print(f"⏱️ X 合併輪詢超過 {MAX_POLL_SECONDS} 秒逾時")
+            print(f"⏱️ @{handle} 輪詢超過 {MAX_POLL_SECONDS} 秒逾時")
             return [], run_cost_usd, "timeout"
         try:
             r = requests.get(status_url, timeout=30)
@@ -226,17 +221,17 @@ def fetch_for_handles(handles, per_handle_dates):
             status = status_res["status"]
             run_cost_usd = float(status_res.get("usageTotalUsd") or 0.0)
         except Exception as e:
-            print(f"⚠️ X 查詢狀態失敗: {e}")
-            time.sleep(5)
+            print(f"⚠️ @{handle} 查詢狀態失敗: {e}")
+            time.sleep(3)
             continue
 
-        print(f"⏳ X 執行狀態: {status}...")
+        print(f"⏳ @{handle} 執行狀態: {status}...")
         if status == "SUCCEEDED":
             break
         elif status in ["FAILED", "ABORTED", "TIMED-OUT"]:
-            print(f"❌ X 執行失敗 ({status})，已計費 ${run_cost_usd:.4f}")
+            print(f"❌ @{handle} 執行失敗 ({status})，已計費 ${run_cost_usd:.4f}")
             return [], run_cost_usd, status.lower()
-        time.sleep(5)
+        time.sleep(3)
 
     try:
         dataset_url = f"https://api.apify.com/v2/datasets/{dataset_id}/items?token={APIFY_TOKEN}"
@@ -244,10 +239,10 @@ def fetch_for_handles(handles, per_handle_dates):
         ds_res.raise_for_status()
         raw_items = ds_res.json()
         real_tweets = [t for t in raw_items if not t.get("noResults") and t.get("id")]
-        print(f"📥 下載 {len(raw_items)} 筆，有效推文 {len(real_tweets)} 筆（花費 ${run_cost_usd:.4f}）")
+        print(f"📥 @{handle} 有效推文 {len(real_tweets)} 筆（花費 ${run_cost_usd:.4f}）")
         return real_tweets, run_cost_usd, "succeeded"
     except Exception as e:
-        print(f"❌ X 下載 Dataset 失敗: {e}")
+        print(f"❌ @{handle} 下載 Dataset 失敗: {e}")
         return [], run_cost_usd, "dataset_error"
 
 
@@ -317,95 +312,99 @@ def main():
     last_gate = {"allowed": True, "reason": "尚未執行"}
     last_balance = None
 
-    pre_balance = fetch_apify_balance()
-    last_balance = pre_balance
-    gate = evaluate_rollover_budget(pre_balance)
-    last_gate = gate
-    print(f"🛡️ [X 合併查詢] 滾動預算閘門：{gate['reason']}")
+    for idx, handle in enumerate(targets):
+        pre_balance = fetch_apify_balance()
+        last_balance = pre_balance or last_balance
+        gate = evaluate_rollover_budget(pre_balance)
+        last_gate = gate
+        print(f"🛡️ [@{handle}] 滾動預算閘門：{gate['reason']}")
 
-    if not gate["allowed"]:
-        warnings.append(gate["reason"])
-        runs_report.append({
-            "handle": "all_targets",
-            "start_date": None,
-            "fetched": 0,
-            "added": 0,
-            "cost_usd": 0.0,
-            "hit_cap": False,
-            "state": "skipped_budget",
-        })
-    else:
-        per_handle_dates = {h: get_latest_date_for_handle(existing_by_id, h) for h in targets}
-        raw_tweets, run_cost, run_state = fetch_for_handles(targets, per_handle_dates)
+        if not gate["allowed"]:
+            warnings.append(gate["reason"])
+            for rem_handle in targets[idx:]:
+                runs_report.append({
+                    "handle": rem_handle,
+                    "start_date": get_latest_date_for_handle(existing_by_id, rem_handle),
+                    "fetched": 0,
+                    "added": 0,
+                    "cost_usd": 0.0,
+                    "hit_cap": False,
+                    "state": "skipped_budget",
+                })
+            break
+
+        start_date = get_latest_date_for_handle(existing_by_id, handle)
+        raw_tweets, run_cost, run_state = fetch_for_handle(handle, start_date=start_date)
         total_run_cost += run_cost
 
         if run_state != "succeeded":
-            warnings.append(f"X 合併抓取異常 ({run_state})")
+            warnings.append(f"@{handle} 抓取異常 ({run_state})")
             runs_report.append({
-                "handle": "all_targets",
-                "start_date": None,
+                "handle": handle,
+                "start_date": start_date,
                 "fetched": 0,
                 "added": 0,
                 "cost_usd": round(run_cost, 4),
                 "hit_cap": False,
                 "state": run_state,
             })
-        else:
-            any_succeeded = len(raw_tweets) > 0
-            hit_cap = len(raw_tweets) >= FREE_TIER_CAP
-            if hit_cap:
-                msg = f"X 合併查詢抓滿 {len(raw_tweets)} 則上限，可能截斷"
-                print(f"⚠️ 警告：{msg}")
-                warnings.append(msg)
+            continue
 
-            added_count = 0
-            for tweet in raw_tweets:
-                if tweet.get("isReply", False):
-                    continue
-                tid = str(tweet.get("id", ""))
-                if not tid:
-                    continue
-                if tid not in existing_by_id:
-                    added_count += 1
+        any_succeeded = True
+        hit_cap = len(raw_tweets) >= PER_HANDLE_MAX_ITEMS
+        if hit_cap and start_date:
+            msg = f"@{handle} 本次抓滿 {len(raw_tweets)} 則上限（start={start_date}），可能截斷"
+            print(f"⚠️ 警告：{msg}")
+            warnings.append(msg)
 
-                author_obj = tweet.get("author") or {}
-                author_handle = (
-                    author_obj.get("userName")
-                    or author_obj.get("username")
-                    or author_obj.get("screen_name")
-                    or "karpathy"
-                )
-                meta = DEFAULT_META.get(author_handle.lower(), {})
-                author_name = author_obj.get("name") or meta.get("author", author_handle)
-                avatar_url = (
-                    author_obj.get("profilePicture")
-                    or author_obj.get("avatar")
-                    or meta.get("avatar")
-                    or f"https://unavatar.io/x/{author_handle}"
-                )
+        meta = DEFAULT_META.get(handle.lower(), {})
+        added_count = 0
+        for tweet in raw_tweets:
+            if tweet.get("isReply", False):
+                continue
+            tid = str(tweet.get("id", ""))
+            if not tid:
+                continue
+            if tid not in existing_by_id:
+                added_count += 1
 
-                existing_by_id[tid] = {
-                    "id": tid,
-                    "handle": author_handle,
-                    "author": author_name,
-                    "avatar": avatar_url,
-                    "created_at": tweet.get("createdAt"),
-                    "text": tweet.get("text", ""),
-                    "url": tweet.get("url") or f"https://x.com/{author_handle}/status/{tid}",
-                    "retweet_count": tweet.get("retweetCount", 0),
-                    "like_count": tweet.get("likeCount", 0),
-                }
-                touched_tids.add(tid)
+            author_obj = tweet.get("author") or {}
+            author_handle = (
+                author_obj.get("userName")
+                or author_obj.get("username")
+                or author_obj.get("screen_name")
+                or handle
+            )
+            author_name = author_obj.get("name") or meta.get("author", author_handle)
+            avatar_url = (
+                author_obj.get("profilePicture")
+                or author_obj.get("avatar")
+                or meta.get("avatar")
+                or f"https://unavatar.io/x/{author_handle}"
+            )
 
-            runs_report.append({
-                "handle": f"combined({len(targets)})",
-                "start_date": "per-handle",
-                "fetched": len(raw_tweets),
-                "added": added_count,
-                "cost_usd": round(run_cost, 4),
-                "hit_cap": hit_cap,
-                "state": run_state,
-            })
+            existing_by_id[tid] = {
+                "id": tid,
+                "handle": author_handle,
+                "author": author_name,
+                "avatar": avatar_url,
+                "created_at": tweet.get("createdAt"),
+                "text": tweet.get("text", ""),
+                "url": tweet.get("url") or f"https://x.com/{author_handle}/status/{tid}",
+                "retweet_count": tweet.get("retweetCount", 0),
+                "like_count": tweet.get("likeCount", 0),
+            }
+            touched_tids.add(tid)
+
+        runs_report.append({
+            "handle": handle,
+            "start_date": start_date,
+            "fetched": len(raw_tweets),
+            "added": added_count,
+            "cost_usd": round(run_cost, 4),
+            "hit_cap": hit_cap,
+            "state": run_state,
+        })
 
     merged = sorted(
         existing_by_id.values(),
