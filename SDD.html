@@ -128,7 +128,7 @@
     <header>
         <div>
             <h1>SDD｜系統設計文件（AI Leaders OSINT Feed）</h1>
-            <p class="sub">技術架構、增量輪詢狀態機、資料模型與實測帳務邊界</p>
+            <p class="sub">v2.0 技術架構：多來源 Adapter、滾動預算閘門、統一 feed.json Schema 與安全 DOM 渲染</p>
         </div>
         <nav class="nav">
             <a href="./index.html">情資看板</a>
@@ -208,18 +208,25 @@
     </section>
 
     <section class="panel">
-        <h2>2. 資料模型（Schema）</h2>
-        <p style="font-size:0.88rem;color:#94a3b8;margin-top:0;">主資料檔 <code>karpathy_intelligence.json</code> 與狀態檔 <code>status.json</code> 結構：</p>
+        <h2>2. 統一資料模型（v2.0 feed.json Schema 規劃）</h2>
+        <p style="font-size:0.88rem;color:#94a3b8;margin-top:0;">現行 <code>karpathy_intelligence.json</code> 將於 Stage 1 升級為支援多來源、免 AI 雙語對照與獨立指標的 <code>feed.json</code>：</p>
         <pre>{
-  "id": "2125779541952246039",
-  "handle": "karpathy",
-  "author": "Andrej Karpathy",
-  "avatar": "https://pbs.twimg.com/profile_images/...jpg",
-  "created_at": "Thu Nov 26 02:31:52 +0000 2026",
-  "text": "I asked Claude to populate a Civilization-style game map...",
-  "url": "https://x.com/karpathy/status/2125779541952246039",
-  "retweet_count": 2539,
-  "like_count": 29926
+  "schema_version": "1.0",
+  "generated_at": "2026-12-12T00:00:00Z",
+  "items": [
+    {
+      "id": "x:2125779541952246039",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@karpathy)",
+      "canonical_url": "https://x.com/karpathy/status/2125779541952246039",
+      "title": { "original": "Civilization-style US data map", "original_lang": "en", "zh_tw": null },
+      "summary": { "original": "I asked Claude to populate...", "original_lang": "en", "zh_tw": null },
+      "authors": ["Andrej Karpathy"],
+      "published_at": "2026-11-26T02:31:52Z",
+      "metrics": { "retweet_count": 2539, "like_count": 29926 }
+    }
+  ]
 }</pre>
     </section>
 
@@ -230,10 +237,11 @@
                 <tr><th>項目</th><th>實作方案</th><th>實測數據 / 邊界</th></tr>
             </thead>
             <tbody>
-                <tr><td>爬蟲端</td><td>Apify <code>apidojo/tweet-scraper</code></td><td><code>$0.0004 / 則</code>（Compute Units 扣 <code>0</code>）；免費方案單次硬上限 <code>10 則</code>。</td></tr>
-                <tr><td>排程端</td><td>GitHub Actions (<code>0 0,12 * * *</code>)</td><td>台灣時間 08:00 與 20:00 自動執行；<code>git diff --quiet</code> 避免空提交。</td></tr>
-                <tr><td>資安控管</td><td>GitHub Repository Secrets</td><td>已排除初期明文 Token 觸發 <code>GH013</code> 問題；Token 效期至 <code>2027-03-12</code>。</td></tr>
-                <tr><td>前端渲染</td><td>原生 HTML/JS + Tailwind CDN</td><td>零建置流程；透過 <code>?t=Date.now()</code> 繞過瀏覽器舊快取，通過 <code>node --check</code>。</td></tr>
+                <tr><td>X 爬蟲</td><td>Apify <code>apidojo/tweet-scraper</code></td><td><code>$0.0004 / 則</code>（Compute Units 扣 <code>0</code>）；免費方案單次上限 <code>10 則</code>，暫不過濾廣告持續觀察。</td></tr>
+                <tr><td>Reddit 爬蟲 (v2.0)</td><td>Apify <code>apify/reddit-scraper</code></td><td><code>$0.004 / 篇 + $0.001 / 次啟動</code>；<code>r/LocalLLaMA</code>、<code>r/MachineLearning</code> 每日 1 次各前 5 篇（不抓留言，約 <code>$1.23/月</code>）。</td></tr>
+                <tr><td>免費來源 (v2.0)</td><td>HF API / GitHub HTML / 5 個 RSS</td><td>已實測全部 <code>HTTP 200</code>（HF Daily Papers、GitHub Trending、Latent Space、Ahead of AI、Lilian Weng、DeepMind、OpenAI）；Anthropic <code>/rss.xml</code> 為 <code>404</code>。</td></tr>
+                <tr><td>滾動預算閘門</td><td>事前檢查 <code>已過天數 × $0.16</code></td><td>開抓 X / Reddit 前先查 <code>/users/me/limits</code>；超標或未知時只跳過付費來源，免費來源照常更新，月底自然留 <code>$0.20</code>。</td></tr>
+                <tr><td>排程與安全</td><td>Actions (<code>0 0,12 * * *</code>) ＋ Safe DOM</td><td>加上 <code>concurrency</code> 防重疊；前端改用 <code>textContent</code> ＋ 協定檢查阻絕外部 XSS 注入。</td></tr>
             </tbody>
         </table>
     </section>

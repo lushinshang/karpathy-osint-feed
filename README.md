@@ -56,3 +56,13 @@ flowchart TD
 python3 -m http.server 8000
 # 接著開啟 http://localhost:8000/index.html
 ```
+
+---
+
+## v2.0 擴充路線圖（已定案規劃）
+
+- **Stage 0（穩定與防呆）**：`fetch_tweets.py` 加入 `已過天數 × $0.16` 滾動預算閘門（事前查餘額，月底保留 `$0.20`）、輪詢總逾時；`index.html` 改為安全 DOM（`textContent` 防 XSS）；`update_feed.yml` 加 `concurrency`。
+- **Stage 1（統一資料層）**：建立 `sources.json` 與統一 `feed.json` Schema，無損轉換現有推文。
+- **Stage 2（零額度免費來源）**：串接已實測 `HTTP 200` 的 HF Daily Papers API、GitHub Trending（Python/Rust/TS），以及 Latent Space、Ahead of AI、Lilian Weng、DeepMind、OpenAI 官方 RSS。
+- **Stage 3（多類型看板與免 AI 雙語）**：支援來源/類型篩選，並提供「原文 / 繁中 / 並列」切換。
+- **Stage 4（受限來源匯流）**：擴充至 9 位 X 領袖，並以 Apify `apify/reddit-scraper`（每日 1 次、`r/LocalLLaMA` & `r/MachineLearning` 各熱門前 5 篇、不抓留言）共用 `$0.16/天` 滾動預算閘門。

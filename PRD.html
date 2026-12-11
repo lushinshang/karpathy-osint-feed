@@ -145,7 +145,7 @@
     <header>
         <div>
             <h1>PRD｜產品需求文件（AI Leaders OSINT Feed）</h1>
-            <p class="sub">版本：v1.2（支援多作者名單、增量去重、一日兩次排程、10 則上限提醒與額度追蹤）</p>
+            <p class="sub">版本：v2.0 擴充提案（四層 AI 情資聚合站 ＋ 滾動日額度閘門 ＋ 免 AI 中英並存）</p>
         </div>
         <nav class="nav">
             <a href="./index.html">情資看板</a>
@@ -193,19 +193,19 @@
             <g class="prd-node" data-key="mvp2">
                 <rect class="svg-box" x="515" y="55" width="200" height="110" />
                 <rect class="pill" x="527" y="67" width="88" height="18" />
-                <text class="pill-text" x="571" y="80">PHASE 1.2 (現行)</text>
-                <text class="svg-title" x="527" y="108">多名單與額度監控</text>
+                <text class="pill-text" x="571" y="80">v1.2 (現行上線)</text>
+                <text class="svg-title" x="527" y="108">X 雙人與額度監控</text>
                 <text class="svg-sub" x="527" y="128">targets.json 增減作者</text>
                 <text class="svg-sub" x="527" y="144">增量去重、10則警告、餘額條</text>
             </g>
 
             <g class="prd-node" data-key="phase2">
                 <rect class="svg-box phase2" x="755" y="55" width="150" height="110" />
-                <rect class="pill p2" x="767" y="67" width="76" height="18" />
-                <text class="pill-text" x="805" y="80">PHASE 2</text>
-                <text class="svg-title" x="767" y="108">AI 週報萃取</text>
-                <text class="svg-sub" x="767" y="128">LLM 總結 +</text>
-                <text class="svg-sub" x="767" y="144">Webhook 推播</text>
+                <rect class="pill p2" x="767" y="67" width="88" height="18" />
+                <text class="pill-text" x="811" y="80">v2.0 (提案中)</text>
+                <text class="svg-title" x="767" y="108">四層全來源聚合</text>
+                <text class="svg-sub" x="767" y="128">HF/GitHub/RSS +</text>
+                <text class="svg-sub" x="767" y="144">Reddit/X9人/雙語</text>
             </g>
         </svg>
         <div class="detail-box" id="prdDetail">
@@ -246,6 +246,21 @@
                 <h3>作者切換 ＋ 關鍵字搜尋</h3>
                 <p>GitHub Pages 託管 <code>index.html</code>，依資料動態產生作者篩選標籤，支援跨作者即時關鍵字過濾。</p>
             </div>
+            <div class="card">
+                <span class="tag">FR-7｜v2.0 免費來源</span>
+                <h3>論文、開源榜與技術 RSS</h3>
+                <p>零 Apify 費用串接 HF Daily Papers API、GitHub Trending（Python/Rust/TS），以及 Latent Space、Ahead of AI、Lilian Weng、DeepMind、OpenAI 官方 RSS。</p>
+            </div>
+            <div class="card">
+                <span class="tag">FR-8｜v2.0 滾動預算＋Reddit</span>
+                <h3>$0.16/天滾動閘門與 Reddit</h3>
+                <p>開抓前檢查「已用 &lt; 已過天數 × $0.16」才放行 X（9 人）與 Reddit（<code>apify/reddit-scraper</code>，每日 1 次各版熱門前 5 篇、不抓留言）。</p>
+            </div>
+            <div class="card">
+                <span class="tag">FR-9｜v2.0 免 AI 雙語</span>
+                <h3>原文 / 繁中 / 並列切換</h3>
+                <p>介面字典雙語化，內容支援原文與繁中對照切換；缺譯時明示「尚無繁中譯文」並回退原文，不以英文冒充中文。</p>
+            </div>
         </div>
     </section>
 
@@ -263,8 +278,8 @@
     const INFO = {
         pain: "<strong>痛點起點：</strong>直接用 curl 抓 X 只會拿回要求 JS 執行的空殼，Syndication API 頻繁回傳 Rate limit；為追少數 AI 領袖（Karpathy、Andrew Ng）而自架瀏覽器或付費 $100/月官方 API 不符合成本效益。",
         mvp1: "<strong>Phase 1.0（已上線）：</strong>建立 Apify + Python + GitHub Actions + GitHub Pages 零伺服器管線，解決 file:// CORS 限制與 JS 語法問題，先確保穩定產出乾淨 JSON。",
-        mvp2: "<strong>Phase 1.2（目前版本）：</strong>抽離 targets.json 追蹤名單（Karpathy + Andrew Ng）、加上 -filter:replies 與 start 日期增量合併、一天兩次排程，並加入 10 則上限提醒與 status.json 餘額顯示。",
-        phase2: "<strong>Phase 2（後續規劃）：</strong>待歷史 JSON 累積穩定後，再接上 LLM 產出每週重點摘要 Markdown 與 Discord / Telegram 推播。"
+        mvp2: "<strong>v1.2（現行上線）：</strong>抽離 targets.json 追蹤名單（Karpathy + Andrew Ng）、加上 -filter:replies 與 start 日期增量合併、一天兩次排程，並加入 10 則上限提醒與 status.json 餘額顯示。",
+        phase2: "<strong>v2.0（提案中，Stage 0–4）：</strong>加入滾動日額度閘門（$0.16/天）與安全 DOM 渲染，接著整合 HF Daily Papers、GitHub Trending、5 個實測 RSS、Reddit（Apify 每日熱門前 5 篇）與 9 位 X 帳號，並支援免 AI 中英並存。"
     };
     const box = document.getElementById('prdDetail');
     const nodes = document.querySelectorAll('.prd-node');
