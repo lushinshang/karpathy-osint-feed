@@ -128,7 +128,7 @@
     <header>
         <div>
             <h1>SDD｜系統設計文件（AI Leaders OSINT Feed）</h1>
-            <p class="sub">v2.0 技術架構：多來源 Adapter、滾動預算閘門、統一 feed.json Schema 與安全 DOM 渲染</p>
+            <p class="sub">v2.0 已上線架構：多來源 Adapter、原子寫檔與共用狀態、滾動預算閘門、feed.json 與安全 DOM</p>
         </div>
         <nav class="nav">
             <a href="./index.html">情資看板</a>
@@ -237,10 +237,10 @@
                 <tr><th>項目</th><th>實作方案</th><th>實測數據 / 邊界</th></tr>
             </thead>
             <tbody>
-                <tr><td>X 爬蟲</td><td>Apify <code>apidojo/tweet-scraper</code></td><td><code>$0.0004 / 則</code>（Compute Units 扣 <code>0</code>）；免費方案單次上限 <code>10 則</code>，暫不過濾廣告持續觀察。</td></tr>
-                <tr><td>Reddit 爬蟲 (v2.0)</td><td>Apify <code>apify/reddit-scraper</code></td><td><code>$0.004 / 篇 + $0.001 / 次啟動</code>；<code>r/LocalLLaMA</code>、<code>r/MachineLearning</code> 每日 1 次各前 5 篇（不抓留言，約 <code>$1.23/月</code>）。</td></tr>
-                <tr><td>免費來源 (v2.0)</td><td>HF API / GitHub HTML / 5 個 RSS</td><td>已實測全部 <code>HTTP 200</code>（HF Daily Papers、GitHub Trending、Latent Space、Ahead of AI、Lilian Weng、DeepMind、OpenAI）；Anthropic <code>/rss.xml</code> 為 <code>404</code>。</td></tr>
-                <tr><td>滾動預算閘門</td><td>事前檢查 <code>已過天數 × $0.16</code></td><td>開抓 X / Reddit 前先查 <code>/users/me/limits</code>；超標或未知時只跳過付費來源，免費來源照常更新，月底自然留 <code>$0.20</code>。</td></tr>
+                <tr><td>X 爬蟲</td><td>Apify <code>kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest</code></td><td><code>$0.00014 / 則</code>（<code>$0.14 / 千則</code>，無 5 次免費限制）；每人獨立執行 <code>PER_HANDLE_MAX_ITEMS = 20</code>，過濾 <code>noResults</code> 與 <code>isReply</code>。</td></tr>
+                <tr><td>Reddit 爬蟲</td><td>Apify <code>apify/reddit-scraper</code></td><td><code>scrapeMode: "posts"</code>（<code>$0.004 / 篇 + $0.001 / 次啟動</code>）；<code>r/LocalLLaMA</code>、<code>r/MachineLearning</code> 每日 1 次各前 5 篇，讀取 <code>authorName</code>，<code>source_type: "community"</code>。</td></tr>
+                <tr><td>免費來源</td><td>HF API / GitHub HTML / 5 個 RSS</td><td>實測全部 <code>HTTP 200</code>（HF Daily Papers、GitHub Trending、Latent Space、Ahead of AI、Lilian Weng、DeepMind、OpenAI）；Anthropic <code>/rss.xml</code> 為 <code>404</code>。</td></tr>
+                <tr><td>滾動預算與原子寫檔</td><td><code>feed_store.py</code> ＋ 逐帳號閘門</td><td>每次啟動 Actor 前重查 <code>已用 &lt; 已過天數 × $0.16</code>；JSON 一律透過暫存檔 ＋ <code>os.replace()</code> 原子寫入，分欄位合併 <code>status.json</code> 不互相覆蓋。</td></tr>
                 <tr><td>排程與安全</td><td>Actions (<code>0 0,12 * * *</code>) ＋ Safe DOM</td><td>加上 <code>concurrency</code> 防重疊；前端改用 <code>textContent</code> ＋ 協定檢查阻絕外部 XSS 注入。</td></tr>
             </tbody>
         </table>

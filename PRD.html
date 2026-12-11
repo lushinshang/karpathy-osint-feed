@@ -145,7 +145,7 @@
     <header>
         <div>
             <h1>PRD｜產品需求文件（AI Leaders OSINT Feed）</h1>
-            <p class="sub">版本：v2.0 擴充提案（四層 AI 情資聚合站 ＋ 滾動日額度閘門 ＋ 免 AI 中英並存）</p>
+            <p class="sub">版本：v2.0 已上線（四層 AI 情資聚合站 ＋ 滾動日額度閘門 ＋ 免 AI 中英並存）</p>
         </div>
         <nav class="nav">
             <a href="./index.html">情資看板</a>
@@ -202,7 +202,7 @@
             <g class="prd-node" data-key="phase2">
                 <rect class="svg-box phase2" x="755" y="55" width="150" height="110" />
                 <rect class="pill p2" x="767" y="67" width="88" height="18" />
-                <text class="pill-text" x="811" y="80">v2.0 (提案中)</text>
+                <text class="pill-text" x="811" y="80">v2.0 (已上線)</text>
                 <text class="svg-title" x="767" y="108">四層全來源聚合</text>
                 <text class="svg-sub" x="767" y="128">HF/GitHub/RSS +</text>
                 <text class="svg-sub" x="767" y="144">Reddit/X9人/雙語</text>
@@ -233,8 +233,8 @@
             </div>
             <div class="card">
                 <span class="tag">FR-4｜上限提醒</span>
-                <h3>10 則免費天花板偵測</h3>
-                <p>實測確認 Apify 免費方案單次最多吐 10 則；增量抓取若抓滿 10 則，自動於 Actions Summary 與看板亮警告。</p>
+                <h3>每人單次 20 則截斷偵測</h3>
+                <p>切換至 <code>kaitoeasyapi</code> 後單人單次上限設為 20 則（每日兩次可容納 40 則）；若抓滿 20 則自動於 Actions Summary 與看板亮警告。</p>
             </div>
             <div class="card">
                 <span class="tag">FR-5｜額度透明化</span>
@@ -269,7 +269,7 @@
         <ul>
             <li><strong>資安防護</strong>：<code>APIFY_TOKEN</code> 嚴禁寫入程式碼或 Git 歷史，統一由 GitHub Repository Secrets 注入。</li>
             <li><strong>零主機維運</strong>：運算（Actions）、儲存（Git JSON）、託管（Pages）全數跑在 GitHub 免費公開架構。</li>
-            <li><strong>成本與單次上限</strong>：<code>apidojo/tweet-scraper</code> 每 1,000 則 <code>$0.40</code>（每月 <code>$5.00</code> 免費額度約可抓 <code>12,500</code> 則）；免費方案單次執行上限 10 則，透過一天兩次排程將單人單日安全容納量提升至 20 則。</li>
+            <li><strong>成本與單次上限</strong>：X 採用 <code>kaitoeasyapi</code> 每 1,000 則 <code>$0.14</code>（每人單次上限 <code>20 則</code>）；Reddit 採用 <code>apify/reddit-scraper</code>（每日 1 次各前 5 篇，<code>scrapeMode: posts</code>）；全數共用每日 <code>$0.16</code> 滾動預算閘門，免費來源（HF / GitHub / 5 RSS）零額度消耗。</li>
         </ul>
     </section>
 </div>
@@ -279,7 +279,7 @@
         pain: "<strong>痛點起點：</strong>直接用 curl 抓 X 只會拿回要求 JS 執行的空殼，Syndication API 頻繁回傳 Rate limit；為追少數 AI 領袖（Karpathy、Andrew Ng）而自架瀏覽器或付費 $100/月官方 API 不符合成本效益。",
         mvp1: "<strong>Phase 1.0（已上線）：</strong>建立 Apify + Python + GitHub Actions + GitHub Pages 零伺服器管線，解決 file:// CORS 限制與 JS 語法問題，先確保穩定產出乾淨 JSON。",
         mvp2: "<strong>v1.2（現行上線）：</strong>抽離 targets.json 追蹤名單（Karpathy + Andrew Ng）、加上 -filter:replies 與 start 日期增量合併、一天兩次排程，並加入 10 則上限提醒與 status.json 餘額顯示。",
-        phase2: "<strong>v2.0（提案中，Stage 0–4）：</strong>加入滾動日額度閘門（$0.16/天）與安全 DOM 渲染，接著整合 HF Daily Papers、GitHub Trending、5 個實測 RSS、Reddit（Apify 每日熱門前 5 篇）與 9 位 X 帳號，並支援免 AI 中英並存。"
+        phase2: "<strong>v2.0（已全面上線，Stage 0–4 完成）：</strong>已實作滾動日額度閘門（$0.16/天）、安全 DOM 渲染、HF Daily Papers、GitHub Trending、5 個實測 RSS、Reddit 社群獨立分頁（Apify 每日熱門前 5 篇）、9 位 X 領袖（kaitoeasyapi 每人上限 20 則），並支援免 AI 中英並存切換。"
     };
     const box = document.getElementById('prdDetail');
     const nodes = document.querySelectorAll('.prd-node');

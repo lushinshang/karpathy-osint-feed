@@ -1,6 +1,6 @@
 # AI Leaders OSINT Feed（`karpathy-osint-feed`）
 
-> 一個**零伺服器維運**的自動化情資看板：每日兩次定時擷取 `targets.json` 名單中 AI 領袖（目前追蹤 `@karpathy`、`@AndrewYNg`）在 X 上的最新貼文，以 `-filter:replies` 源頭降噪、增量合併去重後存為靜態 JSON，並透過 GitHub Pages 即時呈現與追蹤 Apify 額度。
+> 一個**零伺服器維運**的四層 AI 情資聚合看板：每日兩次自動整合 **Hugging Face Daily Papers**、**GitHub Trending**、**5 個技術部落格 RSS**、**9 位 X 領袖**與 **Reddit AI 社群**，透過滾動日額度閘門嚴控 Apify 免費額度，並於 GitHub Pages 提供多來源篩選與免 AI 中英雙語對照。
 
 - **線上情資看板**：https://lushinshang.github.io/karpathy-osint-feed/
 - **互動式系統流程圖（動態 SVG）**：https://lushinshang.github.io/karpathy-osint-feed/twitter_pipeline_architecture.html
@@ -14,10 +14,15 @@
 
 ```mermaid
 flowchart TD
-    A[GitHub Actions<br>每日台灣 08:00 &amp; 20:00 排程] -->|讀取 Secret: APIFY_TOKEN| B[fetch_tweets.py<br>讀 targets.json ＋ 增量抓取]
-    B -->|from:handle -filter:replies| C[Apify Cloud<br>單次免費上限 10 則]
-    C -->|ID 去重合併 ＋ 查帳號餘額| D[(karpathy_intelligence.json<br>＋ status.json)]
-    D -->|自動 Commit &amp; Push| E[GitHub Pages<br>index.html 多作者看板]
+    A[GitHub Actions<br>台灣 08:00 &amp; 20:00 ＋ concurrency] --> F[免費來源：fetch_free_sources.py<br>HF Papers / GitHub Trending / 5 RSS]
+    A --> G{滾動預算閘門<br>已用 &lt; 已過天數 × $0.16 ?}
+    G -->|逐帳號放行| X[fetch_tweets.py<br>kaitoeasyapi 9位領袖, 每人20則]
+    G -->|每日1次放行| R[fetch_reddit.py<br>apify/reddit-scraper 熱門各5篇]
+    F --> S[feed_store.py<br>原子寫檔 ＋ ID 去重 ＋ 譯文合併]
+    X --> S
+    R --> S
+    S --> D[(feed.json ＋ status.json)]
+    D --> UI[GitHub Pages<br>index.html 安全 DOM 雙語看板]
 ```
 
 ---
@@ -26,43 +31,53 @@ flowchart TD
 
 | 檔案 / 目錄 | 用途 |
 | --- | --- |
-| [index.html](./index.html) | 靜態情資看板前端（動態作者篩選標籤、關鍵字即時過濾、額度與上限警告列） |
-| [targets.json](./targets.json) | 追蹤帳號名單（可隨時增減 X 帳號，支援直接貼 `@handle` 或完整網址） |
-| [fetch_tweets.py](./fetch_tweets.py) | 讀取 `targets.json`，以 `-filter:replies` ＋ `start` 日期增量抓取、ID 去重、10 則上限偵測與餘額查詢 |
-| [karpathy_intelligence.json](./karpathy_intelligence.json) | 合併去重後的歷史與最新推文 JSON 資料集 |
-| [status.json](./status.json) | 每次執行的花費、本月已用／剩餘 USD 額度與上限警告狀態 |
-| [.github/workflows/update_feed.yml](./.github/workflows/update_feed.yml) | 一日兩次排程（`0 0,12 * * *` UTC）與手動觸發自動化 Workflow |
+| [index.html](./index.html) | 靜態情資看板（安全 DOM 渲染、五大來源分類、`原文 / 繁中 / 並列` 切換、台灣時間顯示） |
+| [sources.json](./sources.json) | 來源總表與開關（控制免費來源、X 與 Reddit 是否啟用） |
+| [targets.json](./targets.json) | X 追蹤名單（目前含 `@karpathy`、`@AndrewYNg`、`@rasbt` 等 9 位領袖，可隨時增減） |
+| [feed_store.py](./feed_store.py) | 共用資料層：原子寫檔（`os.replace`）、分欄位合併 `status.json`、ID 去重與套用人工譯文 |
+| [fetch_free_sources.py](./fetch_free_sources.py) | 零額度來源：HF Daily Papers API、GitHub Trending（Python/Rust/TS）、5 個已實測 RSS |
+| [fetch_tweets.py](./fetch_tweets.py) | 使用 `kaitoeasyapi` 抓取 9 位 X 領袖（每人 `maxItems: 20`、`-filter:replies`、逐帳號預算閘門） |
+| [fetch_reddit.py](./fetch_reddit.py) | 使用 `apify/reddit-scraper`（`scrapeMode: posts`）每日一次抓取 `LocalLLaMA` / `MachineLearning` |
+| [translations/zh-TW.json](./translations/zh-TW.json) | 免 AI 人工繁中標題與摘要對照檔（依項目 `id` 對應） |
+| [feed.json](./feed.json) | 統一 Schema v1.0 多來源情資庫 |
+| [status.json](./status.json) | 各來源執行狀態、本次花費、本月已用／剩餘 USD 額度與上限警告 |
+| [.github/workflows/update_feed.yml](./.github/workflows/update_feed.yml) | 一日兩次排程（`0 0,12 * * *` UTC）＋ `concurrency` 防重疊 |
 | [twitter_pipeline_architecture.html](./twitter_pipeline_architecture.html) | 互動式動態 SVG 系統架構與流程導覽頁 |
-| [PRD.html](./PRD.html) | 互動式動態 SVG 產品需求文件 |
-| [SDD.html](./SDD.html) | 互動式動態 SVG 系統設計文件 |
+| [PRD.html](./PRD.html) / [SDD.html](./SDD.html) | 互動式動態 SVG 產品需求與系統設計文件 |
 
 ---
 
-## 自動化排程、上限提醒與額度追蹤
+## 踩坑與工程驗證歷程（Lessons Learned）
 
-- **自動排程**：每天 UTC `00:00` 與 `12:00`（台灣時間 `08:00` 與 `20:00`）自動執行，確保在 Apify 免費方案「單次上限 10 則」下，單人單日仍可穩定收錄 20 則貼文。
-- **上限提醒**：若某次增量抓取剛好抓滿 10 則，系統會自動於 GitHub Actions Summary 與看板額度列顯示警告。
-- **額度查詢**：每次執行結束會自動查詢 Apify `/v2/users/me/limits`，將本次花費與本月剩餘額度寫入 `status.json` 並直接顯示於看板上方。
-- **手動觸發**：可至 GitHub Repo 的 **Actions → 🔄 Update OSINT Feed → Run workflow** 立即手動抓取。
-- **金鑰位置**：`APIFY_TOKEN` 存放於 GitHub Repository Secrets（效期至 `2027-03-12`）。
+這套系統從最初只想抓單一 X 帳號，一路經過實測與程式碼審查才收斂成現在的架構，以下記錄幾個真實踩過並驗證解決的坑：
+
+1. **X 與 Gemini Share 都是 SPA，`curl` 只會拿到空殼 HTML**：
+   - 直接打 `x.com/karpathy` 或 Gemini 分享連結只會拿回前端殼，X 的 Syndication API 也回傳 `Rate limit exceeded`；最後採 X 走 Apify 代抓、其餘優先打官方免費 JSON API 與標準 RSS（實際逐一探測出 Anthropic `/rss.xml` 為 `404`，避免盲寫無效爬蟲）。
+2. **本地 `file://` CORS 阻擋與巢狀反斜線 `SyntaxError`**：
+   - 雙擊開啟本地 `index.html` 會因 `file://` 安全性無法 `fetch()` 同目錄 JSON；另曾因樣板字串多出跳脫反斜線導致整段 `<script>` 語法錯誤卡死「載入中」。後續建立 `node --check` 靜態語法檢查與 `python3 -m http.server` 本地驗證習慣。
+3. **GitHub Push Protection (`GH013`) 阻擋明文 Token**：
+   - 初版曾將 `APIFY_TOKEN` 寫在腳本內遭 GitHub 擋推；改寫 Git 歷史移除明文並統一改由 `gh secret set APIFY_TOKEN` 注入。
+4. **`apidojo/tweet-scraper` 的免費方案隱性限制**：
+   - 帳號錢包明明還有 `$4.87`，但 `apidojo` 在第 6 次執行起對所有帳號全部回傳 10 筆 `{"noResults": true}`（仍照樣扣 `$0.004`）。實測切換至 **`kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest`**（`$0.14 / 千則`、無 5 次免費限制）並加上 `noResults` 過濾後徹底解決。
+5. **合併查詢的高產帳號排擠效應 ＋ 5 則截斷實證**：
+   - 9 人共用一個 `maxItems: 45` 查詢時，`@rasbt` 一人吃掉 45 格導致後 5 位全掛蛋；改回每人獨立抓取後，設 `5` 則又實測抓到 `@hwchase17` 當日共 `6` 則被截斷 1 則，最終定案每人 **`PER_HANDLE_MAX_ITEMS = 20`**。
+6. **`apify/reddit-scraper` 參數與欄位實測差異**：
+   - 傳 `maxCommentsPerPost: 0` 會被拒絕（`HTTP 400: must be >= 1`），改用 `"scrapeMode": "posts"` 才達成不抓留言；實際回傳的作者欄位名稱為 `authorName`（非 `username`），且 `lstrip("r/")` 改為精確去前綴，並將 Reddit 獨立為 `community` 分頁。
+7. **`status.json` 互相覆蓋導致「每日一次」失效（由 Codex 靜態審查抓出）**：
+   - `fetch_tweets.py` 原本整份重寫 `status.json`，會把前面存的 `sources["reddit-ai"].last_success_at` 洗掉，導致同天第二次排程又重跑 Reddit。現已抽出 `feed_store.py` 實作**暫存檔 ＋ `os.replace()` 原子寫檔**與**分欄位合併狀態**，並加上逐帳號 `已過天數 × $0.16` 滾動預算閘門與安全 DOM 渲染。
 
 ---
 
 ## 本地測試方式
 
-由於瀏覽器安全機制禁止 `file://` 直接透過 `fetch()` 讀取同目錄 JSON，本地預覽請啟動 HTTP 伺服器：
-
 ```bash
+# 1. 預覽前端看板（避免 file:// CORS 限制）
 python3 -m http.server 8000
-# 接著開啟 http://localhost:8000/index.html
+# 開啟 http://localhost:8000/index.html
+
+# 2. 本地測試免費來源抓取
+.venv/bin/python fetch_free_sources.py
+
+# 3. 本地測試 X / Reddit 抓取（需設定 APIFY_TOKEN）
+APIFY_TOKEN="你的_TOKEN" .venv/bin/python fetch_tweets.py
 ```
-
----
-
-## v2.0 擴充路線圖（已定案規劃）
-
-- **Stage 0（穩定與防呆）**：`fetch_tweets.py` 加入 `已過天數 × $0.16` 滾動預算閘門（事前查餘額，月底保留 `$0.20`）、輪詢總逾時；`index.html` 改為安全 DOM（`textContent` 防 XSS）；`update_feed.yml` 加 `concurrency`。
-- **Stage 1（統一資料層）**：建立 `sources.json` 與統一 `feed.json` Schema，無損轉換現有推文。
-- **Stage 2（零額度免費來源）**：串接已實測 `HTTP 200` 的 HF Daily Papers API、GitHub Trending（Python/Rust/TS），以及 Latent Space、Ahead of AI、Lilian Weng、DeepMind、OpenAI 官方 RSS。
-- **Stage 3（多類型看板與免 AI 雙語）**：支援來源/類型篩選，並提供「原文 / 繁中 / 並列」切換。
-- **Stage 4（受限來源匯流）**：擴充至 9 位 X 領袖，並以 Apify `apify/reddit-scraper`（每日 1 次、`r/LocalLLaMA` & `r/MachineLearning` 各熱門前 5 篇、不抓留言）共用 `$0.16/天` 滾動預算閘門。
