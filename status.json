@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T23:15:28Z",
+  "updated_at": "2026-12-11T23:23:45Z",
   "last_success_at": "2026-12-11 23:14:45 UTC",
   "total_tweets": 14,
   "this_run_usd": 0.0224,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.1018,
-    "monthly_remaining_usd": 4.8982,
+    "monthly_used_usd": 0.1218,
+    "monthly_remaining_usd": 4.8782,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
@@ -14,88 +14,16 @@
     "allowed": true,
     "elapsed_days": 1,
     "allowed_cumulative_usd": 0.16,
-    "reason": "第 1 天累積上限 $0.1600，已用 $0.0510，放行"
+    "reason": "第 1 天累積上限 $0.1600，已用 $0.1218，放行"
   },
   "runs": [
     {
-      "handle": "karpathy",
-      "start_date": "2026-12-11",
-      "fetched": 1,
-      "added": 0,
-      "cost_usd": 0.0004,
-      "hit_cap": false,
-      "state": "succeeded"
-    },
-    {
-      "handle": "AndrewYNg",
-      "start_date": "2026-12-10",
-      "fetched": 1,
+      "handle": "combined(9)",
+      "start_date": null,
+      "fetched": 0,
       "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
-      "state": "succeeded"
-    },
-    {
-      "handle": "rasbt",
-      "start_date": null,
-      "fetched": 10,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": true,
-      "state": "succeeded"
-    },
-    {
-      "handle": "hwchase17",
-      "start_date": null,
-      "fetched": 10,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": true,
-      "state": "succeeded"
-    },
-    {
-      "handle": "bcherny",
-      "start_date": null,
-      "fetched": 10,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": true,
-      "state": "succeeded"
-    },
-    {
-      "handle": "simonw",
-      "start_date": null,
-      "fetched": 10,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": true,
-      "state": "succeeded"
-    },
-    {
-      "handle": "chipro",
-      "start_date": null,
-      "fetched": 10,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": true,
-      "state": "succeeded"
-    },
-    {
-      "handle": "soumithchintala",
-      "start_date": null,
-      "fetched": 10,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": true,
-      "state": "succeeded"
-    },
-    {
-      "handle": "DrJimFan",
-      "start_date": null,
-      "fetched": 10,
-      "added": 0,
-      "cost_usd": 0.0,
-      "hit_cap": true,
       "state": "succeeded"
     }
   ],
@@ -106,7 +34,15 @@
       "fetched": 10,
       "cost_usd": 0.022,
       "last_success_at": "2026-12-11T23:15:28Z"
+    },
+    "x-leaders": {
+      "state": "failed",
+      "fetched": 0,
+      "added": 0,
+      "cost_usd": 0.0,
+      "last_attempt_at": "2026-12-11T23:23:45Z"
     }
   },
-  "total_feed_items": 94
+  "total_feed_items": 94,
+  "schema_version": "1.0"
 }

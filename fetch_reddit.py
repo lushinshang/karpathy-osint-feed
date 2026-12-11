@@ -124,7 +124,7 @@ def normalize_reddit_item(raw, now_iso):
 
     sub = str(raw.get("communityName") or raw.get("parsedCommunityName") or "LocalLLaMA").lstrip("r/")
     body = clean_excerpt(raw.get("body") or raw.get("selftext") or raw.get("url") or "")
-    author = str(raw.get("username") or raw.get("author") or "redditor")
+    author = str(raw.get("authorName") or raw.get("username") or raw.get("author") or "redditor")
     url = raw.get("url") or f"https://www.reddit.com/r/{sub}/comments/{pid.replace('t3_', '')}/"
     pub_iso = feed_store.parse_to_utc_iso(raw.get("createdAt") or raw.get("created"))
     upvotes = int(raw.get("upVotes") or raw.get("score") or 0)
