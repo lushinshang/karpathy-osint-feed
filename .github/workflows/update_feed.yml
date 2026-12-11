@@ -35,6 +35,11 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python fetch_tweets.py
 
+      - name: 👽 Run Reddit Scraper (Once Daily, Budget Gated)
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python fetch_reddit.py
+
       - name: 💾 Commit and Push changes
         run: |
           git config --global user.name "github-actions[bot]"

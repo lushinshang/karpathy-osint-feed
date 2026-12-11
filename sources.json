@@ -48,7 +48,7 @@
       "source_type": "post",
       "source_name": "Reddit AI 社群",
       "adapter": "apify_reddit",
-      "enabled": false,
+      "enabled": true,
       "subreddits": ["LocalLLaMA", "MachineLearning"],
       "max_posts_per_sub": 5,
       "uses_apify_budget": true

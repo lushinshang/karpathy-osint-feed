@@ -435,8 +435,9 @@
                 const zhSum = (item.summary && item.summary.zh_tw) || null;
                 const hasZh = Boolean(zhTitle || zhSum);
 
+                const showTitle = stype !== 'post' || item.source_id === 'reddit-ai';
                 if (displayMode === 'zh_tw' && hasZh) {
-                    if (stype !== 'post' && (zhTitle || origTitle)) {
+                    if (showTitle && (zhTitle || origTitle)) {
                         const h3 = document.createElement('h3');
                         h3.className = 'text-base font-bold text-white mb-2';
                         h3.textContent = zhTitle || origTitle;
@@ -461,7 +462,7 @@
                         rev.textContent = d.reviewBadge;
                         zhBox.appendChild(rev);
                     }
-                    if (zhTitle && stype !== 'post') {
+                    if (zhTitle && showTitle) {
                         const h3 = document.createElement('h3');
                         h3.className = 'text-base font-bold text-white mb-1';
                         h3.textContent = zhTitle;
@@ -476,7 +477,7 @@
                     card.appendChild(zhBox);
 
                     // Original block
-                    if (stype !== 'post' && origTitle) {
+                    if (showTitle && origTitle) {
                         const oh3 = document.createElement('h4');
                         oh3.className = 'text-sm font-semibold text-gray-400 mb-1';
                         oh3.textContent = origTitle;
@@ -496,7 +497,7 @@
                         hint.textContent = d.noTrans;
                         card.appendChild(hint);
                     }
-                    if (stype !== 'post' && origTitle) {
+                    if (showTitle && origTitle) {
                         const h3 = document.createElement('h3');
                         h3.className = 'text-base font-bold text-white mb-2';
                         h3.textContent = origTitle;
@@ -519,8 +520,13 @@
                 const m = item.metrics || {};
 
                 if (stype === 'post') {
-                    metricsEl.appendChild(makeMetric('fa-solid fa-retweet', formatNumber(m.retweet_count)));
-                    metricsEl.appendChild(makeMetric('fa-regular fa-heart', formatNumber(m.like_count)));
+                    if (item.source_id === 'reddit-ai') {
+                        metricsEl.appendChild(makeMetric('fa-solid fa-arrow-up', formatNumber(m.upvotes) + ' upvotes'));
+                        metricsEl.appendChild(makeMetric('fa-regular fa-comment', formatNumber(m.comments) + ' comments'));
+                    } else {
+                        metricsEl.appendChild(makeMetric('fa-solid fa-retweet', formatNumber(m.retweet_count)));
+                        metricsEl.appendChild(makeMetric('fa-regular fa-heart', formatNumber(m.like_count)));
+                    }
                 } else if (stype === 'paper') {
                     metricsEl.appendChild(makeMetric('fa-solid fa-arrow-up', formatNumber(m.upvotes) + ' upvotes'));
                 } else if (stype === 'repository') {

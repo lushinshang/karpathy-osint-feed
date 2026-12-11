@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T22:59:14Z",
+  "generated_at": "2026-12-11T23:04:05Z",
   "items": [
     {
       "id": "github:langbot-app/LangBot",
@@ -1107,6 +1107,88 @@
       }
     },
     {
+      "id": "reddit:1yin14v",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/",
+      "title": {
+        "original": "OpenFace — The Permanent Archive for Open-Source AI",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:88f736a8b597092f"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-11T21:32:02Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 127,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1yin14v"
+      }
+    },
+    {
+      "id": "reddit:1yik39x",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yik39x/ukisai_swift_qwen_4_35ba3b_54_thinking_tokens_25x/",
+      "title": {
+        "original": "UkisAI Swift Qwen 4 35BA3B / -54% thinking tokens, 2.5x faster / beats Base on Terminal-Bench 2.1 (+7pp), LiveCodeBench (+7pp), AIME 2026, and DeepSWE v1.1 (Apache 2.0)",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Hi community, Jovan from UkisAI here, the [lab](https://ukisai.com/) behind Swift Qwen (which now somehow has [16 million+ downloads](https://ukisai.com/swift/downloads)). Today, we're open-sourcing **Swift Qwen4-35B-A3B** under **Apache 2.0**. We pushed our post-training and this time not only kept accuracy while cutting thinking tokens but **beat Base** ac...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:dd82b02dc20684d4"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-11T19:26:28Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 217,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1yik39x"
+      }
+    },
+    {
       "id": "rss:openai-news:c530ccf18939",
       "source_id": "rss-openai-news",
       "source_type": "article",
@@ -1187,6 +1269,47 @@
       }
     },
     {
+      "id": "reddit:1yiem98",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yiem98/residual_assembly_turingcomplete_weight_space/",
+      "title": {
+        "original": "Residual Assembly: Turing-complete weight space programming language inside Qwen [R]",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "We wrote a small programming language for controlling Qwen inference. It started from recovering logic gates inside Qwen weights, then we composed the logic gates we found on top of each other and built a programming language inside. Here's a good intuitive example. The only input Qwen sees: 1200 dawn -75 at 0 dock -1200 north 18 the 75 at -3 meet Depending...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:37a2c8765d5db9bb"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-11T15:44:05Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 5,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1yiem98"
+      }
+    },
+    {
       "id": "rss:deepmind-blog:34c9d7b5e73b",
       "source_id": "rss-deepmind-blog",
       "source_type": "article",
@@ -1222,6 +1345,170 @@
       "source_metadata": {
         "feed_id": "deepmind-blog",
         "feed_url": "https://deepmind.google/blog/rss.xml"
+      }
+    },
+    {
+      "id": "reddit:1yide9i",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource/",
+      "title": {
+        "original": "Gemma-4-31B-Persona-Voice + open-cascade: open-source humanlike speech-to-speech, fully local alternative to GPT-Live (callers picked it 17 to 9 in blind calls)",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "In a blind head-to-head test with 31 people, they picked `open-cascade + Cartesia voice` (Deepgram STT + Cartesia voice) nearly 2 to 1 over OpenAI GPT-Live (17 to 9) and rated it **4.00 out of 5** on sounding like a real person. `open-cascade` is an open-source, humanlike speech-to-speech call engine. Run the entire call 100% locally on your own Mac or NVIDI...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:ce2429f15c63d243"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-11T14:53:05Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 363,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1yide9i"
+      }
+    },
+    {
+      "id": "reddit:1yicvym",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yicvym/i_finetuned_my_fromscratch_210m_texttoimage_model/",
+      "title": {
+        "original": "I fine-tuned my from-scratch 210M text-to-image model to 512 px on 8× RTX 5090. 80% of the gain in detail came in the first 3% of the run [P]",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Three months ago I posted a 210M text-to-image DiT trained from scratch at 256 px on one GPU ([post](https://www.reddit.com/r/MachineLearning/comments/1wdfmvq/)). I wanted three things next: to learn multi-GPU training, to generate at a higher resolution, and to see how well a model this small can generate people. So I rented an 8× RTX 5090 server and fine-t...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3d6e8198613a61a1"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-11T14:30:41Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 15,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1yicvym"
+      }
+    },
+    {
+      "id": "reddit:1yi9qw5",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yi9qw5/save_it/",
+      "title": {
+        "original": "🧲 Save it.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "From RyanLee (MiniMax) on 𝕏: [https://x.com/RyanLeeMiniMax/status/2131217573538922671](https://x.com/RyanLeeMiniMax/status/2131217573538922671)",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e125b367c717ae0e"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-11T11:56:55Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 1456,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1yi9qw5"
+      }
+    },
+    {
+      "id": "reddit:1yhzheb",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yhzheb/is_weight_space_programming_actually_useful_in/",
+      "title": {
+        "original": "is Weight Space Programming actually useful in practice?[D]",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "**Title: Is Weight Space Programming actually useful in practice?** Hey everyone, I've been looking into Weight Space Programming (WSP) and projects like Theta, and I'm curious what people with real ML experience think. The basic idea is interesting: modifying or improving existing model weights without going through traditional fine-tuning or gradient-based...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e54a8d8c168e0d57"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-11T01:42:40Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 30,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1yhzheb"
       }
     },
     {
@@ -1948,6 +2235,47 @@
       }
     },
     {
+      "id": "reddit:1ygs31b",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b/biweekly_megathread_project_showcase/",
+      "title": {
+        "original": "[Bi-Weekly Megathread] Project Showcase",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "**Do you have something you'd like to share with the** r/LocalLLaMA **community. This is the place for it!** Recommendation on presentation: 1. Please share plain english description of what your project does and why people should care about it 2. How does it compare to existing options and why should people switch to your option? 3. How have you tested and...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:b09feaeb630c81e1"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-09T15:01:40Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 34,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1ygs31b"
+      }
+    },
+    {
       "id": "rss:latent-space:07c097e08e35",
       "source_id": "rss-latent-space",
       "source_type": "article",
@@ -2314,6 +2642,47 @@
       }
     },
     {
+      "id": "reddit:1yfet3a",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yfet3a/meta_d_moderation_feedback_wanted_spamdetection/",
+      "title": {
+        "original": "[Meta] [D] Moderation Feedback Wanted, Spam-Detection, & Mod-Mail Assholery",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Hello community, I've been moderating r/machinelearning for about 9-10 months or so, and most of my time has been spent dealing with comment bots (and hosting three AMAs). After hinting at it about 3 weeks ago in the thread here https://reddit.com/r/MachineLearning/comments/1xxvby6/serious_spaces_d/ And yesterday's discussion here https://reddit.com/r/Machin...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:c7e8858e95e157bc"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-07T21:12:39Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 27,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1yfet3a"
+      }
+    },
+    {
       "id": "x:2130005290460541181",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -2396,6 +2765,47 @@
       },
       "source_metadata": {
         "paper_id": "2612.08451"
+      }
+    },
+    {
+      "id": "reddit:1yanmku",
+      "source_id": "reddit-ai",
+      "source_type": "post",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yanmku/d_selfpromotion_thread/",
+      "title": {
+        "original": "[D] Self-Promotion Thread",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Please post your personal projects, startups, product placements, collaboration needs, blogs etc. Please mention the payment and pricing requirements for products and services. Please do not post link shorteners, link aggregator websites , or auto-subscribe links. \\-- Any abuse of trust will lead to bans. Encourage others who create new posts for questions t...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:23c56512eeb8d772"
+      },
+      "authors": [
+        "redditor"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-02T03:15:24Z",
+      "first_seen_at": "2026-12-11T23:04:05Z",
+      "last_seen_at": "2026-12-11T23:04:05Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 7,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1yanmku"
       }
     },
     {
