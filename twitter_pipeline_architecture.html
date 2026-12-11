@@ -3,235 +3,497 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Twitter 情資看板自動化管線 (MVP 版)</title>
+    <title>系統流程圖｜Karpathy OSINT Feed</title>
     <style>
-        body {
-            background-color: #0f172a;
-            color: #e2e8f0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
-            padding: 20px;
+        :root {
+            --bg: #0b0f19;
+            --panel: #111827;
+            --card: #1e293b;
+            --border: #334155;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+            --sky: #38bdf8;
+            --emerald: #34d399;
+            --amber: #fbbf24;
+            --purple: #c084fc;
         }
-        .container {
-            background: #1e293b;
-            border-radius: 16px;
-            padding: 40px;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-            max-width: 900px;
-            width: 100%;
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+            line-height: 1.6;
+        }
+        .wrap {
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
         }
         h1 {
-            text-align: center;
-            font-size: 1.5rem;
-            margin-bottom: 10px;
-            color: #e2e8f0;
-            font-weight: 600;
-            letter-spacing: 0.5px;
+            margin: 0;
+            font-size: 1.45rem;
+            color: #f8fafc;
         }
-        p.subtitle {
-            text-align: center;
-            color: #94a3b8;
-            margin-bottom: 40px;
-            font-size: 0.9rem;
+        .subtitle {
+            margin: 4px 0 0;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        button, .btn-link {
+            appearance: none;
+            border: 1px solid var(--border);
+            background: var(--card);
+            color: var(--text);
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        button:hover, .btn-link:hover {
+            border-color: var(--sky);
+            color: #fff;
+        }
+        .btn-primary {
+            background: rgba(56, 189, 248, 0.16);
+            border-color: var(--sky);
+            color: var(--sky);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+        @media (max-width: 860px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+        .panel {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
         }
         svg {
             width: 100%;
             height: auto;
             display: block;
         }
-        
-        /* 節點樣式 */
-        .node-rect {
-            fill: #334155;
+        .zone-box {
+            fill: rgba(30, 41, 59, 0.35);
+            stroke: #334155;
+            stroke-width: 1.5;
+            stroke-dasharray: 6 6;
+            rx: 14;
+        }
+        .zone-label {
+            fill: #64748b;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+        }
+        .flow-bg {
+            fill: none;
+            stroke: #1e293b;
+            stroke-width: 4;
+        }
+        .flow-line {
+            fill: none;
+            stroke: var(--sky);
+            stroke-width: 3;
+            stroke-dasharray: 8 8;
+            animation: flowDash 1.2s linear infinite;
+            opacity: 0.55;
+            transition: opacity 0.25s ease, stroke-width 0.25s ease;
+        }
+        .flow-line.active {
+            opacity: 1;
+            stroke-width: 4;
+            filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.7));
+        }
+        .flow-line.secret { stroke: var(--amber); }
+        .flow-line.frontend { stroke: var(--emerald); }
+        @keyframes flowDash {
+            from { stroke-dashoffset: 32; }
+            to { stroke-dashoffset: 0; }
+        }
+        .node { cursor: pointer; }
+        .node rect.box {
+            fill: #1e293b;
             stroke: #475569;
             stroke-width: 2;
             rx: 12;
-            transition: all 0.3s ease;
+            transition: all 0.25s ease;
         }
-        .node-group:hover .node-rect {
-            fill: #475569;
-            stroke: #38bdf8;
-            filter: drop-shadow(0 0 12px rgba(56,189,248,0.4));
-            cursor: pointer;
+        .node:hover rect.box {
+            stroke: var(--sky);
+            fill: #263449;
         }
-        
-        /* 特殊高亮節點 (Dashboard) */
-        .node-group.dashboard .node-rect {
-            stroke: #10b981;
-            stroke-width: 2.5;
+        .node.active rect.box {
+            stroke: var(--sky);
+            fill: #1d3550;
+            filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.45));
         }
-        .node-group.dashboard:hover .node-rect {
-            fill: #064e3b;
-            stroke: #34d399;
-            filter: drop-shadow(0 0 12px rgba(16,185,129,0.5));
+        .node.frontend.active rect.box {
+            stroke: var(--emerald);
+            fill: #0f3a2e;
+            filter: drop-shadow(0 0 12px rgba(52, 211, 153, 0.45));
         }
-        
-        /* 文字樣式 */
+        .node.secret.active rect.box {
+            stroke: var(--amber);
+            fill: #3b2f16;
+            filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.4));
+        }
         .node-title {
             fill: #f8fafc;
-            font-size: 16px;
-            font-weight: bold;
-            text-anchor: middle;
+            font-size: 14px;
+            font-weight: 700;
             pointer-events: none;
         }
-        .node-desc {
+        .node-sub {
             fill: #94a3b8;
-            font-size: 12px;
-            text-anchor: middle;
+            font-size: 11px;
             pointer-events: none;
         }
-        
-        /* 標籤徽章樣式 */
-        .badge-rect {
+        .step-pill {
             fill: #0284c7;
             rx: 6;
         }
-        .badge-text {
-            fill: #ffffff;
-            font-size: 11px;
-            font-weight: bold;
+        .step-pill.secret { fill: #b45309; }
+        .step-pill.frontend { fill: #059669; }
+        .step-pill-text {
+            fill: #fff;
+            font-size: 10px;
+            font-weight: 700;
             text-anchor: middle;
             pointer-events: none;
         }
-        
-        /* 動態流動線條 */
-        .flow-path-bg {
-            fill: none;
-            stroke: #334155;
-            stroke-width: 4;
-            stroke-linecap: round;
-            stroke-linejoin: round;
+        .detail-tag {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--sky);
+            margin-bottom: 10px;
         }
-        .flow-path {
-            fill: none;
-            stroke: #38bdf8;
-            stroke-width: 4;
-            stroke-dasharray: 10 10;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-            animation: flowAnimation 1s linear infinite;
+        .detail-title {
+            margin: 0 0 8px;
+            font-size: 1.2rem;
+            color: #fff;
         }
-        
-        /* 特殊高亮線條 (進入 Dashboard) */
-        .flow-path-dash {
-            stroke: #34d399;
-            filter: drop-shadow(0 0 5px rgba(52, 211, 153, 0.6));
+        .detail-desc {
+            color: #cbd5e1;
+            font-size: 0.94rem;
+            margin: 0 0 16px;
         }
-
-        /* 標籤 (Label) 背景 */
-        .label-bg {
-            fill: #0f172a;
-            stroke: #334155;
-            stroke-width: 1.5;
-            rx: 6;
+        .kv {
+            background: #0b0f19;
+            border: 1px solid #1e293b;
+            border-radius: 10px;
+            padding: 12px;
+            margin-bottom: 10px;
+            font-size: 0.85rem;
         }
-        .label-text {
-            fill: #cbd5e1;
-            font-size: 12px;
-            text-anchor: middle;
+        .kv strong {
+            display: block;
+            color: var(--muted);
+            font-size: 0.75rem;
+            margin-bottom: 4px;
         }
-
-        @keyframes flowAnimation {
-            from { stroke-dashoffset: 20; }
-            to { stroke-dashoffset: 0; }
+        code {
+            color: var(--emerald);
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.82rem;
+        }
+        .step-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 16px;
+        }
+        .step-chip {
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            background: #1e293b;
+            border: 1px solid #334155;
+            color: var(--muted);
+            cursor: pointer;
+        }
+        .step-chip.active {
+            border-color: var(--sky);
+            color: #fff;
+            background: rgba(56, 189, 248, 0.18);
         }
     </style>
 </head>
 <body>
+<div class="wrap">
+    <header>
+        <div>
+            <h1>Karpathy OSINT Feed｜系統運作流程圖</h1>
+            <p class="subtitle">點擊任一節點查看運作細節，或按「自動導覽」觀察資料如何從 X 走到你的瀏覽器</p>
+        </div>
+        <div class="actions">
+            <button id="playBtn" class="btn-primary">▶ 自動導覽流程</button>
+            <a href="./index.html" class="btn-link">開啟情資看板 →</a>
+        </div>
+    </header>
 
-<div class="container">
-    <h1>Twitter 情資看板自動化管線</h1>
-    <p class="subtitle">MVP 版: 靜態 JSON 擷取與 GitHub Pages 前端渲染</p>
+    <div class="grid">
+        <div class="panel">
+            <svg viewBox="0 0 620 680" aria-label="Karpathy OSINT Feed 系統流程圖">
+                <defs>
+                    <marker id="arrow-sky" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+                    </marker>
+                    <marker id="arrow-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24" />
+                    </marker>
+                    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" />
+                    </marker>
+                </defs>
 
-    <!-- SVG 畫布設定 -->
-    <svg viewBox="0 0 800 680" preserveAspectRatio="xMidYMid meet">
-        
-        <defs>
-            <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8" />
-            </marker>
-            <marker id="arrow-dash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399" />
-            </marker>
-        </defs>
+                <!-- 區域劃分 -->
+                <rect class="zone-box" x="16" y="16" width="588" height="334" />
+                <text class="zone-label" x="30" y="36">1. 雲端自動化抓取層（GITHUB ACTIONS + APIFY）</text>
 
-        <!-- 1. GitHub Actions -> Apify -->
-        <path class="flow-path-bg" d="M 400 120 L 400 180" />
-        <path class="flow-path" d="M 400 120 L 400 170" marker-end="url(#arrow)" />
-        <rect class="label-bg" x="410" y="135" width="90" height="24" />
-        <text class="label-text" x="455" y="152">1. 定期觸發</text>
+                <rect class="zone-box" x="16" y="366" width="588" height="128" />
+                <text class="zone-label" x="30" y="386">2. 靜態資料倉儲層（GITHUB REPO）</text>
 
-        <!-- 2. Apify -> Python -->
-        <path class="flow-path-bg" d="M 400 250 L 400 310" />
-        <path class="flow-path" d="M 400 250 L 400 300" marker-end="url(#arrow)" />
-        <rect class="label-bg" x="410" y="265" width="105" height="24" />
-        <text class="label-text" x="462" y="282">2. 抓取原始 JSON</text>
+                <rect class="zone-box" x="16" y="510" width="588" height="152" />
+                <text class="zone-label" x="30" y="530">3. 使用者瀏覽層（GITHUB PAGES）</text>
 
-        <!-- 3. Python -> GitHub Repo (JSON) -->
-        <path class="flow-path-bg" d="M 400 380 L 400 440" />
-        <path class="flow-path" d="M 400 380 L 400 430" marker-end="url(#arrow)" />
-        <rect class="label-bg" x="410" y="395" width="140" height="24" />
-        <text class="label-text" x="480" y="412">3. 過濾並 Commit JSON</text>
+                <!-- 連線 -->
+                <!-- Secret -> Actions -->
+                <path class="flow-bg" d="M 415 92 L 325 92" />
+                <path id="line-secret" class="flow-line secret" d="M 415 92 L 330 92" marker-end="url(#arrow-amber)" />
 
-        <!-- 4. GitHub Repo -> GitHub Pages Dashboard -->
-        <path class="flow-path-bg" d="M 400 510 L 400 570" />
-        <path class="flow-path flow-path-dash" d="M 400 510 L 400 560" marker-end="url(#arrow-dash)" />
-        <rect class="label-bg" x="410" y="525" width="160" height="24" />
-        <text class="label-text" x="490" y="542">4. Client 讀取 JSON 並渲染</text>
+                <!-- Actions -> Python -->
+                <path class="flow-bg" d="M 180 130 L 180 175" />
+                <path id="line-1" class="flow-line" d="M 180 130 L 180 170" marker-end="url(#arrow-sky)" />
 
-        <!-- 節點定義區塊 -->
+                <!-- Python <-> Apify -->
+                <path class="flow-bg" d="M 325 210 L 385 210" />
+                <path id="line-2" class="flow-line" d="M 325 202 L 380 202" marker-end="url(#arrow-sky)" />
+                <path id="line-3" class="flow-line" d="M 385 222 L 330 222" marker-end="url(#arrow-sky)" />
 
-        <!-- A: GitHub Actions -->
-        <g class="node-group">
-            <rect class="node-rect" x="280" y="50" width="240" height="70" />
-            <text class="node-title" x="400" y="77">GitHub Actions</text>
-            <text class="node-desc" x="400" y="97">週末/每日 自動排程</text>
-            <rect class="badge-rect" x="290" y="60" width="45" height="18" />
-            <text class="badge-text" x="312" y="73">CI/CD</text>
-        </g>
+                <!-- Python -> JSON Repo -->
+                <path class="flow-bg" d="M 180 250 L 180 402" />
+                <path id="line-4" class="flow-line" d="M 180 250 L 180 397" marker-end="url(#arrow-sky)" />
 
-        <!-- B: Apify Scraper -->
-        <g class="node-group">
-            <rect class="node-rect" x="280" y="180" width="240" height="70" />
-            <text class="node-title" x="400" y="207">Apify API</text>
-            <text class="node-desc" x="400" y="227">繞過驗證，執行 Twitter Scraper</text>
-            <rect class="badge-rect" x="290" y="190" width="70" height="18" />
-            <text class="badge-text" x="325" y="203">Data Source</text>
-        </g>
+                <!-- JSON Repo -> index.html -->
+                <path class="flow-bg" d="M 250 478 L 250 548" />
+                <path id="line-5" class="flow-line frontend" d="M 250 478 L 250 543" marker-end="url(#arrow-emerald)" />
 
-        <!-- C: Python 清洗腳本 -->
-        <g class="node-group">
-            <rect class="node-rect" x="280" y="310" width="240" height="70" />
-            <text class="node-title" x="400" y="337">Python 處理腳本</text>
-            <text class="node-desc" x="400" y="357">降噪、過濾回覆、格式化 JSON</text>
-            <rect class="badge-rect" x="290" y="320" width="50" height="18" />
-            <text class="badge-text" x="315" y="333">Logic</text>
-        </g>
+                <!-- 節點 0: GitHub Secrets -->
+                <g class="node secret" data-step="secret">
+                    <rect class="box" x="415" y="54" width="170" height="76" />
+                    <rect class="step-pill secret" x="427" y="64" width="58" height="18" />
+                    <text class="step-pill-text" x="456" y="77">SECRET</text>
+                    <text class="node-title" x="427" y="101">APIFY_TOKEN</text>
+                    <text class="node-sub" x="427" y="119">安全加密存放，不進 Git</text>
+                </g>
 
-        <!-- D: GitHub Repo (Data Storage) -->
-        <g class="node-group">
-            <rect class="node-rect" x="280" y="440" width="240" height="70" />
-            <text class="node-title" x="400" y="467">GitHub Repo</text>
-            <text class="node-desc" x="400" y="487">存放 index.html 與 .json 情資檔</text>
-            <rect class="badge-rect" x="290" y="450" width="55" height="18" />
-            <text class="badge-text" x="317" y="463">Storage</text>
-        </g>
+                <!-- 節點 1: GitHub Actions -->
+                <g class="node active" data-step="1">
+                    <rect class="box" x="35" y="54" width="290" height="76" />
+                    <rect class="step-pill" x="47" y="64" width="54" height="18" />
+                    <text class="step-pill-text" x="74" y="77">STEP 1</text>
+                    <text class="node-title" x="47" y="101">GitHub Actions 定時排程</text>
+                    <text class="node-sub" x="47" y="119">每天台灣時間 16:00 醒來（或手動觸發）</text>
+                </g>
 
-        <!-- E: Frontend Dashboard -->
-        <g class="node-group dashboard">
-            <rect class="node-rect" x="280" y="570" width="240" height="70" />
-            <text class="node-title" x="400" y="597">靜態情資看板 (GitHub Pages)</text>
-            <text class="node-desc" x="400" y="617">前端 JS 動態載入呈現、搜尋過濾</text>
-            <rect class="badge-rect" x="290" y="580" width="60" height="18" fill="#059669" />
-            <text class="badge-text" x="320" y="593">Frontend</text>
-        </g>
+                <!-- 節點 2: Python 腳本 -->
+                <g class="node" data-step="2">
+                    <rect class="box" x="35" y="175" width="290" height="76" />
+                    <rect class="step-pill" x="47" y="185" width="54" height="18" />
+                    <text class="step-pill-text" x="74" y="198">STEP 2</text>
+                    <text class="node-title" x="47" y="222">fetch_tweets.py 清洗器</text>
+                    <text class="node-sub" x="47" y="240">呼叫爬蟲、輪詢進度、過濾純回覆</text>
+                </g>
 
-    </svg>
+                <!-- 節點 3: Apify Cloud -->
+                <g class="node" data-step="3">
+                    <rect class="box" x="385" y="175" width="200" height="76" />
+                    <rect class="step-pill" x="397" y="185" width="54" height="18" />
+                    <text class="step-pill-text" x="424" y="198">STEP 3</text>
+                    <text class="node-title" x="397" y="222">Apify Cloud</text>
+                    <text class="node-sub" x="397" y="240">繞過 X 反爬蟲拿回 JSON</text>
+                </g>
+
+                <!-- 節點 4: GitHub Repo JSON -->
+                <g class="node" data-step="4">
+                    <rect class="box" x="95" y="402" width="380" height="76" />
+                    <rect class="step-pill" x="107" y="412" width="54" height="18" />
+                    <text class="step-pill-text" x="134" y="425">STEP 4</text>
+                    <text class="node-title" x="107" y="449">karpathy_intelligence.json</text>
+                    <text class="node-sub" x="107" y="467">有新推文才自動 git commit &amp; push 回 main</text>
+                </g>
+
+                <!-- 節點 5: GitHub Pages index.html -->
+                <g class="node frontend" data-step="5">
+                    <rect class="box" x="95" y="548" width="380" height="86" />
+                    <rect class="step-pill frontend" x="107" y="558" width="54" height="18" />
+                    <text class="step-pill-text" x="134" y="571">STEP 5</text>
+                    <text class="node-title" x="107" y="595">GitHub Pages 靜態情資看板</text>
+                    <text class="node-sub" x="107" y="613">index.html 讀取最新 JSON，支援即時搜尋過濾</text>
+                </g>
+            </svg>
+        </div>
+
+        <aside class="panel" id="detailPanel">
+            <span class="detail-tag" id="dTag">STEP 1</span>
+            <h2 class="detail-title" id="dTitle">GitHub Actions 定時排程</h2>
+            <p class="detail-desc" id="dDesc">每天 UTC 08:00（台灣時間 16:00）自動啟動一台免錢的 Ubuntu 雲端容器，也可以隨時在 GitHub 網頁點「Run workflow」手動跑一次。</p>
+            <div class="kv">
+                <strong>對應檔案</strong>
+                <code id="dFile">.github/workflows/update_feed.yml</code>
+            </div>
+            <div class="kv">
+                <strong>輸入 / 輸出</strong>
+                <span id="dIo">輸入：Secrets 裡的 APIFY_TOKEN → 輸出：觸發 Python 腳本並提交更新</span>
+            </div>
+            <div class="step-list" id="stepChips">
+                <span class="step-chip active" data-step="1">1. 排程</span>
+                <span class="step-chip" data-step="secret">金鑰</span>
+                <span class="step-chip" data-step="2">2. Python</span>
+                <span class="step-chip" data-step="3">3. Apify</span>
+                <span class="step-chip" data-step="4">4. JSON 歸檔</span>
+                <span class="step-chip" data-step="5">5. 看板上線</span>
+            </div>
+        </aside>
+    </div>
 </div>
 
+<script>
+    const STEPS = {
+        "1": {
+            tag: "STEP 1｜自動化起點",
+            title: "GitHub Actions 定時排程",
+            desc: "每天 UTC 08:00（台灣時間下午 4 點）自動啟動一台 Ubuntu 容器，也可以到 GitHub Actions 分頁手動按下 Run workflow 立即更新。",
+            file: ".github/workflows/update_feed.yml",
+            io: "輸入：Repo Secrets 裡的 APIFY_TOKEN → 輸出：啟動 fetch_tweets.py 並自動 commit",
+            lines: ["line-1", "line-secret"]
+        },
+        "secret": {
+            tag: "SECURITY｜資安邊界",
+            title: "GitHub Repository Secrets",
+            desc: "Apify Token 絕對不寫死在程式碼裡（避免觸發 GitHub Secret Scanning 擋推播），而是加密存放在 Repo Settings，執行瞬間才注入環境變數。",
+            file: "gh secret set APIFY_TOKEN",
+            io: "輸入：Personal API Token（90 天效期） → 輸出：環境變數 os.environ['APIFY_TOKEN']",
+            lines: ["line-secret"]
+        },
+        "2": {
+            tag: "STEP 2｜核心邏輯",
+            title: "fetch_tweets.py 資料清洗",
+            desc: "發送 POST 啟動 Apify 爬蟲後，每 5 秒輪詢一次狀態直到 SUCCEEDED。抓回資料後會自動剃除 isReply=true 的零碎回覆，只留有價值的貼文。",
+            file: "fetch_tweets.py",
+            io: "輸入：Apify Dataset 原始陣列 → 輸出：精簡 6 欄位的 karpathy_intelligence.json",
+            lines: ["line-2", "line-3", "line-4"]
+        },
+        "3": {
+            tag: "STEP 3｜突破封鎖",
+            title: "Apify Cloud (apidojo/tweet-scraper)",
+            desc: "因為 X 封鎖一般 curl 並要求 JS 與登入態，改由 Apify 雲端無頭瀏覽器代抓最新 20 則推文（Free Tier 每月 $5 免費額度可抓約 12,500 則）。",
+            file: "Actor: apidojo~tweet-scraper",
+            io: "輸入：searchTerms: ['from:karpathy'] → 輸出：完整推文結構化 JSON",
+            lines: ["line-2", "line-3"]
+        },
+        "4": {
+            tag: "STEP 4｜單一真相來源",
+            title: "karpathy_intelligence.json",
+            desc: "GitHub Actions 會比對檔案是否有實質變動，有新推文才自動 commit & push 回 main 分支，同時保留完整的歷史變更紀錄。",
+            file: "karpathy_intelligence.json",
+            io: "輸入：Python 清洗結果 → 輸出：靜態 JSON 檔供 GitHub Pages 託管",
+            lines: ["line-4", "line-5"]
+        },
+        "5": {
+            tag: "STEP 5｜前端展示",
+            title: "GitHub Pages 靜態情資看板",
+            desc: "使用者打開網頁時，index.html 會用 fetch() 加上時間戳參數讀取最新 JSON，並提供即時關鍵字過濾、互動數據與原文連結。",
+            file: "index.html",
+            io: "輸入：karpathy_intelligence.json?t=... → 輸出：深色主題情資卡片列表",
+            lines: ["line-5"]
+        }
+    };
+
+    const nodes = document.querySelectorAll('.node');
+    const chips = document.querySelectorAll('.step-chip');
+    const lines = document.querySelectorAll('.flow-line');
+    const playBtn = document.getElementById('playBtn');
+
+    function selectStep(stepKey) {
+        const info = STEPS[stepKey];
+        if (!info) return;
+
+        document.getElementById('dTag').textContent = info.tag;
+        document.getElementById('dTitle').textContent = info.title;
+        document.getElementById('dDesc').textContent = info.desc;
+        document.getElementById('dFile').textContent = info.file;
+        document.getElementById('dIo').textContent = info.io;
+
+        nodes.forEach(n => n.classList.toggle('active', n.dataset.step === stepKey));
+        chips.forEach(c => c.classList.toggle('active', c.dataset.step === stepKey));
+        lines.forEach(l => l.classList.toggle('active', info.lines.includes(l.id)));
+    }
+
+    nodes.forEach(n => n.addEventListener('click', () => {
+        stopAutoPlay();
+        selectStep(n.dataset.step);
+    }));
+    chips.forEach(c => c.addEventListener('click', () => {
+        stopAutoPlay();
+        selectStep(c.dataset.step);
+    }));
+
+    let timer = null;
+    const order = ["1", "secret", "2", "3", "4", "5"];
+    let idx = 0;
+
+    function stopAutoPlay() {
+        if (timer) {
+            clearInterval(timer);
+            timer = null;
+            playBtn.textContent = "▶ 自動導覽流程";
+        }
+    }
+
+    playBtn.addEventListener('click', () => {
+        if (timer) {
+            stopAutoPlay();
+            return;
+        }
+        playBtn.textContent = "⏸ 暫停導覽";
+        idx = 0;
+        selectStep(order[idx]);
+        timer = setInterval(() => {
+            idx = (idx + 1) % order.length;
+            selectStep(order[idx]);
+        }, 2200);
+    });
+
+    selectStep("1");
+</script>
 </body>
 </html>
