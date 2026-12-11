@@ -3,9 +3,10 @@
 > 一個**零伺服器維運**的自動化情資看板：每日定時擷取 Andrej Karpathy（`@karpathy`）在 X 上的最新長文與技術動態，清洗降噪後儲存為靜態 JSON，並透過 GitHub Pages 即時呈現。
 
 - **線上情資看板**：https://lushinshang.github.io/karpathy-osint-feed/
-- **互動式系統流程圖**：[twitter_pipeline_architecture.html](./twitter_pipeline_architecture.html)（[線上預覽](https://lushinshang.github.io/karpathy-osint-feed/twitter_pipeline_architecture.html)）
-- **產品需求文件**：[PRD.md](./PRD.md)
-- **系統設計文件**：[SDD.md](./SDD.md)
+- **互動式系統流程圖**：https://lushinshang.github.io/karpathy-osint-feed/twitter_pipeline_architecture.html
+- **產品需求文件（PRD）**：https://github.com/lushinshang/karpathy-osint-feed/blob/main/PRD.md
+- **系統設計文件（SDD）**：https://github.com/lushinshang/karpathy-osint-feed/blob/main/SDD.md
+- **GitHub 儲存庫首頁**：https://github.com/lushinshang/karpathy-osint-feed
 
 ---
 

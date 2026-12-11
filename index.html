@@ -65,13 +65,21 @@
     <!-- 主要內容區 -->
     <main class="max-w-5xl mx-auto px-4 py-8">
         
-        <div class="flex justify-between items-center mb-6">
+        <div class="flex flex-wrap justify-between items-center gap-3 mb-6">
             <h2 class="text-lg font-semibold text-cyber-highlight">
                 <i class="fa-solid fa-satellite-dish mr-2 text-cyber-primary"></i>最新攔截情資
             </h2>
-            <span id="statusBadge" class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">
-                <i class="fa-solid fa-circle-notch fa-spin mr-1"></i> 載入中...
-            </span>
+            <div class="flex flex-wrap items-center gap-2">
+                <a href="./twitter_pipeline_architecture.html" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">
+                    <i class="fa-solid fa-diagram-project mr-1"></i> 系統流程圖
+                </a>
+                <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/PRD.md" target="_blank" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">PRD</a>
+                <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/SDD.md" target="_blank" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">SDD</a>
+                <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md" target="_blank" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">README</a>
+                <span id="statusBadge" class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">
+                    <i class="fa-solid fa-circle-notch fa-spin mr-1"></i> 載入中...
+                </span>
+            </div>
         </div>
 
         <!-- 推文卡片列表 -->
