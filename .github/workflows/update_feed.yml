@@ -1,0 +1,36 @@
+name: 🔄 Update OSINT Feed
+
+on:
+  schedule:
+    - cron: '0 8 * * *' # 每天早上 8 點 (UTC) 自動跑一次 (台灣時間下午 4 點)
+  workflow_dispatch:    # 允許在 GitHub 網頁上手動按鈕觸發
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 📥 Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 🐍 Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 📦 Install dependencies
+        run: pip install requests
+
+      - name: 🚀 Run Twitter Scraper
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python fetch_tweets.py
+
+      - name: 💾 Commit and Push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add karpathy_intelligence.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update OSINT data" && git push)

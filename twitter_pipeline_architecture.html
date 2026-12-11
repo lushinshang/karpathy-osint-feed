@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter 情資看板自動化管線 (MVP 版)</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            max-width: 900px;
+            width: 100%;
+        }
+        h1 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #e2e8f0;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        p.subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 40px;
+            font-size: 0.9rem;
+        }
+        svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* 節點樣式 */
+        .node-rect {
+            fill: #334155;
+            stroke: #475569;
+            stroke-width: 2;
+            rx: 12;
+            transition: all 0.3s ease;
+        }
+        .node-group:hover .node-rect {
+            fill: #475569;
+            stroke: #38bdf8;
+            filter: drop-shadow(0 0 12px rgba(56,189,248,0.4));
+            cursor: pointer;
+        }
+        
+        /* 特殊高亮節點 (Dashboard) */
+        .node-group.dashboard .node-rect {
+            stroke: #10b981;
+            stroke-width: 2.5;
+        }
+        .node-group.dashboard:hover .node-rect {
+            fill: #064e3b;
+            stroke: #34d399;
+            filter: drop-shadow(0 0 12px rgba(16,185,129,0.5));
+        }
+        
+        /* 文字樣式 */
+        .node-title {
+            fill: #f8fafc;
+            font-size: 16px;
+            font-weight: bold;
+            text-anchor: middle;
+            pointer-events: none;
+        }
+        .node-desc {
+            fill: #94a3b8;
+            font-size: 12px;
+            text-anchor: middle;
+            pointer-events: none;
+        }
+        
+        /* 標籤徽章樣式 */
+        .badge-rect {
+            fill: #0284c7;
+            rx: 6;
+        }
+        .badge-text {
+            fill: #ffffff;
+            font-size: 11px;
+            font-weight: bold;
+            text-anchor: middle;
+            pointer-events: none;
+        }
+        
+        /* 動態流動線條 */
+        .flow-path-bg {
+            fill: none;
+            stroke: #334155;
+            stroke-width: 4;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .flow-path {
+            fill: none;
+            stroke: #38bdf8;
+            stroke-width: 4;
+            stroke-dasharray: 10 10;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            animation: flowAnimation 1s linear infinite;
+        }
+        
+        /* 特殊高亮線條 (進入 Dashboard) */
+        .flow-path-dash {
+            stroke: #34d399;
+            filter: drop-shadow(0 0 5px rgba(52, 211, 153, 0.6));
+        }
+
+        /* 標籤 (Label) 背景 */
+        .label-bg {
+            fill: #0f172a;
+            stroke: #334155;
+            stroke-width: 1.5;
+            rx: 6;
+        }
+        .label-text {
+            fill: #cbd5e1;
+            font-size: 12px;
+            text-anchor: middle;
+        }
+
+        @keyframes flowAnimation {
+            from { stroke-dashoffset: 20; }
+            to { stroke-dashoffset: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Twitter 情資看板自動化管線</h1>
+    <p class="subtitle">MVP 版: 靜態 JSON 擷取與 GitHub Pages 前端渲染</p>
+
+    <!-- SVG 畫布設定 -->
+    <svg viewBox="0 0 800 680" preserveAspectRatio="xMidYMid meet">
+        
+        <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8" />
+            </marker>
+            <marker id="arrow-dash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399" />
+            </marker>
+        </defs>
+
+        <!-- 1. GitHub Actions -> Apify -->
+        <path class="flow-path-bg" d="M 400 120 L 400 180" />
+        <path class="flow-path" d="M 400 120 L 400 170" marker-end="url(#arrow)" />
+        <rect class="label-bg" x="410" y="135" width="90" height="24" />
+        <text class="label-text" x="455" y="152">1. 定期觸發</text>
+
+        <!-- 2. Apify -> Python -->
+        <path class="flow-path-bg" d="M 400 250 L 400 310" />
+        <path class="flow-path" d="M 400 250 L 400 300" marker-end="url(#arrow)" />
+        <rect class="label-bg" x="410" y="265" width="105" height="24" />
+        <text class="label-text" x="462" y="282">2. 抓取原始 JSON</text>
+
+        <!-- 3. Python -> GitHub Repo (JSON) -->
+        <path class="flow-path-bg" d="M 400 380 L 400 440" />
+        <path class="flow-path" d="M 400 380 L 400 430" marker-end="url(#arrow)" />
+        <rect class="label-bg" x="410" y="395" width="140" height="24" />
+        <text class="label-text" x="480" y="412">3. 過濾並 Commit JSON</text>
+
+        <!-- 4. GitHub Repo -> GitHub Pages Dashboard -->
+        <path class="flow-path-bg" d="M 400 510 L 400 570" />
+        <path class="flow-path flow-path-dash" d="M 400 510 L 400 560" marker-end="url(#arrow-dash)" />
+        <rect class="label-bg" x="410" y="525" width="160" height="24" />
+        <text class="label-text" x="490" y="542">4. Client 讀取 JSON 並渲染</text>
+
+        <!-- 節點定義區塊 -->
+
+        <!-- A: GitHub Actions -->
+        <g class="node-group">
+            <rect class="node-rect" x="280" y="50" width="240" height="70" />
+            <text class="node-title" x="400" y="77">GitHub Actions</text>
+            <text class="node-desc" x="400" y="97">週末/每日 自動排程</text>
+            <rect class="badge-rect" x="290" y="60" width="45" height="18" />
+            <text class="badge-text" x="312" y="73">CI/CD</text>
+        </g>
+
+        <!-- B: Apify Scraper -->
+        <g class="node-group">
+            <rect class="node-rect" x="280" y="180" width="240" height="70" />
+            <text class="node-title" x="400" y="207">Apify API</text>
+            <text class="node-desc" x="400" y="227">繞過驗證，執行 Twitter Scraper</text>
+            <rect class="badge-rect" x="290" y="190" width="70" height="18" />
+            <text class="badge-text" x="325" y="203">Data Source</text>
+        </g>
+
+        <!-- C: Python 清洗腳本 -->
+        <g class="node-group">
+            <rect class="node-rect" x="280" y="310" width="240" height="70" />
+            <text class="node-title" x="400" y="337">Python 處理腳本</text>
+            <text class="node-desc" x="400" y="357">降噪、過濾回覆、格式化 JSON</text>
+            <rect class="badge-rect" x="290" y="320" width="50" height="18" />
+            <text class="badge-text" x="315" y="333">Logic</text>
+        </g>
+
+        <!-- D: GitHub Repo (Data Storage) -->
+        <g class="node-group">
+            <rect class="node-rect" x="280" y="440" width="240" height="70" />
+            <text class="node-title" x="400" y="467">GitHub Repo</text>
+            <text class="node-desc" x="400" y="487">存放 index.html 與 .json 情資檔</text>
+            <rect class="badge-rect" x="290" y="450" width="55" height="18" />
+            <text class="badge-text" x="317" y="463">Storage</text>
+        </g>
+
+        <!-- E: Frontend Dashboard -->
+        <g class="node-group dashboard">
+            <rect class="node-rect" x="280" y="570" width="240" height="70" />
+            <text class="node-title" x="400" y="597">靜態情資看板 (GitHub Pages)</text>
+            <text class="node-desc" x="400" y="617">前端 JS 動態載入呈現、搜尋過濾</text>
+            <rect class="badge-rect" x="290" y="580" width="60" height="18" fill="#059669" />
+            <text class="badge-text" x="320" y="593">Frontend</text>
+        </g>
+
+    </svg>
+</div>
+
+</body>
+</html>
