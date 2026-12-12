@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Leaders OSINT Feed</title>
+    <title>AI Leaders Feed</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -28,7 +28,7 @@
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif; }
         .glass-panel {
-            background: rgba(17, 24, 39, 0.82);
+            background: rgba(17, 24, 39, 0.86);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(31, 41, 55, 1);
         }
@@ -36,62 +36,91 @@
 </head>
 <body class="bg-cyber-bg text-cyber-text min-h-screen">
 
-    <!-- 頂部導覽列 (Sticky) -->
+    <!-- 頂部導覽列 (精簡高度，手機直屏友善) -->
     <header class="glass-panel sticky top-0 z-50">
-        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
-            <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-full bg-cyber-primary flex items-center justify-center text-cyber-bg font-bold text-xl">
-                    <i class="fa-solid fa-robot"></i>
+        <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-stretch md:items-center gap-3">
+            <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-full bg-cyber-primary flex items-center justify-center text-cyber-bg font-bold text-lg shrink-0">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <h1 id="appTitle" class="text-base md:text-lg font-bold text-cyber-highlight tracking-wide leading-tight">AI Leaders Feed</h1>
+                        <p id="appSubtitle" class="text-[11px] text-cyber-primary leading-tight">AI 領袖、論文與開源精選動態</p>
+                    </div>
                 </div>
-                <div>
-                    <h1 id="appTitle" class="text-xl font-bold text-cyber-highlight tracking-wide">AI Leaders OSINT Feed</h1>
-                    <p id="appSubtitle" class="text-xs text-cyber-primary">Multi-Source Intelligence Dashboard</p>
+
+                <!-- 手機版快速切換語系＋文件選單 -->
+                <div class="flex items-center gap-2 md:hidden">
+                    <details class="relative">
+                        <summary class="list-none cursor-pointer px-3 py-2 text-xs font-semibold rounded-lg bg-gray-800 text-gray-200 border border-cyber-border min-h-[44px] flex items-center gap-1">
+                            <i class="fa-regular fa-file-lines"></i> <span id="docsBtnMobile">文件</span> ▾
+                        </summary>
+                        <div id="docsMenuMobile" class="absolute right-0 mt-1.5 w-44 rounded-xl bg-gray-900 border border-cyber-border shadow-xl py-1.5 z-50"></div>
+                    </details>
+                    <button id="uiLangBtnMobile" type="button" class="px-3 py-2 text-xs font-semibold rounded-lg bg-gray-800 text-gray-200 border border-cyber-border min-h-[44px]">EN / 繁中</button>
                 </div>
             </div>
 
-            <!-- 搜尋框 + 介面語系切換 -->
+            <!-- 搜尋框 + 桌機版文件與語系 -->
             <div class="flex items-center gap-2 w-full md:w-auto">
-                <div class="relative flex-1 md:w-80">
+                <div class="relative flex-1 md:w-72">
                     <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
-                    <input type="text" id="searchInput" placeholder="搜尋標題、內文或作者 (中/英)..."
-                           class="w-full bg-gray-900 border border-cyber-border text-sm rounded-lg focus:ring-cyber-primary focus:border-cyber-primary block pl-10 p-2.5 text-white placeholder-gray-500 transition-colors">
+                    <input type="text" id="searchInput" aria-label="搜尋動態關鍵字" placeholder="搜尋標題、內文或作者..."
+                           class="w-full bg-gray-900 border border-cyber-border text-sm rounded-lg focus:ring-cyber-primary focus:border-cyber-primary block pl-9 pr-3 py-2.5 text-white placeholder-gray-500 transition-colors min-h-[44px]">
                 </div>
-                <button id="uiLangBtn" class="px-3 py-2.5 text-xs font-semibold rounded-lg bg-gray-800 text-gray-200 border border-cyber-border hover:border-cyber-primary whitespace-nowrap">EN / 繁中</button>
+                <details class="relative hidden md:block">
+                    <summary class="list-none cursor-pointer px-3 py-2.5 text-xs font-semibold rounded-lg bg-gray-800 text-gray-200 border border-cyber-border hover:border-cyber-primary min-h-[44px] flex items-center gap-1.5 whitespace-nowrap">
+                        <i class="fa-regular fa-file-lines"></i> <span id="docsBtnDesktop">文件</span> ▾
+                    </summary>
+                    <div id="docsMenuDesktop" class="absolute right-0 mt-1.5 w-44 rounded-xl bg-gray-900 border border-cyber-border shadow-xl py-1.5 z-50"></div>
+                </details>
+                <button id="uiLangBtnDesktop" type="button" class="hidden md:inline-flex items-center px-3 py-2.5 text-xs font-semibold rounded-lg bg-gray-800 text-gray-200 border border-cyber-border hover:border-cyber-primary whitespace-nowrap min-h-[44px]">EN / 繁中</button>
             </div>
         </div>
     </header>
 
     <!-- 主要內容區 -->
-    <main class="max-w-5xl mx-auto px-4 py-8">
+    <main class="max-w-5xl mx-auto px-4 py-6">
 
-        <div class="flex flex-wrap justify-between items-center gap-3 mb-4">
-            <h2 id="sectionHeading" class="text-lg font-semibold text-cyber-highlight">
-                <i class="fa-solid fa-satellite-dish mr-2 text-cyber-primary"></i>最新攔截情資
+        <!-- 標題與實際資料更新狀態 -->
+        <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+            <h2 id="sectionHeading" class="text-lg font-semibold text-cyber-highlight flex items-center gap-2">
+                <i class="fa-solid fa-bolt text-cyber-primary"></i> <span>最新動態</span>
             </h2>
+            <span id="statusBadge" class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">
+                <i class="fa-solid fa-circle-notch fa-spin mr-1"></i> 載入中...
+            </span>
+        </div>
+
+        <!-- 主分類標籤列 -->
+        <div id="typeFilters" class="flex flex-wrap items-center gap-2 mb-3"></div>
+
+        <!-- 次分類下拉選單 ＋ 內容顯示模式切換 -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+            <div class="flex items-center gap-2">
+                <select id="sourceSelect" aria-label="篩選來源" class="bg-cyber-card border border-cyber-border text-xs sm:text-sm text-gray-200 rounded-lg px-3 py-2 min-h-[44px] focus:border-cyber-primary focus:outline-none max-w-full"></select>
+                <button id="clearFilterBtn" type="button" class="hidden px-3 py-2 text-xs font-semibold rounded-lg bg-gray-800 text-gray-300 border border-cyber-border hover:border-cyber-primary min-h-[44px] whitespace-nowrap">清除篩選</button>
+            </div>
+
             <div class="flex flex-wrap items-center gap-2">
-                <a href="./twitter_pipeline_architecture.html" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">
-                    <i class="fa-solid fa-diagram-project mr-1"></i> <span id="navArch">系統流程圖</span>
-                </a>
-                <a href="./PRD.html" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">PRD</a>
-                <a href="./SDD.html" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">SDD</a>
-                <a href="https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="px-3 py-1 text-xs rounded-full bg-gray-800 text-gray-300 border border-gray-700 hover:border-cyber-primary hover:text-white transition-colors">README</a>
-                <span id="statusBadge" class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-400 border border-yellow-500/30">
-                    <i class="fa-solid fa-circle-notch fa-spin mr-1"></i> 載入中...
-                </span>
+                <div id="bilingualToggle" class="flex items-center gap-1 bg-gray-900 p-1 rounded-full border border-cyber-border"></div>
+                <span id="transHint" class="text-[11px] text-gray-500">部分內容提供繁中譯文</span>
             </div>
         </div>
 
-        <!-- 來源類型篩選 + 雙語顯示模式切換 -->
-        <div class="flex flex-wrap justify-between items-center gap-3 mb-3">
-            <div id="typeFilters" class="flex flex-wrap items-center gap-2"></div>
-            <div id="bilingualToggle" class="flex items-center gap-1 bg-gray-900 p-1 rounded-full border border-cyber-border"></div>
+        <!-- 結果筆數提示 ＋ 可折疊「更新費用與額度」 -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 text-xs text-gray-400">
+            <span id="resultCountText"></span>
+            <details id="quotaDetails" class="group">
+                <summary id="quotaSummary" class="cursor-pointer select-none text-gray-400 hover:text-cyber-primary transition-colors list-none inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-coins text-yellow-400"></i>
+                    <span id="quotaSummaryLabel">更新費用與額度</span>
+                    <span class="text-[10px]">▾</span>
+                </summary>
+            </details>
         </div>
-
-        <!-- 細項來源 / 作者篩選標籤 -->
-        <div id="subFilters" class="flex flex-wrap items-center gap-1.5 mb-4"></div>
-
-        <!-- 額度與上限狀態列 -->
-        <div id="quotaBar" class="hidden mb-6 px-4 py-2.5 rounded-xl bg-gray-900/80 border border-cyber-border text-xs text-gray-400 flex flex-wrap items-center justify-between gap-2"></div>
+        <div id="quotaBar" class="hidden mb-5 px-4 py-3 rounded-xl bg-gray-900/90 border border-cyber-border text-xs text-gray-300 space-y-1"></div>
 
         <!-- 情資卡片列表 -->
         <div id="feedContainer" class="space-y-4"></div>
@@ -101,37 +130,79 @@
     <script>
         const I18N = {
             'zh-TW': {
-                heading: '最新攔截情資',
-                navArch: '系統流程圖',
-                searchPh: '搜尋標題、內文或作者 (中/英)...',
+                subtitle: 'AI 領袖、論文與開源精選動態',
+                docsBtn: '文件',
+                docLinks: [
+                    { label: '資料如何更新', href: './twitter_pipeline_architecture.html', external: false },
+                    { label: '產品需求 (PRD)', href: './PRD.html', external: false },
+                    { label: '系統設計 (SDD)', href: './SDD.html', external: false },
+                    { label: 'README 說明', href: 'https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md', external: true }
+                ],
+                heading: '最新動態',
+                searchPh: '搜尋標題、內文或作者...',
+                searchAria: '搜尋動態關鍵字',
+                sourceAria: '篩選來源',
                 all: '全部',
-                types: { post: 'X 動態', community: 'Reddit 社群', paper: 'HF 論文', repository: 'GitHub 開源', article: '技術長文' },
-                modes: { original: '原文', zh_tw: '繁中', both: '中英並列' },
+                allSourcesOpt: '篩選來源：全部來源',
+                clearFilter: '清除篩選',
+                types: { post: 'X 動態', community: 'Reddit 社群', paper: '論文', repository: '開源專案', article: '文章' },
+                modes: { original: '原文', zh_tw: '繁中譯文', both: '原文與譯文' },
+                transHint: '部分內容提供繁中譯文',
                 noTrans: '尚無繁中譯文（顯示原文）',
-                manualBadge: '人工繁中',
+                fieldNoTrans: '此處尚無繁中譯文（顯示原文）',
+                manualBadge: '繁中譯文',
+                origBadge: '原文',
                 reviewBadge: '譯文待複核',
                 snapshotLabel: '榜單快照',
                 viewOriginal: '查看原文',
-                empty: '沒有符合的情資',
-                onlinePrefix: '上線中 (排程快照 · ',
-                onlineSuffix: ' 則)',
-                loadFail: '載入失敗 (請透過 HTTP 伺服器或 GitHub Pages 開啟)'
+                empty: '找不到符合的內容，試試其他關鍵字或清除篩選。',
+                loading: '載入中...',
+                countTotal: (n, time) => `共 ${n} 筆・上次更新：${time}`,
+                showingCount: (n) => `顯示 ${n} 筆`,
+                foundCount: (n) => `找到 ${n} 筆`,
+                quotaTitle: '更新費用與額度',
+                quotaUnavailable: '額度資訊暫時無法取得',
+                quotaCost: (cost) => `上次更新花費：$${cost}`,
+                quotaBalance: (used, rem, end) => `本月已用 $${used} / 剩餘 $${rem}（週期至 ${end}）`,
+                sourceWarningPrefix: '來源訊息：',
+                loadFail: '無法讀取資料（請透過 HTTP 伺服器或 GitHub Pages 開啟）'
             },
             'en': {
-                heading: 'Latest OSINT Feed',
-                navArch: 'Architecture',
+                subtitle: 'Curated AI leaders, papers & open-source updates',
+                docsBtn: 'Docs',
+                docLinks: [
+                    { label: 'How updates work', href: './twitter_pipeline_architecture.html', external: false },
+                    { label: 'Product requirements', href: './PRD.html', external: false },
+                    { label: 'System design', href: './SDD.html', external: false },
+                    { label: 'README', href: 'https://github.com/lushinshang/karpathy-osint-feed/blob/main/README.md', external: true }
+                ],
+                heading: 'Latest updates',
                 searchPh: 'Search title, content, or author...',
+                searchAria: 'Search updates',
+                sourceAria: 'Filter by source',
                 all: 'All',
-                types: { post: 'X Posts', community: 'Reddit', paper: 'HF Papers', repository: 'GitHub', article: 'Articles' },
-                modes: { original: 'Original', zh_tw: 'ZH-TW', both: 'Side-by-Side' },
+                allSourcesOpt: 'Filter source: All sources',
+                clearFilter: 'Clear filters',
+                types: { post: 'X Posts', community: 'Reddit', paper: 'Papers', repository: 'Open Source', article: 'Articles' },
+                modes: { original: 'Original', zh_tw: 'ZH-TW', both: 'Original + ZH-TW' },
+                transHint: 'Some items have ZH-TW translations',
                 noTrans: 'No ZH-TW translation yet (showing original)',
-                manualBadge: 'Manual ZH-TW',
-                reviewBadge: 'Review Needed',
+                fieldNoTrans: 'No ZH-TW translation for this field (showing original)',
+                manualBadge: 'ZH-TW',
+                origBadge: 'Original',
+                reviewBadge: 'Review needed',
                 snapshotLabel: 'Snapshot',
                 viewOriginal: 'Source',
-                empty: 'No matching items',
-                onlinePrefix: 'Live (Scheduled · ',
-                onlineSuffix: ' items)',
+                empty: 'No matching results. Try another search or clear filters.',
+                loading: 'Loading...',
+                countTotal: (n, time) => `${n} items · Updated: ${time}`,
+                showingCount: (n) => `Showing ${n} items`,
+                foundCount: (n) => `Found ${n} items`,
+                quotaTitle: 'Update cost & quota',
+                quotaUnavailable: 'Quota information temporarily unavailable',
+                quotaCost: (cost) => `Cost of last update: $${cost}`,
+                quotaBalance: (used, rem, end) => `Used $${used} / Remaining $${rem} (cycle ends ${end})`,
+                sourceWarningPrefix: 'Source notice: ',
                 loadFail: 'Failed to load feed.json (use HTTP server or GitHub Pages)'
             }
         };
@@ -140,22 +211,26 @@
         const searchInput = document.getElementById('searchInput');
         const statusBadge = document.getElementById('statusBadge');
         const typeFiltersEl = document.getElementById('typeFilters');
-        const subFiltersEl = document.getElementById('subFilters');
+        const sourceSelect = document.getElementById('sourceSelect');
+        const clearFilterBtn = document.getElementById('clearFilterBtn');
         const bilingualToggleEl = document.getElementById('bilingualToggle');
+        const resultCountText = document.getElementById('resultCountText');
+        const quotaDetails = document.getElementById('quotaDetails');
         const quotaBar = document.getElementById('quotaBar');
-        const uiLangBtn = document.getElementById('uiLangBtn');
 
         let allItems = [];
+        let latestStatus = null;
+        let statusLoadFailed = false;
         let selectedType = 'ALL';
         let selectedSub = 'ALL';
-        let displayMode = 'both'; // 'original' | 'zh_tw' | 'both'
+        let displayMode = 'original'; // 'original' | 'zh_tw' | 'both'
         let uiLang = 'zh-TW';
 
         function tDict() { return I18N[uiLang]; }
 
         function safeHttpUrl(rawUrl, fallbackUrl) {
             try {
-                const u = new URL(rawUrl || fallbackUrl);
+                const u = new URL(rawUrl || fallbackUrl, window.location.href);
                 if (u.protocol === 'https:' || u.protocol === 'http:') return u.href;
             } catch (_) {}
             return fallbackUrl || '#';
@@ -168,38 +243,110 @@
             return String(num);
         }
 
+        function getLatestStatusTimeStr() {
+            if (!latestStatus) return '-';
+            const candidates = [latestStatus.updated_at, latestStatus.free_sources_updated_at, latestStatus.last_success_at]
+                .filter(Boolean)
+                .map(s => new Date(String(s).replace(' UTC', 'Z').replace(' ', 'T')))
+                .filter(dt => !isNaN(dt));
+            const latest = candidates.sort((a, b) => b - a)[0];
+            if (!latest) return '-';
+            return latest.toLocaleString(uiLang, { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+        }
+
+        function renderDocsMenu(container) {
+            container.innerHTML = '';
+            tDict().docLinks.forEach(item => {
+                const a = document.createElement('a');
+                a.href = item.href;
+                if (item.external) {
+                    a.target = '_blank';
+                    a.rel = 'noopener noreferrer';
+                }
+                a.className = 'block px-3.5 py-2 text-xs text-gray-200 hover:bg-gray-800 hover:text-cyber-primary';
+                a.textContent = item.label;
+                container.appendChild(a);
+            });
+        }
+
         function applyUiLang() {
             const d = tDict();
+            document.documentElement.lang = uiLang;
+            document.getElementById('appSubtitle').textContent = d.subtitle;
+            document.getElementById('docsBtnMobile').textContent = d.docsBtn;
+            document.getElementById('docsBtnDesktop').textContent = d.docsBtn;
+            renderDocsMenu(document.getElementById('docsMenuMobile'));
+            renderDocsMenu(document.getElementById('docsMenuDesktop'));
+
             searchInput.placeholder = d.searchPh;
-            document.getElementById('navArch').textContent = d.navArch;
+            searchInput.setAttribute('aria-label', d.searchAria);
+            sourceSelect.setAttribute('aria-label', d.sourceAria);
+            clearFilterBtn.textContent = d.clearFilter;
+            document.getElementById('transHint').textContent = d.transHint;
+            document.getElementById('quotaSummaryLabel').textContent = d.quotaTitle;
+
             const headingEl = document.getElementById('sectionHeading');
             headingEl.innerHTML = '';
             const icon = document.createElement('i');
-            icon.className = 'fa-solid fa-satellite-dish mr-2 text-cyber-primary';
+            icon.className = 'fa-solid fa-bolt text-cyber-primary';
+            const span = document.createElement('span');
+            span.textContent = d.heading;
             headingEl.appendChild(icon);
-            headingEl.appendChild(document.createTextNode(d.heading));
+            headingEl.appendChild(span);
+
             if (allItems.length > 0) {
-                updateStatus(d.onlinePrefix + allItems.length + d.onlineSuffix, 'success');
+                updateStatus(d.countTotal(allItems.length, getLatestStatusTimeStr()), 'success');
             }
+            renderQuotaBar();
         }
 
-        uiLangBtn.addEventListener('click', () => {
+        function toggleUiLang() {
             uiLang = uiLang === 'zh-TW' ? 'en' : 'zh-TW';
             applyUiLang();
             renderTypeFilters();
+            renderSourceSelect();
             renderBilingualToggle();
-            renderSubFilters();
+            applyFilters();
+        }
+
+        document.getElementById('uiLangBtnMobile').addEventListener('click', toggleUiLang);
+        document.getElementById('uiLangBtnDesktop').addEventListener('click', toggleUiLang);
+
+        quotaDetails.addEventListener('toggle', () => {
+            quotaBar.classList.toggle('hidden', !quotaDetails.open);
+        });
+
+        clearFilterBtn.addEventListener('click', () => {
+            selectedType = 'ALL';
+            selectedSub = 'ALL';
+            searchInput.value = '';
+            renderTypeFilters();
+            renderSourceSelect();
+            applyFilters();
+        });
+
+        sourceSelect.addEventListener('change', (e) => {
+            selectedSub = e.target.value;
             applyFilters();
         });
 
         async function init() {
             applyUiLang();
             try {
-                const response = await fetch('feed.json?t=' + Date.now());
-                if (!response.ok) throw new Error('feed.json not found');
-                const data = await response.json();
+                const [feedRes, statusRes] = await Promise.all([
+                    fetch('feed.json?t=' + Date.now()),
+                    fetch('status.json?t=' + Date.now()).catch(() => null)
+                ]);
+                if (!feedRes.ok) throw new Error('feed.json not found');
+                const data = await feedRes.json();
                 allItems = Array.isArray(data) ? data : (data.items || []);
-                updateStatus(tDict().onlinePrefix + allItems.length + tDict().onlineSuffix, 'success');
+
+                if (statusRes && statusRes.ok) {
+                    latestStatus = await statusRes.json();
+                } else {
+                    statusLoadFailed = true;
+                }
+                updateStatus(tDict().countTotal(allItems.length, getLatestStatusTimeStr()), 'success');
             } catch (error) {
                 console.error('載入 feed.json 失敗:', error);
                 updateStatus(tDict().loadFail, 'error');
@@ -207,10 +354,10 @@
             }
 
             renderTypeFilters();
+            renderSourceSelect();
             renderBilingualToggle();
-            renderSubFilters();
+            renderQuotaBar();
             applyFilters();
-            loadStatusBar();
         }
 
         function renderBilingualToggle() {
@@ -218,10 +365,11 @@
             bilingualToggleEl.innerHTML = '';
             ['original', 'zh_tw', 'both'].forEach(mode => {
                 const btn = document.createElement('button');
+                btn.type = 'button';
                 const active = displayMode === mode;
                 btn.className = active
-                    ? 'px-2.5 py-1 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors'
-                    : 'px-2.5 py-1 text-xs font-medium rounded-full text-gray-400 hover:text-white transition-colors';
+                    ? 'px-2.5 py-1.5 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors'
+                    : 'px-2.5 py-1.5 text-xs font-medium rounded-full text-gray-400 hover:text-white transition-colors';
                 btn.textContent = d.modes[mode];
                 btn.addEventListener('click', () => {
                     displayMode = mode;
@@ -248,67 +396,73 @@
                     ? `${d.all} (${counts.ALL})`
                     : `${d.types[typeKey] || typeKey} (${counts[typeKey]})`;
                 const btn = document.createElement('button');
+                btn.type = 'button';
                 const active = selectedType === typeKey;
                 btn.className = active
-                    ? 'px-3 py-1.5 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors'
-                    : 'px-3 py-1.5 text-xs font-medium rounded-full bg-cyber-card text-gray-300 border border-cyber-border hover:border-cyber-primary/60 transition-colors';
+                    ? 'px-3 py-2 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg transition-colors min-h-[40px]'
+                    : 'px-3 py-2 text-xs font-medium rounded-full bg-cyber-card text-gray-300 border border-cyber-border hover:border-cyber-primary/60 transition-colors min-h-[40px]';
                 btn.textContent = label;
                 btn.addEventListener('click', () => {
                     selectedType = typeKey;
                     selectedSub = 'ALL';
                     renderTypeFilters();
-                    renderSubFilters();
+                    renderSourceSelect();
                     applyFilters();
                 });
                 typeFiltersEl.appendChild(btn);
             });
         }
 
-        function renderSubFilters() {
+        function renderSourceSelect() {
             const d = tDict();
             const pool = selectedType === 'ALL'
                 ? allItems
                 : allItems.filter(it => it.source_type === selectedType);
 
-            const subCounts = new Map();
+            const grouped = new Map();
             pool.forEach(it => {
-                const key = it.source_name || it.source_id || 'other';
-                subCounts.set(key, (subCounts.get(key) || 0) + 1);
+                const stype = it.source_type || 'post';
+                const name = it.source_name || it.source_id || 'other';
+                if (!grouped.has(stype)) grouped.set(stype, new Map());
+                const m = grouped.get(stype);
+                m.set(name, (m.get(name) || 0) + 1);
             });
 
-            subFiltersEl.innerHTML = '';
-            if (subCounts.size <= 1) return;
+            sourceSelect.innerHTML = '';
+            const defaultOpt = document.createElement('option');
+            defaultOpt.value = 'ALL';
+            defaultOpt.textContent = `${d.allSourcesOpt} (${pool.length})`;
+            sourceSelect.appendChild(defaultOpt);
 
-            const allSubBtn = document.createElement('button');
-            allSubBtn.className = selectedSub === 'ALL'
-                ? 'px-2.5 py-1 text-xs rounded-md bg-sky-500/20 text-sky-300 border border-sky-500/40'
-                : 'px-2.5 py-1 text-xs rounded-md bg-gray-900 text-gray-400 border border-gray-800 hover:border-gray-600';
-            allSubBtn.textContent = `${d.all} (${pool.length})`;
-            allSubBtn.addEventListener('click', () => {
-                selectedSub = 'ALL';
-                renderSubFilters();
-                applyFilters();
+            grouped.forEach((sourcesMap, stype) => {
+                if (selectedType === 'ALL') {
+                    const og = document.createElement('optgroup');
+                    og.label = d.types[stype] || stype;
+                    sourcesMap.forEach((cnt, name) => {
+                        const opt = document.createElement('option');
+                        opt.value = name;
+                        opt.textContent = `${name} · ${cnt}`;
+                        og.appendChild(opt);
+                    });
+                    sourceSelect.appendChild(og);
+                } else {
+                    sourcesMap.forEach((cnt, name) => {
+                        const opt = document.createElement('option');
+                        opt.value = name;
+                        opt.textContent = `${name} · ${cnt}`;
+                        sourceSelect.appendChild(opt);
+                    });
+                }
             });
-            subFiltersEl.appendChild(allSubBtn);
 
-            subCounts.forEach((cnt, name) => {
-                const btn = document.createElement('button');
-                const active = selectedSub === name;
-                btn.className = active
-                    ? 'px-2.5 py-1 text-xs rounded-md bg-sky-500/20 text-sky-300 border border-sky-500/40'
-                    : 'px-2.5 py-1 text-xs rounded-md bg-gray-900 text-gray-400 border border-gray-800 hover:border-gray-600';
-                btn.textContent = `${name} (${cnt})`;
-                btn.addEventListener('click', () => {
-                    selectedSub = name;
-                    renderSubFilters();
-                    applyFilters();
-                });
-                subFiltersEl.appendChild(btn);
-            });
+            sourceSelect.value = selectedSub;
         }
 
         function applyFilters() {
             const keyword = searchInput.value.toLowerCase().trim();
+            const hasActiveFilter = selectedType !== 'ALL' || selectedSub !== 'ALL' || keyword.length > 0;
+            clearFilterBtn.classList.toggle('hidden', !hasActiveFilter);
+
             const filtered = allItems.filter(it => {
                 const matchType = selectedType === 'ALL' || it.source_type === selectedType;
                 const subKey = it.source_name || it.source_id || 'other';
@@ -327,6 +481,9 @@
                 ].filter(Boolean).join(' ').toLowerCase();
                 return haystack.includes(keyword);
             });
+
+            const d = tDict();
+            resultCountText.textContent = hasActiveFilter ? d.foundCount(filtered.length) : d.showingCount(filtered.length);
             renderFeed(filtered);
         }
 
@@ -338,20 +495,33 @@
             });
         }
 
+        function makeReviewBadge(d) {
+            const rev = document.createElement('span');
+            rev.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30';
+            rev.textContent = d.reviewBadge;
+            return rev;
+        }
+
         function renderFeed(items) {
             const d = tDict();
             feedContainer.innerHTML = '';
 
             if (items.length === 0) {
                 const emptyBox = document.createElement('div');
-                emptyBox.className = 'text-center py-12 bg-cyber-card rounded-xl border border-cyber-border';
+                emptyBox.className = 'text-center py-12 bg-cyber-card rounded-xl border border-cyber-border px-4';
                 const ghost = document.createElement('i');
                 ghost.className = 'fa-solid fa-ghost text-4xl text-gray-600 mb-3 block';
                 const p = document.createElement('p');
-                p.className = 'text-gray-500';
+                p.className = 'text-gray-400 text-sm mb-4';
                 p.textContent = d.empty;
+                const resetBtn = document.createElement('button');
+                resetBtn.type = 'button';
+                resetBtn.className = 'px-4 py-2 text-xs font-semibold rounded-full bg-cyber-primary text-cyber-bg';
+                resetBtn.textContent = d.clearFilter;
+                resetBtn.addEventListener('click', () => clearFilterBtn.click());
                 emptyBox.appendChild(ghost);
                 emptyBox.appendChild(p);
+                emptyBox.appendChild(resetBtn);
                 feedContainer.appendChild(emptyBox);
                 return;
             }
@@ -382,6 +552,7 @@
                     const img = document.createElement('img');
                     img.src = safeHttpUrl(item.avatar, '');
                     img.alt = item.source_name || '';
+                    img.loading = 'lazy';
                     img.className = 'w-full h-full object-cover';
                     img.addEventListener('error', () => { avWrap.style.display = 'none'; });
                     avWrap.appendChild(img);
@@ -408,7 +579,6 @@
                 }
                 leftMeta.appendChild(titleMeta);
 
-                // Time display
                 const timeEl = document.createElement('div');
                 timeEl.className = 'text-xs text-gray-500 flex items-center gap-1';
                 const clockIcon = document.createElement('i');
@@ -429,75 +599,16 @@
                 topRow.appendChild(timeEl);
                 card.appendChild(topRow);
 
-                // Title & Summary (Bilingual safe rendering)
+                // Title & Summary (逐欄雙語判斷，不混淆原文與譯文)
                 const origTitle = (item.title && item.title.original) || '';
                 const zhTitle = (item.title && item.title.zh_tw) || null;
                 const origSum = (item.summary && item.summary.original) || '';
                 const zhSum = (item.summary && item.summary.zh_tw) || null;
-                const hasZh = Boolean(zhTitle || zhSum);
+                const hasAnyZh = Boolean(zhTitle || zhSum);
+                const needsReview = Boolean(item.translation && item.translation.needs_review);
+                const showTitle = stype !== 'post';
 
-                const showTitle = stype !== 'post' || item.source_id === 'reddit-ai';
-                if (displayMode === 'zh_tw' && hasZh) {
-                    if (showTitle && (zhTitle || origTitle)) {
-                        const h3 = document.createElement('h3');
-                        h3.className = 'text-base font-bold text-white mb-2';
-                        h3.textContent = zhTitle || origTitle;
-                        card.appendChild(h3);
-                    }
-                    const p = document.createElement('div');
-                    p.className = 'text-sm md:text-base text-gray-200 leading-relaxed mb-3';
-                    appendMultilineText(p, zhSum || origSum);
-                    card.appendChild(p);
-                } else if (displayMode === 'both' && hasZh) {
-                    // Chinese block
-                    const zhBox = document.createElement('div');
-                    zhBox.className = 'mb-3 p-3 rounded-lg bg-sky-950/30 border border-sky-800/40';
-                    const zhBadge = document.createElement('span');
-                    zhBadge.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 mb-1.5';
-                    zhBadge.textContent = d.manualBadge;
-                    zhBox.appendChild(zhBadge);
-
-                    if (item.translation && item.translation.needs_review) {
-                        const rev = document.createElement('span');
-                        rev.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 ml-1.5 mb-1.5';
-                        rev.textContent = d.reviewBadge;
-                        zhBox.appendChild(rev);
-                    }
-                    if (zhTitle && showTitle) {
-                        const h3 = document.createElement('h3');
-                        h3.className = 'text-base font-bold text-white mb-1';
-                        h3.textContent = zhTitle;
-                        zhBox.appendChild(h3);
-                    }
-                    if (zhSum) {
-                        const zp = document.createElement('div');
-                        zp.className = 'text-sm text-gray-200 leading-relaxed';
-                        appendMultilineText(zp, zhSum);
-                        zhBox.appendChild(zp);
-                    }
-                    card.appendChild(zhBox);
-
-                    // Original block
-                    if (showTitle && origTitle) {
-                        const oh3 = document.createElement('h4');
-                        oh3.className = 'text-sm font-semibold text-gray-400 mb-1';
-                        oh3.textContent = origTitle;
-                        card.appendChild(oh3);
-                    }
-                    if (origSum) {
-                        const op = document.createElement('div');
-                        op.className = 'text-xs md:text-sm text-gray-400 leading-relaxed mb-3';
-                        appendMultilineText(op, origSum);
-                        card.appendChild(op);
-                    }
-                } else {
-                    // Original mode or fallback when no zh_tw exists
-                    if (displayMode === 'zh_tw' && !hasZh) {
-                        const hint = document.createElement('div');
-                        hint.className = 'text-[11px] text-amber-400/90 mb-1.5';
-                        hint.textContent = d.noTrans;
-                        card.appendChild(hint);
-                    }
+                if (displayMode === 'original') {
                     if (showTitle && origTitle) {
                         const h3 = document.createElement('h3');
                         h3.className = 'text-base font-bold text-white mb-2';
@@ -509,6 +620,115 @@
                         p.className = 'text-sm md:text-base text-gray-300 leading-relaxed mb-3';
                         appendMultilineText(p, origSum);
                         card.appendChild(p);
+                    }
+                } else if (!hasAnyZh) {
+                    const hint = document.createElement('div');
+                    hint.className = 'text-[11px] text-amber-400/90 mb-1.5';
+                    hint.textContent = d.noTrans;
+                    card.appendChild(hint);
+
+                    if (showTitle && origTitle) {
+                        const h3 = document.createElement('h3');
+                        h3.className = 'text-base font-bold text-white mb-2';
+                        h3.textContent = origTitle;
+                        card.appendChild(h3);
+                    }
+                    if (origSum) {
+                        const p = document.createElement('div');
+                        p.className = 'text-sm md:text-base text-gray-300 leading-relaxed mb-3';
+                        appendMultilineText(p, origSum);
+                        card.appendChild(p);
+                    }
+                } else if (displayMode === 'zh_tw') {
+                    const badgeRow = document.createElement('div');
+                    badgeRow.className = 'flex items-center gap-1.5 mb-2';
+                    const zhBadge = document.createElement('span');
+                    zhBadge.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/20 text-sky-300';
+                    zhBadge.textContent = d.manualBadge;
+                    badgeRow.appendChild(zhBadge);
+                    if (needsReview) badgeRow.appendChild(makeReviewBadge(d));
+                    card.appendChild(badgeRow);
+
+                    if (showTitle && (zhTitle || origTitle)) {
+                        if (!zhTitle) {
+                            const fHint = document.createElement('div');
+                            fHint.className = 'text-[10px] text-amber-400/90 mb-0.5';
+                            fHint.textContent = d.fieldNoTrans;
+                            card.appendChild(fHint);
+                        }
+                        const h3 = document.createElement('h3');
+                        h3.className = 'text-base font-bold text-white mb-2';
+                        h3.textContent = zhTitle || origTitle;
+                        card.appendChild(h3);
+                    }
+                    if (zhSum || origSum) {
+                        if (!zhSum) {
+                            const sHint = document.createElement('div');
+                            sHint.className = 'text-[10px] text-amber-400/90 mb-0.5';
+                            sHint.textContent = d.fieldNoTrans;
+                            card.appendChild(sHint);
+                        }
+                        const p = document.createElement('div');
+                        p.className = 'text-sm md:text-base text-gray-200 leading-relaxed mb-3';
+                        appendMultilineText(p, zhSum || origSum);
+                        card.appendChild(p);
+                    }
+                } else {
+                    // both (原文與譯文並列)
+                    const zhBox = document.createElement('div');
+                    zhBox.className = 'mb-3 p-3 rounded-lg bg-sky-950/30 border border-sky-800/40';
+                    const badgeRow = document.createElement('div');
+                    badgeRow.className = 'flex items-center gap-1.5 mb-1.5';
+                    const zhBadge = document.createElement('span');
+                    zhBadge.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/20 text-sky-300';
+                    zhBadge.textContent = d.manualBadge;
+                    badgeRow.appendChild(zhBadge);
+                    if (needsReview) badgeRow.appendChild(makeReviewBadge(d));
+                    zhBox.appendChild(badgeRow);
+
+                    if (showTitle && (zhTitle || origTitle)) {
+                        if (zhTitle) {
+                            const h3 = document.createElement('h3');
+                            h3.className = 'text-base font-bold text-white mb-1';
+                            h3.textContent = zhTitle;
+                            zhBox.appendChild(h3);
+                        } else {
+                            const fh = document.createElement('div');
+                            fh.className = 'text-[10px] text-amber-400/90';
+                            fh.textContent = d.fieldNoTrans;
+                            zhBox.appendChild(fh);
+                        }
+                    }
+                    if (zhSum) {
+                        const zp = document.createElement('div');
+                        zp.className = 'text-sm text-gray-200 leading-relaxed';
+                        appendMultilineText(zp, zhSum);
+                        zhBox.appendChild(zp);
+                    } else if (origSum) {
+                        const sh = document.createElement('div');
+                        sh.className = 'text-[10px] text-amber-400/90';
+                        sh.textContent = d.fieldNoTrans;
+                        zhBox.appendChild(sh);
+                    }
+                    card.appendChild(zhBox);
+
+                    // Original block
+                    const origLabel = document.createElement('span');
+                    origLabel.className = 'inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-gray-800 text-gray-400 mb-1';
+                    origLabel.textContent = d.origBadge;
+                    card.appendChild(origLabel);
+
+                    if (showTitle && origTitle) {
+                        const oh3 = document.createElement('h4');
+                        oh3.className = 'text-sm font-semibold text-gray-400 mb-1';
+                        oh3.textContent = origTitle;
+                        card.appendChild(oh3);
+                    }
+                    if (origSum) {
+                        const op = document.createElement('div');
+                        op.className = 'text-xs md:text-sm text-gray-400 leading-relaxed mb-3';
+                        appendMultilineText(op, origSum);
+                        card.appendChild(op);
                     }
                 }
 
@@ -582,67 +802,33 @@
             statusBadge.appendChild(document.createTextNode(' ' + text));
         }
 
-        async function loadStatusBar() {
-            try {
-                const res = await fetch('status.json?t=' + Date.now());
-                if (!res.ok) return;
-                const st = await res.json();
-                quotaBar.innerHTML = '';
+        function renderQuotaBar() {
+            const d = tDict();
+            quotaBar.innerHTML = '';
 
-                const leftSpan = document.createElement('span');
-                const coinIcon = document.createElement('i');
-                coinIcon.className = 'fa-solid fa-coins text-yellow-400 mr-1.5';
-                leftSpan.appendChild(coinIcon);
-                leftSpan.appendChild(document.createTextNode('本次 Apify 花費 '));
+            if (statusLoadFailed || !latestStatus || !latestStatus.balance) {
+                const msg = document.createElement('div');
+                msg.className = 'text-gray-400';
+                msg.textContent = d.quotaUnavailable;
+                quotaBar.appendChild(msg);
+                return;
+            }
 
-                const costStrong = document.createElement('strong');
-                costStrong.className = 'text-white';
-                costStrong.textContent = '$' + Number(st.this_run_usd || 0).toFixed(4);
-                leftSpan.appendChild(costStrong);
+            const bal = latestStatus.balance;
+            const costLine = document.createElement('div');
+            costLine.textContent = `${d.quotaCost(Number(latestStatus.this_run_usd || 0).toFixed(4))} · ${d.quotaBalance(
+                Number(bal.monthly_used_usd).toFixed(4),
+                Number(bal.monthly_remaining_usd).toFixed(4),
+                bal.cycle_end || '-'
+            )}`;
+            quotaBar.appendChild(costLine);
 
-                const bal = st.balance;
-                if (bal) {
-                    leftSpan.appendChild(document.createTextNode(' · 本月已用 '));
-                    const usedStrong = document.createElement('strong');
-                    usedStrong.className = 'text-white';
-                    usedStrong.textContent = '$' + Number(bal.monthly_used_usd).toFixed(4);
-                    leftSpan.appendChild(usedStrong);
-
-                    leftSpan.appendChild(document.createTextNode(' / 剩餘 '));
-                    const remStrong = document.createElement('strong');
-                    remStrong.className = 'text-emerald-400';
-                    remStrong.textContent = '$' + Number(bal.monthly_remaining_usd).toFixed(4);
-                    leftSpan.appendChild(remStrong);
-
-                    leftSpan.appendChild(document.createTextNode('（週期至 ' + (bal.cycle_end || '-') + '）'));
-                }
-
-                const rightSpan = document.createElement('span');
-                const allWarnings = [...(st.warnings || []), ...(st.free_sources_warnings || [])];
-                if (allWarnings.length > 0) {
-                    rightSpan.className = 'text-amber-400 font-medium';
-                    const warnIcon = document.createElement('i');
-                    warnIcon.className = 'fa-solid fa-triangle-exclamation mr-1';
-                    rightSpan.appendChild(warnIcon);
-                    rightSpan.appendChild(document.createTextNode(allWarnings.join('；')));
-                } else {
-                    rightSpan.className = 'text-gray-500';
-                    const candidates = [st.updated_at, st.free_sources_updated_at, st.last_success_at]
-                        .filter(Boolean)
-                        .map(s => new Date(String(s).replace(' UTC', 'Z').replace(' ', 'T')))
-                        .filter(dt => !isNaN(dt));
-                    const latest = candidates.sort((a, b) => b - a)[0];
-                    const timeStr = latest
-                        ? latest.toLocaleString(uiLang, { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' })
-                        : (st.updated_at || '-');
-                    rightSpan.textContent = '最後更新：' + timeStr;
-                }
-
-                quotaBar.appendChild(leftSpan);
-                quotaBar.appendChild(rightSpan);
-                quotaBar.classList.remove('hidden');
-            } catch (e) {
-                console.debug('status.json 尚未產生', e);
+            const allWarnings = [...(latestStatus.warnings || []), ...(latestStatus.free_sources_warnings || [])];
+            if (allWarnings.length > 0) {
+                const warnLine = document.createElement('div');
+                warnLine.className = 'text-amber-400';
+                warnLine.textContent = d.sourceWarningPrefix + allWarnings.join('；');
+                quotaBar.appendChild(warnLine);
             }
         }
 
