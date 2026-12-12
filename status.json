@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T23:40:14Z",
-  "last_success_at": "2026-12-11T23:40:14Z",
-  "total_tweets": 90,
-  "this_run_usd": 0.0,
+  "updated_at": "2026-12-12T14:34:06Z",
+  "last_success_at": "2026-12-12T14:33:49Z",
+  "total_tweets": 95,
+  "this_run_usd": 0.022,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.1406,
-    "monthly_remaining_usd": 4.8594,
+    "monthly_used_usd": 0.146,
+    "monthly_remaining_usd": 4.854,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
   "budget_gate": {
     "allowed": true,
-    "elapsed_days": 1,
-    "allowed_cumulative_usd": 0.16,
-    "reason": "第 1 天累積上限 $0.1600，已用 $0.1395，放行"
+    "elapsed_days": 2,
+    "allowed_cumulative_usd": 0.32,
+    "reason": "第 2 天累積上限 $0.3200，已用 $0.1428，放行"
   },
   "runs": [
     {
@@ -38,8 +38,8 @@
     {
       "handle": "rasbt",
       "start_date": "2026-12-11",
-      "fetched": 1,
-      "added": 0,
+      "fetched": 2,
+      "added": 1,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -48,7 +48,7 @@
       "handle": "hwchase17",
       "start_date": "2026-12-11",
       "fetched": 6,
-      "added": 1,
+      "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -65,8 +65,8 @@
     {
       "handle": "simonw",
       "start_date": "2026-12-11",
-      "fetched": 2,
-      "added": 0,
+      "fetched": 3,
+      "added": 1,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -83,8 +83,8 @@
     {
       "handle": "soumithchintala",
       "start_date": "2026-12-11",
-      "fetched": 1,
-      "added": 0,
+      "fetched": 4,
+      "added": 3,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -105,34 +105,34 @@
       "state": "succeeded",
       "fetched": 10,
       "cost_usd": 0.022,
-      "last_success_at": "2026-12-11T23:15:28Z"
+      "last_success_at": "2026-12-12T14:34:05Z"
     },
     "x-leaders": {
       "state": "succeeded",
-      "fetched": 15,
-      "added": 1,
+      "fetched": 20,
+      "added": 5,
       "cost_usd": 0.0,
-      "last_attempt_at": "2026-12-11T23:40:14Z",
-      "last_success_at": "2026-12-11T23:40:14Z"
+      "last_attempt_at": "2026-12-12T14:33:49Z",
+      "last_success_at": "2026-12-12T14:33:49Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2026-12-11T23:39:02Z"
+      "last_success_at": "2026-12-12T14:32:48Z"
     },
     "github-trending": {
       "state": "succeeded",
-      "fetched": 24,
-      "last_success_at": "2026-12-11T23:39:02Z"
+      "fetched": 22,
+      "last_success_at": "2026-12-12T14:32:48Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2026-12-11T23:39:02Z"
+      "last_success_at": "2026-12-12T14:32:48Z"
     }
   },
-  "total_feed_items": 170,
+  "total_feed_items": 196,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2026-12-11T23:39:08Z",
+  "free_sources_updated_at": "2026-12-12T14:32:54Z",
   "free_sources_warnings": []
 }
