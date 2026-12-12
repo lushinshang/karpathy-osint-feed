@@ -121,6 +121,32 @@
         }
         th { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
         code { color: var(--emerald); font-family: ui-monospace, Menlo, monospace; font-size: 0.83rem; }
+        .scroll-box { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .mobile-steps { display: none; flex-direction: column; gap: 10px; }
+        .m-step-btn {
+            width: 100%;
+            text-align: left;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px;
+            color: var(--text);
+            cursor: pointer;
+            font-family: inherit;
+        }
+        .m-step-btn[aria-expanded="true"] { border-color: var(--emerald); background: #0f2f27; }
+        .m-step-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+        .m-step-title { font-size: 15px; font-weight: 700; color: #fff; }
+        .m-step-sub { font-size: 14px; color: var(--muted); margin-top: 2px; }
+        .m-step-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 14px; color: #cbd5e1; line-height: 1.6; }
+        .mobile-svg-details { display: none; margin-top: 12px; }
+        .mobile-svg-details summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--emerald); padding: 8px 0; }
+        @media (max-width: 680px) {
+            .desktop-svg-wrap { display: none; }
+            .mobile-steps { display: flex; }
+            .mobile-svg-details { display: block; }
+            .mobile-svg-wrap svg { min-width: 780px; }
+        }
     </style>
 </head>
 <body>
@@ -141,7 +167,8 @@
 
     <section class="panel">
         <h2>1. 增量抓取與額度檢查狀態機（點擊模組檢視實作細節）</h2>
-        <svg viewBox="0 0 920 310" aria-label="SDD 狀態機圖">
+        <div class="desktop-svg-wrap">
+        <svg id="sddSvg" viewBox="0 0 920 310" aria-label="SDD 狀態機圖">
             <defs>
                 <marker id="arr-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                     <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
@@ -190,7 +217,7 @@
 
             <g class="sdd-node" data-key="cap">
                 <rect class="sdd-box" x="480" y="185" width="240" height="90" />
-                <text class="sdd-title" x="493" y="215">上限提醒（&gt;= 10 則）</text>
+                <text class="sdd-title" x="493" y="215">上限提醒（&gt;= 20 則）</text>
                 <text class="sdd-sub" x="493" y="235">寫入 GITHUB_STEP_SUMMARY</text>
                 <text class="sdd-sub" x="493" y="253">與 status.warnings 警告列</text>
             </g>
@@ -205,11 +232,17 @@
         <div class="detail-box" id="sddDetail">
             <strong>1. 讀取追蹤名單：</strong><code>load_targets()</code> 支援帳號字串或完整 X URL；<code>get_latest_date_for_handle()</code> 個別算出每位作者在本地 JSON 裡的最新發文日期（<code>YYYY-MM-DD</code>），新加入的作者則不設限從最新開始抓。
         </div>
+        </div>
+        <div id="mobileSddSteps" class="mobile-steps" aria-label="系統設計步驟清單"></div>
+        <details class="mobile-svg-details">
+            <summary>左右滑動查看完整圖 ▾</summary>
+            <div id="mobileSddSvgHost" class="scroll-box mobile-svg-wrap"></div>
+        </details>
     </section>
 
     <section class="panel">
-        <h2>2. 統一資料模型（v2.0 feed.json Schema 規劃）</h2>
-        <p style="font-size:0.88rem;color:#94a3b8;margin-top:0;">現行 <code>karpathy_intelligence.json</code> 將於 Stage 1 升級為支援多來源、免 AI 雙語對照與獨立指標的 <code>feed.json</code>：</p>
+        <h2>2. 統一資料模型（feed.json Schema v1.0）</h2>
+        <p style="font-size:0.88rem;color:#94a3b8;margin-top:0;">多來源情資統一寫入 <code>feed.json</code>，支援免 AI 雙語對照與獨立指標：</p>
         <pre>{
   "schema_version": "1.0",
   "generated_at": "2026-12-12T00:00:00Z",
@@ -232,6 +265,7 @@
 
     <section class="panel">
         <h2>3. 技術選型與實測邊界</h2>
+        <div class="scroll-box">
         <table>
             <thead>
                 <tr><th>項目</th><th>實作方案</th><th>實測數據 / 邊界</th></tr>
@@ -244,18 +278,57 @@
                 <tr><td>排程與安全</td><td>Actions (<code>0 0,12 * * *</code>) ＋ Safe DOM</td><td>加上 <code>concurrency</code> 防重疊；前端改用 <code>textContent</code> ＋ 協定檢查阻絕外部 XSS 注入。</td></tr>
             </tbody>
         </table>
+        </div>
     </section>
 </div>
 
 <script>
-    const SDD_INFO = {
-        targets: "<strong>1. 讀取追蹤名單：</strong><code>load_targets()</code> 支援帳號字串或完整 X URL；<code>get_latest_date_for_handle()</code> 個別算出每位作者在本地 JSON 裡的最新發文日期（<code>YYYY-MM-DD</code>），新加入的作者則不設限從最新開始抓。",
-        apify: "<strong>2. Apify 輪詢抓取：</strong>POST 至 <code>kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest</code>（及每日一次 <code>apify~reddit-scraper</code>），查詢帶入 <code>-filter:replies</code> 與 <code>since:</code>；每 3 秒查一次狀態直到 <code>SUCCEEDED</code>，並記下該次 <code>usageTotalUsd</code>。",
-        merge: "<strong>3. ID 去重合併排序：</strong>以推文 <code>id</code> 作為 Dictionary Key 合併新舊資料（同步更新最新的愛心/轉推數），依 <code>created_at</code> 由新到舊排序寫回 <code>karpathy_intelligence.json</code>。",
-        limits: "<strong>4. 查詢帳號餘額：</strong>呼叫 <code>GET /v2/users/me/limits</code> 取得本月真實已用額度、剩餘 USD 與週期結束日，寫入 <code>status.json</code> 隨同提交。",
-        cap: "<strong>上限提醒：</strong>若增量抓取回傳筆數 <code>&gt;= 10</code>，表示撞到免費方案單次 10 則天花板，自動將警告寫入 Actions Summary 與 <code>status.json</code>。",
-        pages: "<strong>5. GitHub Pages：</strong><code>index.html</code> 讀取兩份 JSON，動態產生作者切換按鈕與額度狀態列，任何 <code>targets.json</code> 的變動都不需改寫前端。"
-    };
+    const SDD_STEPS = [
+        {
+            key: "targets",
+            title: "1. 讀取追蹤名單",
+            sub: "targets.json + 舊 JSON、計算各自最新日期",
+            html: "<strong>1. 讀取追蹤名單：</strong><code>load_targets()</code> 支援帳號字串或完整 X URL；<code>get_latest_date_for_handle()</code> 個別算出每位作者在本地 JSON 裡的最新發文日期（<code>YYYY-MM-DD</code>），新加入的作者則不設限從最新開始抓。",
+            text: "load_targets() 支援帳號字串或完整 X URL；get_latest_date_for_handle() 個別算出每位作者在本地 JSON 裡的最新發文日期（YYYY-MM-DD），新加入的作者則不設限從最新開始抓。"
+        },
+        {
+            key: "apify",
+            title: "2. Apify 輪詢抓取",
+            sub: "kaitoeasyapi X ＋ apify/reddit-scraper",
+            html: "<strong>2. Apify 輪詢抓取：</strong>POST 至 <code>kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest</code>（及每日一次 <code>apify~reddit-scraper</code>），查詢帶入 <code>-filter:replies</code> 與 <code>since:</code>；每 3 秒查一次狀態直到 <code>SUCCEEDED</code>，並記下該次 <code>usageTotalUsd</code>。",
+            text: "POST 至 kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest（及每日一次 apify~reddit-scraper），查詢帶入 -filter:replies 與 since:；每 3 秒查一次狀態直到 SUCCEEDED，並記下該次 usageTotalUsd。"
+        },
+        {
+            key: "merge",
+            title: "3. ID 去重合併排序",
+            sub: "原子寫入 feed.json（os.replace）",
+            html: "<strong>3. ID 去重合併排序：</strong>透過 <code>feed_store.py</code> 以項目 <code>id</code> 去重合併，先寫同目錄暫存檔再 <code>os.replace()</code> 原子替換寫回 <code>feed.json</code>。",
+            text: "透過 feed_store.py 以項目 id 去重合併，先寫同目錄暫存檔再 os.replace() 原子替換寫回 feed.json。"
+        },
+        {
+            key: "limits",
+            title: "4. 查詢帳號餘額",
+            sub: "GET /users/me/limits → status.json",
+            html: "<strong>4. 查詢帳號餘額：</strong>每次啟動 Actor 前先檢查 <code>已用 &lt; 已過天數 × $0.16</code> 閘門，結束後再寫入 <code>status.json</code>（分欄位合併不覆蓋其他來源）。",
+            text: "每次啟動 Actor 前先檢查「已用 < 已過天數 × $0.16」閘門，結束後再寫入 status.json（分欄位合併不覆蓋其他來源）。"
+        },
+        {
+            key: "cap",
+            title: "上限提醒（>= 20 則）",
+            sub: "寫入 GITHUB_STEP_SUMMARY 與 warnings",
+            html: "<strong>上限提醒：</strong>若單人單次抓滿 <code>20</code> 則上限（<code>PER_HANDLE_MAX_ITEMS</code>），表示可能有較舊貼文截斷，自動寫入 Actions Summary 與 <code>status.json</code>。",
+            text: "若單人單次抓滿 20 則上限（PER_HANDLE_MAX_ITEMS），表示可能有較舊貼文截斷，自動寫入 Actions Summary 與 status.json。"
+        },
+        {
+            key: "pages",
+            title: "5. GitHub Pages",
+            sub: "安全 DOM、分批 20 筆、雙語切換",
+            html: "<strong>5. GitHub Pages：</strong><code>index.html</code> 讀取 <code>feed.json</code> 與 <code>status.json</code>，以安全 DOM（<code>textContent</code>）渲染、每次顯示 20 筆、支援來源篩選與免 AI 雙語切換。",
+            text: "index.html 讀取 feed.json 與 status.json，以安全 DOM（textContent）渲染、每次顯示 20 筆、支援來源篩選與免 AI 雙語切換。"
+        }
+    ];
+    const SDD_INFO = Object.fromEntries(SDD_STEPS.map(s => [s.key, s.html]));
+
     const box = document.getElementById('sddDetail');
     const nodes = document.querySelectorAll('.sdd-node');
     nodes.forEach(n => {
@@ -265,6 +338,55 @@
             box.innerHTML = SDD_INFO[n.dataset.key];
         });
     });
+
+    const mobileList = document.getElementById('mobileSddSteps');
+    let activeKey = 'targets';
+    function renderMobileSdd() {
+        mobileList.innerHTML = '';
+        SDD_STEPS.forEach(item => {
+            const expanded = activeKey === item.key;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'm-step-btn';
+            btn.setAttribute('aria-expanded', String(expanded));
+
+            const head = document.createElement('div');
+            head.className = 'm-step-head';
+            const title = document.createElement('div');
+            title.className = 'm-step-title';
+            title.textContent = item.title;
+            const chevron = document.createElement('span');
+            chevron.textContent = expanded ? '▲' : '▼';
+            chevron.style.fontSize = '11px';
+            head.appendChild(title);
+            head.appendChild(chevron);
+
+            const sub = document.createElement('div');
+            sub.className = 'm-step-sub';
+            sub.textContent = item.sub;
+
+            btn.appendChild(head);
+            btn.appendChild(sub);
+
+            if (expanded) {
+                const body = document.createElement('div');
+                body.className = 'm-step-body';
+                body.textContent = item.text;
+                btn.appendChild(body);
+            }
+
+            btn.addEventListener('click', () => {
+                activeKey = expanded ? null : item.key;
+                renderMobileSdd();
+            });
+            mobileList.appendChild(btn);
+        });
+    }
+    renderMobileSdd();
+
+    const sddSvgClone = document.getElementById('sddSvg').cloneNode(true);
+    sddSvgClone.removeAttribute('id');
+    document.getElementById('mobileSddSvgHost').appendChild(sddSvgClone);
 </script>
 </body>
 </html>
