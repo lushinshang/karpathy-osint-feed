@@ -94,7 +94,7 @@
         </div>
 
         <!-- 主分類標籤列 -->
-        <div id="typeFilters" class="flex flex-wrap items-center gap-2 mb-3"></div>
+        <div id="typeFilters" tabindex="-1" class="flex flex-wrap items-center gap-2 mb-3 outline-none"></div>
 
         <!-- 次分類下拉選單 ＋ 內容顯示模式切換 -->
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
@@ -125,7 +125,17 @@
         <!-- 情資卡片列表 -->
         <div id="feedContainer" class="space-y-4"></div>
 
+        <!-- 載入更多 -->
+        <div id="loadMoreWrap" class="hidden mt-6 text-center">
+            <button id="loadMoreBtn" type="button" class="px-6 py-3 text-sm font-semibold rounded-full bg-cyber-card text-cyber-primary border border-cyber-primary/50 hover:bg-cyber-primary hover:text-cyber-bg transition-colors min-h-[44px]"></button>
+        </div>
+
     </main>
+
+    <!-- 回到頂部浮動按鈕 -->
+    <button id="backToTopBtn" type="button" aria-label="回到頂部" class="hidden fixed bottom-5 right-5 z-40 px-3.5 py-2.5 rounded-full bg-gray-800/95 text-gray-100 border border-cyber-border shadow-lg hover:border-cyber-primary hover:text-cyber-primary transition-all min-h-[44px] text-xs font-semibold">
+        <i class="fa-solid fa-arrow-up mr-1"></i><span id="backToTopLabel">回到頂部</span>
+    </button>
 
     <script>
         const I18N = {
@@ -158,8 +168,10 @@
                 empty: '找不到符合的內容，試試其他關鍵字或清除篩選。',
                 loading: '載入中...',
                 countTotal: (n, time) => `共 ${n} 筆・上次更新：${time}`,
-                showingCount: (n) => `顯示 ${n} 筆`,
-                foundCount: (n) => `找到 ${n} 筆`,
+                showingSlice: (shown, total) => `已顯示 ${shown} / ${total} 筆`,
+                foundSlice: (shown, total) => `找到 ${total} 筆（已顯示 ${shown} 筆）`,
+                loadMore: (rem) => `載入更多（還有 ${rem} 筆）`,
+                backToTop: '回到頂部',
                 quotaTitle: '更新費用與額度',
                 quotaUnavailable: '額度資訊暫時無法取得',
                 quotaCost: (cost) => `上次更新花費：$${cost}`,
@@ -196,8 +208,10 @@
                 empty: 'No matching results. Try another search or clear filters.',
                 loading: 'Loading...',
                 countTotal: (n, time) => `${n} items · Updated: ${time}`,
-                showingCount: (n) => `Showing ${n} items`,
-                foundCount: (n) => `Found ${n} items`,
+                showingSlice: (shown, total) => `Showing ${shown} of ${total} items`,
+                foundSlice: (shown, total) => `Found ${total} items (showing ${shown})`,
+                loadMore: (rem) => `Load more (${rem} remaining)`,
+                backToTop: 'Back to top',
                 quotaTitle: 'Update cost & quota',
                 quotaUnavailable: 'Quota information temporarily unavailable',
                 quotaCost: (cost) => `Cost of last update: $${cost}`,
@@ -217,8 +231,15 @@
         const resultCountText = document.getElementById('resultCountText');
         const quotaDetails = document.getElementById('quotaDetails');
         const quotaBar = document.getElementById('quotaBar');
+        const loadMoreWrap = document.getElementById('loadMoreWrap');
+        const loadMoreBtn = document.getElementById('loadMoreBtn');
+        const backToTopBtn = document.getElementById('backToTopBtn');
 
+        const PAGE_SIZE = 20;
         let allItems = [];
+        let lastFilteredItems = [];
+        let visibleLimit = PAGE_SIZE;
+        let searchTimer = null;
         let latestStatus = null;
         let statusLoadFailed = false;
         let selectedType = 'ALL';
@@ -284,6 +305,8 @@
             clearFilterBtn.textContent = d.clearFilter;
             document.getElementById('transHint').textContent = d.transHint;
             document.getElementById('quotaSummaryLabel').textContent = d.quotaTitle;
+            document.getElementById('backToTopLabel').textContent = d.backToTop;
+            backToTopBtn.setAttribute('aria-label', d.backToTop);
 
             const headingEl = document.getElementById('sectionHeading');
             headingEl.innerHTML = '';
@@ -306,7 +329,7 @@
             renderTypeFilters();
             renderSourceSelect();
             renderBilingualToggle();
-            applyFilters();
+            applyFilters({ resetLimit: false });
         }
 
         document.getElementById('uiLangBtnMobile').addEventListener('click', toggleUiLang);
@@ -322,12 +345,26 @@
             searchInput.value = '';
             renderTypeFilters();
             renderSourceSelect();
-            applyFilters();
+            applyFilters({ resetLimit: true });
         });
 
         sourceSelect.addEventListener('change', (e) => {
             selectedSub = e.target.value;
-            applyFilters();
+            applyFilters({ resetLimit: true });
+        });
+
+        loadMoreBtn.addEventListener('click', () => {
+            visibleLimit += PAGE_SIZE;
+            renderVisibleSlice();
+        });
+
+        window.addEventListener('scroll', () => {
+            backToTopBtn.classList.toggle('hidden', window.scrollY < 400);
+        }, { passive: true });
+
+        backToTopBtn.addEventListener('click', () => {
+            typeFiltersEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            typeFiltersEl.focus({ preventScroll: true });
         });
 
         async function init() {
@@ -374,7 +411,7 @@
                 btn.addEventListener('click', () => {
                     displayMode = mode;
                     renderBilingualToggle();
-                    applyFilters();
+                    applyFilters({ resetLimit: false });
                 });
                 bilingualToggleEl.appendChild(btn);
             });
@@ -407,7 +444,7 @@
                     selectedSub = 'ALL';
                     renderTypeFilters();
                     renderSourceSelect();
-                    applyFilters();
+                    applyFilters({ resetLimit: true });
                 });
                 typeFiltersEl.appendChild(btn);
             });
@@ -458,12 +495,15 @@
             sourceSelect.value = selectedSub;
         }
 
-        function applyFilters() {
+        function applyFilters(opts) {
+            const resetLimit = !opts || opts.resetLimit !== false;
+            if (resetLimit) visibleLimit = PAGE_SIZE;
+
             const keyword = searchInput.value.toLowerCase().trim();
             const hasActiveFilter = selectedType !== 'ALL' || selectedSub !== 'ALL' || keyword.length > 0;
             clearFilterBtn.classList.toggle('hidden', !hasActiveFilter);
 
-            const filtered = allItems.filter(it => {
+            lastFilteredItems = allItems.filter(it => {
                 const matchType = selectedType === 'ALL' || it.source_type === selectedType;
                 const subKey = it.source_name || it.source_id || 'other';
                 const matchSub = selectedSub === 'ALL' || subKey === selectedSub;
@@ -482,9 +522,31 @@
                 return haystack.includes(keyword);
             });
 
+            renderVisibleSlice();
+        }
+
+        function renderVisibleSlice() {
             const d = tDict();
-            resultCountText.textContent = hasActiveFilter ? d.foundCount(filtered.length) : d.showingCount(filtered.length);
-            renderFeed(filtered);
+            const keyword = searchInput.value.toLowerCase().trim();
+            const hasActiveFilter = selectedType !== 'ALL' || selectedSub !== 'ALL' || keyword.length > 0;
+
+            const total = lastFilteredItems.length;
+            const slice = lastFilteredItems.slice(0, visibleLimit);
+            const shown = slice.length;
+
+            resultCountText.textContent = hasActiveFilter
+                ? d.foundSlice(shown, total)
+                : d.showingSlice(shown, total);
+
+            renderFeed(slice);
+
+            const remaining = total - shown;
+            if (remaining > 0) {
+                loadMoreBtn.textContent = d.loadMore(remaining);
+                loadMoreWrap.classList.remove('hidden');
+            } else {
+                loadMoreWrap.classList.add('hidden');
+            }
         }
 
         function appendMultilineText(container, text) {
@@ -553,6 +615,8 @@
                     img.src = safeHttpUrl(item.avatar, '');
                     img.alt = item.source_name || '';
                     img.loading = 'lazy';
+                    img.width = 32;
+                    img.height = 32;
                     img.className = 'w-full h-full object-cover';
                     img.addEventListener('error', () => { avWrap.style.display = 'none'; });
                     avWrap.appendChild(img);
@@ -786,7 +850,10 @@
             return sp;
         }
 
-        searchInput.addEventListener('input', applyFilters);
+        searchInput.addEventListener('input', () => {
+            clearTimeout(searchTimer);
+            searchTimer = setTimeout(() => applyFilters({ resetLimit: true }), 250);
+        });
 
         function updateStatus(text, type) {
             statusBadge.innerHTML = '';
