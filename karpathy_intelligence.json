@@ -1,5 +1,38 @@
 [
   {
+    "id": "2131891072641155162",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Sat Dec 12 23:16:54 +0000 2026",
+    "text": "RT @alistaiir: Should we bring /buddy back in Claude Code? https://t.co/EqK7QIdXan",
+    "url": "https://x.com/bcherny/status/2131891072641155162",
+    "retweet_count": 21,
+    "like_count": 368
+  },
+  {
+    "id": "2131886021113713028",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Sat Dec 12 22:56:50 +0000 2026",
+    "text": "It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that's three and a half weeks between releases\n\n6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled that off in less than a month?",
+    "url": "https://x.com/simonw/status/2131886021113713028",
+    "retweet_count": 27,
+    "like_count": 1617
+  },
+  {
+    "id": "2131776958002573772",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Sat Dec 12 15:43:27 +0000 2026",
+    "text": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this monstrosity https://t.co/TM2n4BIKIQ",
+    "url": "https://x.com/simonw/status/2131776958002573772",
+    "retweet_count": 18,
+    "like_count": 673
+  },
+  {
     "id": "2131576405217415495",
     "handle": "soumithchintala",
     "author": "Soumith Chintala",
@@ -8,7 +41,7 @@
     "text": "RT @karpathy: @michael_nielsen Yes exactly, great question. I read it more as a critique of specific kind of power distribution and specifi…",
     "url": "https://x.com/soumithchintala/status/2131576405217415495",
     "retweet_count": 54,
-    "like_count": 999
+    "like_count": 1037
   },
   {
     "id": "2131565300382339431",
@@ -18,8 +51,8 @@
     "created_at": "Sat Dec 12 01:42:24 +0000 2026",
     "text": "RT @johnschulman2: A base model is a wondrous thing\n\nEmail inkling@thinkingmachines.ai if you want inkling-2-small base",
     "url": "https://x.com/soumithchintala/status/2131565300382339431",
-    "retweet_count": 85,
-    "like_count": 1504
+    "retweet_count": 111,
+    "like_count": 1996
   },
   {
     "id": "2131565047101239326",
@@ -29,8 +62,8 @@
     "created_at": "Sat Dec 12 01:41:24 +0000 2026",
     "text": "RT @thinkymachines: We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by traini…",
     "url": "https://x.com/soumithchintala/status/2131565047101239326",
-    "retweet_count": 611,
-    "like_count": 5305
+    "retweet_count": 792,
+    "like_count": 6918
   },
   {
     "id": "2131562604263014586",
@@ -238,8 +271,8 @@
     "created_at": "Thu Dec 10 19:15:19 +0000 2026",
     "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
     "url": "https://x.com/bcherny/status/2131105499487887415",
-    "retweet_count": 84,
-    "like_count": 2445
+    "retweet_count": 86,
+    "like_count": 2478
   },
   {
     "id": "2131096958047485995",
