@@ -1,5 +1,82 @@
 [
   {
+    "id": "2132277146353860683",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Mon Dec 14 00:51:02 +0000 2026",
+    "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work https://t.co/UJPr6qDIYq",
+    "url": "https://x.com/simonw/status/2132277146353860683",
+    "retweet_count": 15,
+    "like_count": 255
+  },
+  {
+    "id": "2132238660703842669",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Sun Dec 13 22:18:06 +0000 2026",
+    "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling: https://t.co/EzLlhy37IQ",
+    "url": "https://x.com/simonw/status/2132238660703842669",
+    "retweet_count": 11,
+    "like_count": 347
+  },
+  {
+    "id": "2132181246231060504",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Sun Dec 13 18:29:57 +0000 2026",
+    "text": "Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky\n\nI now publishing these videos with an illustrated transcript combining what I said with frames from the video https://t.co/L0EiWN6gCe",
+    "url": "https://x.com/simonw/status/2132181246231060504",
+    "retweet_count": 3,
+    "like_count": 62
+  },
+  {
+    "id": "2132162157269876744",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Sun Dec 13 17:14:06 +0000 2026",
+    "text": "I talked about the bout of AI mania I was suffering thanks to Fable 5.2 on @lennysan's podcast a few weeks ago\n\nAstra 6.3 is hitting me even harder. Anyone else losing sleep right now? https://t.co/0VZUWF7aCq",
+    "url": "https://x.com/simonw/status/2132162157269876744",
+    "retweet_count": 11,
+    "like_count": 494
+  },
+  {
+    "id": "2132133060837769481",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Sun Dec 13 15:18:29 +0000 2026",
+    "text": "By popular request, here’s the US/China &lt;-&gt; Europe version of my chart showing how open-weight LLMs build on each other. https://t.co/s6LzmPxBro",
+    "url": "https://x.com/rasbt/status/2132133060837769481",
+    "retweet_count": 142,
+    "like_count": 1012
+  },
+  {
+    "id": "2131939399004995679",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sun Dec 13 02:28:56 +0000 2026",
+    "text": "RT @alvelda: The next harness isn't one agent. It's for a whole company.\n\n@hwchase17 says it’s hard to build a company harness or a company…",
+    "url": "https://x.com/hwchase17/status/2131939399004995679",
+    "retweet_count": 2,
+    "like_count": 10
+  },
+  {
+    "id": "2131916931624231187",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sun Dec 13 00:59:40 +0000 2026",
+    "text": "RT @LiamBush20: Genuinely have these running my life rn for work and personal",
+    "url": "https://x.com/hwchase17/status/2131916931624231187",
+    "retweet_count": 4,
+    "like_count": 13
+  },
+  {
     "id": "2131891072641155162",
     "handle": "bcherny",
     "author": "Boris Cherny",
@@ -7,8 +84,8 @@
     "created_at": "Sat Dec 12 23:16:54 +0000 2026",
     "text": "RT @alistaiir: Should we bring /buddy back in Claude Code? https://t.co/EqK7QIdXan",
     "url": "https://x.com/bcherny/status/2131891072641155162",
-    "retweet_count": 21,
-    "like_count": 368
+    "retweet_count": 23,
+    "like_count": 455
   },
   {
     "id": "2131886021113713028",
@@ -18,8 +95,107 @@
     "created_at": "Sat Dec 12 22:56:50 +0000 2026",
     "text": "It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that's three and a half weeks between releases\n\n6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled that off in less than a month?",
     "url": "https://x.com/simonw/status/2131886021113713028",
-    "retweet_count": 27,
-    "like_count": 1617
+    "retweet_count": 36,
+    "like_count": 2062
+  },
+  {
+    "id": "2131868348388688226",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 21:46:37 +0000 2026",
+    "text": "I didn’t get it when it launched, but\n\nClaude tag’s identity/permission/memory model is actually the best way to expose your company harness in slack",
+    "url": "https://x.com/hwchase17/status/2131868348388688226",
+    "retweet_count": 9,
+    "like_count": 217
+  },
+  {
+    "id": "2131860752529272905",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 21:16:26 +0000 2026",
+    "text": "langsmith managed agents templates like grok bot templates\n\nwhat templates would people like to see? anyone want to help contribute?",
+    "url": "https://x.com/hwchase17/status/2131860752529272905",
+    "retweet_count": 4,
+    "like_count": 63
+  },
+  {
+    "id": "2131840386142507134",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 19:55:30 +0000 2026",
+    "text": "RT @himanshutwtxs: wb, LangSmith Managed Agents templates like Grok Bot templates\n\nhttps://t.co/1Qql1pnwjH https://t.co/LqccSrtb77",
+    "url": "https://x.com/hwchase17/status/2131840386142507134",
+    "retweet_count": 8,
+    "like_count": 45
+  },
+  {
+    "id": "2131833844181741832",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 19:29:30 +0000 2026",
+    "text": "RT @Klaudnin3: 42% is the ambiguity tax.\n\nLangChain routed its internal agent Robin on one question, was the request well specified or open…",
+    "url": "https://x.com/hwchase17/status/2131833844181741832",
+    "retweet_count": 4,
+    "like_count": 10
+  },
+  {
+    "id": "2131833828281032975",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 19:29:26 +0000 2026",
+    "text": "RT @amigus: This is the way. Its also why, in the end, the harness is not only not dead, it's actually the only thing that really matters g…",
+    "url": "https://x.com/hwchase17/status/2131833828281032975",
+    "retweet_count": 1,
+    "like_count": 4
+  },
+  {
+    "id": "2131822875237912928",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 18:45:55 +0000 2026",
+    "text": "we reduced costs by 42% by routing on task\n\ninterestingly, the way we decided to split tasks was based on how *well specified* the request was\n\nthe more open ended, the more it required frontier intelligence\n\nintuitive but impactful! https://t.co/J08PM0sq2B",
+    "url": "https://x.com/hwchase17/status/2131822875237912928",
+    "retweet_count": 15,
+    "like_count": 204
+  },
+  {
+    "id": "2131822305332605182",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 18:43:39 +0000 2026",
+    "text": "\"There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence\" - @satyanadella \n\nHeres a practical story of how we pushed the second frontier (building with intelligence) inside LangChain, and lessons we learned",
+    "url": "https://x.com/hwchase17/status/2131822305332605182",
+    "retweet_count": 3,
+    "like_count": 41
+  },
+  {
+    "id": "2131821545958068590",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 18:40:38 +0000 2026",
+    "text": "RT @sydneyrunkle: @satyanadella named 2 frontiers of intelligence last week\n\n1. building intelligence: developing the most capable models.…",
+    "url": "https://x.com/hwchase17/status/2131821545958068590",
+    "retweet_count": 5,
+    "like_count": 24
+  },
+  {
+    "id": "2131821465775587330",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Sat Dec 12 18:40:19 +0000 2026",
+    "text": "RT @sydneyrunkle: https://t.co/7dz2mn331O",
+    "url": "https://x.com/hwchase17/status/2131821465775587330",
+    "retweet_count": 16,
+    "like_count": 136
   },
   {
     "id": "2131776958002573772",
@@ -29,8 +205,8 @@
     "created_at": "Sat Dec 12 15:43:27 +0000 2026",
     "text": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this monstrosity https://t.co/TM2n4BIKIQ",
     "url": "https://x.com/simonw/status/2131776958002573772",
-    "retweet_count": 18,
-    "like_count": 673
+    "retweet_count": 19,
+    "like_count": 713
   },
   {
     "id": "2131576405217415495",
@@ -40,8 +216,8 @@
     "created_at": "Sat Dec 12 02:26:32 +0000 2026",
     "text": "RT @karpathy: @michael_nielsen Yes exactly, great question. I read it more as a critique of specific kind of power distribution and specifi…",
     "url": "https://x.com/soumithchintala/status/2131576405217415495",
-    "retweet_count": 54,
-    "like_count": 1037
+    "retweet_count": 55,
+    "like_count": 1039
   },
   {
     "id": "2131565300382339431",
@@ -51,8 +227,8 @@
     "created_at": "Sat Dec 12 01:42:24 +0000 2026",
     "text": "RT @johnschulman2: A base model is a wondrous thing\n\nEmail inkling@thinkingmachines.ai if you want inkling-2-small base",
     "url": "https://x.com/soumithchintala/status/2131565300382339431",
-    "retweet_count": 111,
-    "like_count": 1996
+    "retweet_count": 113,
+    "like_count": 2084
   },
   {
     "id": "2131565047101239326",
@@ -62,8 +238,8 @@
     "created_at": "Sat Dec 12 01:41:24 +0000 2026",
     "text": "RT @thinkymachines: We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by traini…",
     "url": "https://x.com/soumithchintala/status/2131565047101239326",
-    "retweet_count": 792,
-    "like_count": 6918
+    "retweet_count": 823,
+    "like_count": 7196
   },
   {
     "id": "2131562604263014586",
@@ -74,7 +250,7 @@
     "text": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?",
     "url": "https://x.com/simonw/status/2131562604263014586",
     "retweet_count": 5,
-    "like_count": 449
+    "like_count": 589
   },
   {
     "id": "2131546655342362767",
@@ -84,8 +260,8 @@
     "created_at": "Sat Dec 12 00:28:19 +0000 2026",
     "text": "Nice! Base model releases are rarer than we want them to be. (PS: This one happens to be a looped transformer).\n\nFrom the model card:\n- 24 layers; the middle 12 run 3 times with shared weights (48 layer applications per token)\n- Mixture-of-Experts (MoE), 8 of 128 experts per token\n- hybrid local/global attention\n- 26.4B total, 5.4B active (3.4B with a single pass; each extra loop adds ~1.0B)\n- ~20GB checkpoint in NVFP4/MXFP8, runs on a single DGX Spark\n\nSince it's the checkpoint before SFT and RL, it's maybe a nice testbed for research interested in looking at how much of the looping benefit is already there after pre-training vs. what post-training adds.\n\nBelow the architecture drawing I posted a few weeks ago (the base model shares the same design).",
     "url": "https://x.com/rasbt/status/2131546655342362767",
-    "retweet_count": 154,
-    "like_count": 1298
+    "retweet_count": 236,
+    "like_count": 2089
   },
   {
     "id": "2131530575043493916",
@@ -107,7 +283,7 @@
     "text": "RT @LiamBush20: Langsmith engine will do all of this for you and will show you the tested pr in slack\n\nhttps://t.co/yr2iu5TwnT",
     "url": "https://x.com/hwchase17/status/2131499351608533373",
     "retweet_count": 5,
-    "like_count": 9
+    "like_count": 10
   },
   {
     "id": "2131497608992678109",
@@ -129,7 +305,7 @@
     "text": "never been a better time to learn how to eval your agents!",
     "url": "https://x.com/hwchase17/status/2131460172417843521",
     "retweet_count": 5,
-    "like_count": 167
+    "like_count": 211
   },
   {
     "id": "2131460101127201177",
@@ -139,8 +315,8 @@
     "created_at": "Fri Dec 11 18:44:23 +0000 2026",
     "text": "RT @divyasan0: What do pairwise evals, building benchmarks, and a capstone project have in common?\n\nThey’re all in the new Advanced Evals m…",
     "url": "https://x.com/hwchase17/status/2131460101127201177",
-    "retweet_count": 13,
-    "like_count": 163
+    "retweet_count": 15,
+    "like_count": 202
   },
   {
     "id": "2131430554851811792",
@@ -194,7 +370,7 @@
     "created_at": "Fri Dec 11 13:29:22 +0000 2026",
     "text": "RT @Hrushikeshhhh: good signs, everyone writing more evals this year. the need for agent as judge is huge as we produce more persistent age…",
     "url": "https://x.com/hwchase17/status/2131380823467442212",
-    "retweet_count": 2,
+    "retweet_count": 1,
     "like_count": 20
   },
   {
@@ -206,7 +382,7 @@
     "text": "no! smaller teams still found quality of outputs to be the main issue. mid market and above found security https://t.co/W4DKFxGfGG",
     "url": "https://x.com/hwchase17/status/2131379384544342266",
     "retweet_count": 5,
-    "like_count": 47
+    "like_count": 49
   },
   {
     "id": "2131174526633599465",
@@ -227,8 +403,8 @@
     "created_at": "Thu Dec 10 23:09:12 +0000 2026",
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-    "retweet_count": 660,
-    "like_count": 5990
+    "retweet_count": 677,
+    "like_count": 6116
   },
   {
     "id": "2131132902088081901",
@@ -481,7 +657,7 @@
     "text": "Gpt-5 level model running on an iPhone.\n\n177B param under 6GB RAM.\n\nImpressive number on agentic benchmarks.\n\nLove the idea of resident experts and extremely aggressive quantization (I'm shocked it still works).\n\nDone by a single engineer under $10k compute.",
     "url": "https://x.com/chipro/status/2128973970611552674",
     "retweet_count": 16,
-    "like_count": 164
+    "like_count": 168
   },
   {
     "id": "2128877203689521377",
@@ -723,7 +899,7 @@
     "text": "Congrats to Prof. Yuke Zhu!! Princeton is so lucky to have you 🙌",
     "url": "https://x.com/DrJimFan/status/2125265607491047793",
     "retweet_count": 9,
-    "like_count": 508
+    "like_count": 506
   },
   {
     "id": "2125249956495953973",
