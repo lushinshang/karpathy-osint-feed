@@ -1,5 +1,302 @@
 [
   {
+    "id": "2132912104684614118",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Tue Dec 15 18:54:08 +0000 2026",
+    "text": "RT @kevindp51: same model, different harness, different economics. curious how much of the gap comes from what gets fed back into context a…",
+    "url": "https://x.com/hwchase17/status/2132912104684614118",
+    "retweet_count": 2,
+    "like_count": 2
+  },
+  {
+    "id": "2132912083562111082",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Tue Dec 15 18:54:02 +0000 2026",
+    "text": "RT @Hacubu: LangChain OSS 3 years ago was super overrated\n\nLangChain OSS now (Deep Agents etc.) is super underrated\n\nJump back in if it's b…",
+    "url": "https://x.com/hwchase17/status/2132912083562111082",
+    "retweet_count": 2,
+    "like_count": 5
+  },
+  {
+    "id": "2132911985922871492",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Tue Dec 15 18:53:39 +0000 2026",
+    "text": "RT @sydneyrunkle: \"how does deepagents compare to other harnesses like claude code, pi, and codex?\" is one of the top questions we get\n\nso,…",
+    "url": "https://x.com/hwchase17/status/2132911985922871492",
+    "retweet_count": 2,
+    "like_count": 5
+  },
+  {
+    "id": "2132903229415731402",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Tue Dec 15 18:18:51 +0000 2026",
+    "text": "RT @Vtrivedy10: always be benchmarking 🤝 if you can measure it, you can improve it\n\nharness design is a careful tradeoff between out of the…",
+    "url": "https://x.com/hwchase17/status/2132903229415731402",
+    "retweet_count": 2,
+    "like_count": 14
+  },
+  {
+    "id": "2132899733375160542",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Tue Dec 15 18:04:58 +0000 2026",
+    "text": "we get asked a bunch for benchmarks of deepagents against other harnesses\n\nwe ran it on four datasets (terminal bench, terminal bench science, Legal AI Benchmark, APEX Agents)\n\ncompared to codex, claude code, pi\n\nresults 👇",
+    "url": "https://x.com/hwchase17/status/2132899733375160542",
+    "retweet_count": 2,
+    "like_count": 16
+  },
+  {
+    "id": "2132898837190905991",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Tue Dec 15 18:01:24 +0000 2026",
+    "text": "RT @LangChain: We benchmarked Deep Agents against Pi, Codex and Claude Code\n\nWe found that compared to provider-native harnesses, Deep Agen…",
+    "url": "https://x.com/hwchase17/status/2132898837190905991",
+    "retweet_count": 5,
+    "like_count": 24
+  },
+  {
+    "id": "2132895966264991800",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Dec 15 17:50:00 +0000 2026",
+    "text": "Honestly, I'd be curious to see how many of these AI-assisted cyberattacks could have been prevented by having half-decent security measures in place to begin with.\n\nI'd be much more concerned about well-funded groups with access to large GPU clusters and the resources to develop custom LLMs. \n\nAnd say we stopped releasing new open-weight LLMs tomorrow. My guess is that these well-funded groups would then just scale up even further and train their own LLMs from scratch.\n\nI.e., restricting open-weight and open-source would be more of a short-term band-aid that could make the whole issue worse in the long run.\n\nAlso, before we start regulating which LLMs we can run on our own computers, how about introducing some minimum cybersecurity requirements for the companies and institutions we entrust with our personal data?\n\nMaybe it's also time to look into and invest in cyber insurance and mandatory security checkups.",
+    "url": "https://x.com/rasbt/status/2132895966264991800",
+    "retweet_count": 19,
+    "like_count": 162
+  },
+  {
+    "id": "2132890429586612701",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Tue Dec 15 17:28:00 +0000 2026",
+    "text": "AI is a spectrum, and most of it is building bridges (metaphorically, and sometimes literally)",
+    "url": "https://x.com/rasbt/status/2132890429586612701",
+    "retweet_count": 6,
+    "like_count": 91
+  },
+  {
+    "id": "2132632977708593625",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Tue Dec 15 00:24:58 +0000 2026",
+    "text": "we're offering KL0 at negligible impact to throughput and at the same price; something you cannot find anywhere else.\nIt gives you much better RL stability and peace of mind!",
+    "url": "https://x.com/soumithchintala/status/2132632977708593625",
+    "retweet_count": 24,
+    "like_count": 407
+  },
+  {
+    "id": "2132632533196251415",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Tue Dec 15 00:23:12 +0000 2026",
+    "text": "RT @ChatGPT: It’s time: Chat and Work are now one simplified experience.\n\nYou can now go from a quick question to building a site, creating…",
+    "url": "https://x.com/simonw/status/2132632533196251415",
+    "retweet_count": 741,
+    "like_count": 11127
+  },
+  {
+    "id": "2132632498031206488",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Tue Dec 15 00:23:04 +0000 2026",
+    "text": "RT @tinkerapi: Tinker now trains with zero train-inference mismatch (KL0) on most models.\n\nTrainer and sampler produce bitwise-identical lo…",
+    "url": "https://x.com/soumithchintala/status/2132632498031206488",
+    "retweet_count": 94,
+    "like_count": 957
+  },
+  {
+    "id": "2132631889890713613",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Tue Dec 15 00:20:39 +0000 2026",
+    "text": "New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table\n\nHere's the demo video https://t.co/BNdX6ixvtp",
+    "url": "https://x.com/simonw/status/2132631889890713613",
+    "retweet_count": 5,
+    "like_count": 77
+  },
+  {
+    "id": "2132578985603371231",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 20:50:26 +0000 2026",
+    "text": "persistent agents!",
+    "url": "https://x.com/hwchase17/status/2132578985603371231",
+    "retweet_count": 16,
+    "like_count": 152
+  },
+  {
+    "id": "2132559222588219687",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 19:31:54 +0000 2026",
+    "text": "RT @neildahlke: This is the question I hear most from customers rolling out Claude Code and Codex. Tracking cost was step one. LangSmith no…",
+    "url": "https://x.com/hwchase17/status/2132559222588219687",
+    "retweet_count": 1,
+    "like_count": 6
+  },
+  {
+    "id": "2132559201558032707",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 19:31:49 +0000 2026",
+    "text": "RT @LiamBush20: This is legit our best product. You don't even need to open Langsmith to improve your agents. Just ask Engine in Slack:\n\n\"C…",
+    "url": "https://x.com/hwchase17/status/2132559201558032707",
+    "retweet_count": 6,
+    "like_count": 29
+  },
+  {
+    "id": "2132547838836084913",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 18:46:40 +0000 2026",
+    "text": "RT @vishsuresh_: Every so often you get to rethink agent primitives from the ground up. This was one of those times, and it was a blast. St…",
+    "url": "https://x.com/hwchase17/status/2132547838836084913",
+    "retweet_count": 5,
+    "like_count": 9
+  },
+  {
+    "id": "2132541778129789332",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 18:22:35 +0000 2026",
+    "text": "Goal engineering",
+    "url": "https://x.com/hwchase17/status/2132541778129789332",
+    "retweet_count": 3,
+    "like_count": 146
+  },
+  {
+    "id": "2132541740053856419",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 18:22:26 +0000 2026",
+    "text": "RT @cognition: We gave Devin a goal: \"continuously cut our cloud costs.\"\n\nThe same day, it found $7.8M a year we did not need 🦦\n\nToday we a…",
+    "url": "https://x.com/hwchase17/status/2132541740053856419",
+    "retweet_count": 107,
+    "like_count": 1639
+  },
+  {
+    "id": "2132540894075400472",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 18:19:04 +0000 2026",
+    "text": "RT @AdamRLucek: Been waitin for this one 🗣️🗣️🗣️ team cooked AND dropping the knowledge on how we did it",
+    "url": "https://x.com/hwchase17/status/2132540894075400472",
+    "retweet_count": 3,
+    "like_count": 13
+  },
+  {
+    "id": "2132536763797455124",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 18:02:39 +0000 2026",
+    "text": "RT @bentannyhill: Big upgrade for understanding and improving your agent in LangSmith!  \n\nFor anyone looking to level up the quality of the…",
+    "url": "https://x.com/hwchase17/status/2132536763797455124",
+    "retweet_count": 6,
+    "like_count": 24
+  },
+  {
+    "id": "2132536093316874473",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 17:59:59 +0000 2026",
+    "text": "we launched an in app assistant in 2025\n\nwhat agents are capable of has changed a lot since then, so we rebuilt it into a persistent agent!\n\nwe think all assistants will undergo the same transformation, so we wrote about how we did it and what we learned",
+    "url": "https://x.com/hwchase17/status/2132536093316874473",
+    "retweet_count": 9,
+    "like_count": 57
+  },
+  {
+    "id": "2132535811736494517",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 17:58:52 +0000 2026",
+    "text": "RT @LangChain: We rebuilt our in-app assistant into a persistent agent.\n\nWe gave it the ability to:\n• Work toward long-term goals\n• Schedul…",
+    "url": "https://x.com/hwchase17/status/2132535811736494517",
+    "retweet_count": 24,
+    "like_count": 145
+  },
+  {
+    "id": "2132522477788209510",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 17:05:53 +0000 2026",
+    "text": "Knowledge factory!",
+    "url": "https://x.com/hwchase17/status/2132522477788209510",
+    "retweet_count": 10,
+    "like_count": 68
+  },
+  {
+    "id": "2132515811189305347",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Mon Dec 14 16:39:24 +0000 2026",
+    "text": "Doubly impressive since the \"DeepSeek-V4.1-Flash-1214\" upgrade IS NOT even an architecture change.\n\nOthers would have called it V4.2.\n\nDeepSeek is too humble. https://t.co/RcGbapzvde",
+    "url": "https://x.com/rasbt/status/2132515811189305347",
+    "retweet_count": 171,
+    "like_count": 2427
+  },
+  {
+    "id": "2132502422920794324",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Mon Dec 14 15:46:12 +0000 2026",
+    "text": "RT @kewangx: 卧槽，LangChain 团队这篇把纳德拉“智能第二前沿”真正落到生产环境的复盘写得太硬核、太值钱了！\n\n大家都在喊要做多模型路由降本，但落到每天跑几千次请求的真实 Agent 上到底怎么评、怎么分流，几乎没人拿真数据讲透。作者直接拿内部主力 Agen…",
+    "url": "https://x.com/hwchase17/status/2132502422920794324",
+    "retweet_count": 2,
+    "like_count": 12
+  },
+  {
+    "id": "2132484404379340963",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Mon Dec 14 14:34:36 +0000 2026",
+    "text": "The LLM Memory Calculator has been one of the most visited resources in my LLM Gallery, so I gave it a visual overhaul this weekend. \n\nIf you haven’t used it in a while, give it a try, you might like it: https://t.co/fdIvO5AtSI https://t.co/sDpKm94ESW",
+    "url": "https://x.com/rasbt/status/2132484404379340963",
+    "retweet_count": 69,
+    "like_count": 625
+  },
+  {
+    "id": "2132480399901364253",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Mon Dec 14 14:18:41 +0000 2026",
+    "text": "I guess the new DeepSeek Flash can 3D chrome pelican then",
+    "url": "https://x.com/simonw/status/2132480399901364253",
+    "retweet_count": 11,
+    "like_count": 287
+  },
+  {
     "id": "2132277146353860683",
     "handle": "simonw",
     "author": "Simon Willison",
@@ -7,8 +304,8 @@
     "created_at": "Mon Dec 14 00:51:02 +0000 2026",
     "text": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work https://t.co/UJPr6qDIYq",
     "url": "https://x.com/simonw/status/2132277146353860683",
-    "retweet_count": 15,
-    "like_count": 255
+    "retweet_count": 19,
+    "like_count": 347
   },
   {
     "id": "2132238660703842669",
@@ -51,8 +348,8 @@
     "created_at": "Sun Dec 13 15:18:29 +0000 2026",
     "text": "By popular request, here’s the US/China &lt;-&gt; Europe version of my chart showing how open-weight LLMs build on each other. https://t.co/s6LzmPxBro",
     "url": "https://x.com/rasbt/status/2132133060837769481",
-    "retweet_count": 142,
-    "like_count": 1012
+    "retweet_count": 159,
+    "like_count": 1114
   },
   {
     "id": "2131939399004995679",
@@ -74,7 +371,7 @@
     "text": "RT @LiamBush20: Genuinely have these running my life rn for work and personal",
     "url": "https://x.com/hwchase17/status/2131916931624231187",
     "retweet_count": 4,
-    "like_count": 13
+    "like_count": 15
   },
   {
     "id": "2131891072641155162",
@@ -85,7 +382,7 @@
     "text": "RT @alistaiir: Should we bring /buddy back in Claude Code? https://t.co/EqK7QIdXan",
     "url": "https://x.com/bcherny/status/2131891072641155162",
     "retweet_count": 23,
-    "like_count": 455
+    "like_count": 474
   },
   {
     "id": "2131886021113713028",
@@ -217,7 +514,7 @@
     "text": "RT @karpathy: @michael_nielsen Yes exactly, great question. I read it more as a critique of specific kind of power distribution and specifi…",
     "url": "https://x.com/soumithchintala/status/2131576405217415495",
     "retweet_count": 55,
-    "like_count": 1039
+    "like_count": 1038
   },
   {
     "id": "2131565300382339431",
@@ -228,7 +525,7 @@
     "text": "RT @johnschulman2: A base model is a wondrous thing\n\nEmail inkling@thinkingmachines.ai if you want inkling-2-small base",
     "url": "https://x.com/soumithchintala/status/2131565300382339431",
     "retweet_count": 113,
-    "like_count": 2084
+    "like_count": 2085
   },
   {
     "id": "2131565047101239326",
@@ -238,8 +535,8 @@
     "created_at": "Sat Dec 12 01:41:24 +0000 2026",
     "text": "RT @thinkymachines: We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by traini…",
     "url": "https://x.com/soumithchintala/status/2131565047101239326",
-    "retweet_count": 823,
-    "like_count": 7196
+    "retweet_count": 826,
+    "like_count": 7212
   },
   {
     "id": "2131562604263014586",
@@ -326,8 +623,8 @@
     "created_at": "Fri Dec 11 16:46:58 +0000 2026",
     "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
     "url": "https://x.com/karpathy/status/2131430554851811792",
-    "retweet_count": 256,
-    "like_count": 1491
+    "retweet_count": 324,
+    "like_count": 1910
   },
   {
     "id": "2131404621071413378",
@@ -403,8 +700,8 @@
     "created_at": "Thu Dec 10 23:09:12 +0000 2026",
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-    "retweet_count": 677,
-    "like_count": 6116
+    "retweet_count": 682,
+    "like_count": 6128
   },
   {
     "id": "2131132902088081901",
@@ -657,7 +954,7 @@
     "text": "Gpt-5 level model running on an iPhone.\n\n177B param under 6GB RAM.\n\nImpressive number on agentic benchmarks.\n\nLove the idea of resident experts and extremely aggressive quantization (I'm shocked it still works).\n\nDone by a single engineer under $10k compute.",
     "url": "https://x.com/chipro/status/2128973970611552674",
     "retweet_count": 16,
-    "like_count": 168
+    "like_count": 171
   },
   {
     "id": "2128877203689521377",
@@ -899,7 +1196,7 @@
     "text": "Congrats to Prof. Yuke Zhu!! Princeton is so lucky to have you 🙌",
     "url": "https://x.com/DrJimFan/status/2125265607491047793",
     "retweet_count": 9,
-    "like_count": 506
+    "like_count": 508
   },
   {
     "id": "2125249956495953973",
