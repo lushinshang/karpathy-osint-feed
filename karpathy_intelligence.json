@@ -1,5 +1,247 @@
 [
   {
+    "id": "2133287596910580105",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 19:46:12 +0000 2026",
+    "text": "RT @TheOnePano: We’re going to see more and more of these cheaper, specialised models. Exciting times ahead!",
+    "url": "https://x.com/hwchase17/status/2133287596910580105",
+    "retweet_count": 2,
+    "like_count": 6
+  },
+  {
+    "id": "2133287555441549799",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 19:46:02 +0000 2026",
+    "text": "RT @JessicaOu: cheaper evals so you can eval every agent run!",
+    "url": "https://x.com/hwchase17/status/2133287555441549799",
+    "retweet_count": 5,
+    "like_count": 7
+  },
+  {
+    "id": "2133286661073346658",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 19:42:29 +0000 2026",
+    "text": "RT @JustRouzbeh: This plus raven-1 from today is a nice combo. raven-1 runs as an online evaluator on every trace in LangSmith, and if it f…",
+    "url": "https://x.com/hwchase17/status/2133286661073346658",
+    "retweet_count": 3,
+    "like_count": 8
+  },
+  {
+    "id": "2133286494274306390",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 19:41:49 +0000 2026",
+    "text": "RT @LiamBush20: LangChain is in the model game now!\n\nraven-1 is a Trajectory Model, a new class of model\nIt's 450x cheaper than Opus 5.5 an…",
+    "url": "https://x.com/hwchase17/status/2133286494274306390",
+    "retweet_count": 10,
+    "like_count": 22
+  },
+  {
+    "id": "2133283537751245144",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 19:30:04 +0000 2026",
+    "text": "RT @LangChain: Agent trajectories now run to millions of tokens. That's past most context windows, which makes them really hard to eval.\n\nW…",
+    "url": "https://x.com/hwchase17/status/2133283537751245144",
+    "retweet_count": 5,
+    "like_count": 16
+  },
+  {
+    "id": "2133275266592251939",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:57:12 +0000 2026",
+    "text": "RT @PigeonDeskAI: raven-1 🔥: Launched a trajectory model for evaluating agents in production, with 90% of Opus 5.5’s eval accuracy at ~450×…",
+    "url": "https://x.com/hwchase17/status/2133275266592251939",
+    "retweet_count": 1,
+    "like_count": 3
+  },
+  {
+    "id": "2133275253652791725",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:57:09 +0000 2026",
+    "text": "RT @waxcredit: Code is cheap. Now evals are too.",
+    "url": "https://x.com/hwchase17/status/2133275253652791725",
+    "retweet_count": 3,
+    "like_count": 3
+  },
+  {
+    "id": "2133275240528810256",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:57:06 +0000 2026",
+    "text": "RT @JustRouzbeh: Small teams usually don't have anyone whose job is evals, so they just never get done. Having it right next to the traces…",
+    "url": "https://x.com/hwchase17/status/2133275240528810256",
+    "retweet_count": 2,
+    "like_count": 7
+  },
+  {
+    "id": "2133275224980484128",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:57:02 +0000 2026",
+    "text": "RT @sanjoxbuilds: What would evaluating every agent run catch that sampling misses?",
+    "url": "https://x.com/hwchase17/status/2133275224980484128",
+    "retweet_count": 1,
+    "like_count": 4
+  },
+  {
+    "id": "2133275211244175675",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:59 +0000 2026",
+    "text": "RT @arjunnatarajan_: Our brilliant minds @veryboldbagel and @nickhollon10 have built an amazing model, specifically tuned to analyze trajec…",
+    "url": "https://x.com/hwchase17/status/2133275211244175675",
+    "retweet_count": 2,
+    "like_count": 5
+  },
+  {
+    "id": "2133275185600192528",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:53 +0000 2026",
+    "text": "RT @notesfromkeenan: Langchain on a generational run",
+    "url": "https://x.com/hwchase17/status/2133275185600192528",
+    "retweet_count": 1,
+    "like_count": 4
+  },
+  {
+    "id": "2133275156827300332",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:46 +0000 2026",
+    "text": "RT @vela_gao: This is so cool! Trajectory is a secret garden for evals!",
+    "url": "https://x.com/hwchase17/status/2133275156827300332",
+    "retweet_count": 3,
+    "like_count": 3
+  },
+  {
+    "id": "2133275144496029818",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:43 +0000 2026",
+    "text": "RT @yogisawesome: Interesting will give it a try with kcap's ATIF export",
+    "url": "https://x.com/hwchase17/status/2133275144496029818",
+    "retweet_count": 1,
+    "like_count": 2
+  },
+  {
+    "id": "2133275105283494296",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:34 +0000 2026",
+    "text": "RT @ndrezn: our first in-house model just launched!\n\nraven is designed with trajectories in mind: use it to eval every run. with raven, che…",
+    "url": "https://x.com/hwchase17/status/2133275105283494296",
+    "retweet_count": 6,
+    "like_count": 8
+  },
+  {
+    "id": "2133275096089497659",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:31 +0000 2026",
+    "text": "RT @rachitcodes: this is awesome, evaluating and coverage over every run of the trajectory is the unlock.",
+    "url": "https://x.com/hwchase17/status/2133275096089497659",
+    "retweet_count": 1,
+    "like_count": 7
+  },
+  {
+    "id": "2133275062098931774",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:23 +0000 2026",
+    "text": "RT @Hacubu: Fast. Cheap. Accurate. Pick 3!\n\n🐦‍⬛ raven-1 gives better, cheaper understanding of agent trajectories!\n\nOur Labs team put some…",
+    "url": "https://x.com/hwchase17/status/2133275062098931774",
+    "retweet_count": 7,
+    "like_count": 14
+  },
+  {
+    "id": "2133275050405249429",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:21 +0000 2026",
+    "text": "RT @sofia_montoyac: 5m context window and free until Dec 31?? Christmas came early !!",
+    "url": "https://x.com/hwchase17/status/2133275050405249429",
+    "retweet_count": 6,
+    "like_count": 12
+  },
+  {
+    "id": "2133275034580099488",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:17 +0000 2026",
+    "text": "RT @samecrowder: Agents have started working in production in 2026. They are generating an order of magnitude more trace data compared to a…",
+    "url": "https://x.com/hwchase17/status/2133275034580099488",
+    "retweet_count": 3,
+    "like_count": 15
+  },
+  {
+    "id": "2133275012073459824",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:11 +0000 2026",
+    "text": "RT @j_schottenstein: Announcing Raven - our first trained, state of the art Trajectory Model.\n\nif you hate writing online evals or you thin…",
+    "url": "https://x.com/hwchase17/status/2133275012073459824",
+    "retweet_count": 9,
+    "like_count": 19
+  },
+  {
+    "id": "2133274997338898634",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 18:56:08 +0000 2026",
+    "text": "RT @ankush_gola11: We launched our first model today!\n\nAs agents become more widely adopted, the volume of trace data they generate will on…",
+    "url": "https://x.com/hwchase17/status/2133274997338898634",
+    "retweet_count": 10,
+    "like_count": 23
+  },
+  {
+    "id": "2133239161914355901",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Wed Dec 16 16:33:44 +0000 2026",
+    "text": "P(doom) / P(orwell) is such a crisp framing",
+    "url": "https://x.com/soumithchintala/status/2133239161914355901",
+    "retweet_count": 42,
+    "like_count": 530
+  },
+  {
+    "id": "2133220068377157641",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Wed Dec 16 15:17:52 +0000 2026",
+    "text": "Ok, the independent numbers are in: Kimi remains open-weight king for now, but the new DeepSeek V4.1 still leads in efficiency.\n\nThe best open source model is still 106 days behind the proprietary models’ frontier. https://t.co/uqHrvhfvOu",
+    "url": "https://x.com/rasbt/status/2133220068377157641",
+    "retweet_count": 30,
+    "like_count": 412
+  },
+  {
     "id": "2133049126451544567",
     "handle": "simonw",
     "author": "Simon Willison",
@@ -7,8 +249,8 @@
     "created_at": "Wed Dec 16 03:58:36 +0000 2026",
     "text": "I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps",
     "url": "https://x.com/simonw/status/2133049126451544567",
-    "retweet_count": 8,
-    "like_count": 452
+    "retweet_count": 13,
+    "like_count": 793
   },
   {
     "id": "2133039793672176088",
@@ -40,8 +282,8 @@
     "created_at": "Wed Dec 16 02:27:36 +0000 2026",
     "text": "I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo https://t.co/kTA4bZTvHO",
     "url": "https://x.com/simonw/status/2133026223786012790",
-    "retweet_count": 10,
-    "like_count": 89
+    "retweet_count": 15,
+    "like_count": 118
   },
   {
     "id": "2132989227537453413",
@@ -84,8 +326,8 @@
     "created_at": "Tue Dec 15 22:02:11 +0000 2026",
     "text": "Good initiative in favor of open-source AI https://t.co/bf815xYKk7",
     "url": "https://x.com/rasbt/status/2132959432342421984",
-    "retweet_count": 56,
-    "like_count": 266
+    "retweet_count": 68,
+    "like_count": 350
   },
   {
     "id": "2132921480388423961",
@@ -172,8 +414,8 @@
     "created_at": "Tue Dec 15 17:50:00 +0000 2026",
     "text": "Honestly, I'd be curious to see how many of these AI-assisted cyberattacks could have been prevented by having half-decent security measures in place to begin with.\n\nI'd be much more concerned about well-funded groups with access to large GPU clusters and the resources to develop custom LLMs. \n\nAnd say we stopped releasing new open-weight LLMs tomorrow. My guess is that these well-funded groups would then just scale up even further and train their own LLMs from scratch.\n\nI.e., restricting open-weight and open-source would be more of a short-term band-aid that could make the whole issue worse in the long run.\n\nAlso, before we start regulating which LLMs we can run on our own computers, how about introducing some minimum cybersecurity requirements for the companies and institutions we entrust with our personal data?\n\nMaybe it's also time to look into and invest in cyber insurance and mandatory security checkups.",
     "url": "https://x.com/rasbt/status/2132895966264991800",
-    "retweet_count": 34,
-    "like_count": 359
+    "retweet_count": 44,
+    "like_count": 414
   },
   {
     "id": "2132890429586612701",
@@ -183,8 +425,8 @@
     "created_at": "Tue Dec 15 17:28:00 +0000 2026",
     "text": "AI is a spectrum, and most of it is building bridges (metaphorically, and sometimes literally)",
     "url": "https://x.com/rasbt/status/2132890429586612701",
-    "retweet_count": 14,
-    "like_count": 167
+    "retweet_count": 17,
+    "like_count": 191
   },
   {
     "id": "2132632977708593625",
@@ -195,7 +437,7 @@
     "text": "we're offering KL0 at negligible impact to throughput and at the same price; something you cannot find anywhere else.\nIt gives you much better RL stability and peace of mind!",
     "url": "https://x.com/soumithchintala/status/2132632977708593625",
     "retweet_count": 27,
-    "like_count": 445
+    "like_count": 449
   },
   {
     "id": "2132632533196251415",
@@ -216,8 +458,8 @@
     "created_at": "Tue Dec 15 00:23:04 +0000 2026",
     "text": "RT @tinkerapi: Tinker now trains with zero train-inference mismatch (KL0) on most models.\n\nTrainer and sampler produce bitwise-identical lo…",
     "url": "https://x.com/soumithchintala/status/2132632498031206488",
-    "retweet_count": 118,
-    "like_count": 1170
+    "retweet_count": 119,
+    "like_count": 1199
   },
   {
     "id": "2132631889890713613",
@@ -722,8 +964,8 @@
     "created_at": "Fri Dec 11 16:46:58 +0000 2026",
     "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
     "url": "https://x.com/karpathy/status/2131430554851811792",
-    "retweet_count": 324,
-    "like_count": 1915
+    "retweet_count": 325,
+    "like_count": 1917
   },
   {
     "id": "2131404621071413378",
@@ -800,7 +1042,7 @@
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
     "retweet_count": 683,
-    "like_count": 6138
+    "like_count": 6144
   },
   {
     "id": "2131132902088081901",
@@ -1294,7 +1536,7 @@
     "created_at": "Tue Nov 24 16:29:41 +0000 2026",
     "text": "Congrats to Prof. Yuke Zhu!! Princeton is so lucky to have you 🙌",
     "url": "https://x.com/DrJimFan/status/2125265607491047793",
-    "retweet_count": 9,
+    "retweet_count": 8,
     "like_count": 510
   },
   {
