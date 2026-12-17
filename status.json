@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T05:32:19Z",
-  "last_success_at": "2026-12-17T05:32:04Z",
-  "total_tweets": 184,
-  "this_run_usd": 0.002,
+  "updated_at": "2026-12-17T17:52:33Z",
+  "last_success_at": "2026-12-17T17:52:33Z",
+  "total_tweets": 201,
+  "this_run_usd": 0.0,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.4504,
-    "monthly_remaining_usd": 4.5496,
+    "monthly_used_usd": 0.4983,
+    "monthly_remaining_usd": 4.5017,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
@@ -14,7 +14,7 @@
     "allowed": true,
     "elapsed_days": 7,
     "allowed_cumulative_usd": 1.12,
-    "reason": "第 7 天累積上限 $1.1200，已用 $0.4474，放行"
+    "reason": "第 7 天累積上限 $1.1200，已用 $0.4983，放行"
   },
   "runs": [
     {
@@ -38,26 +38,26 @@
     {
       "handle": "rasbt",
       "start_date": "2026-12-16",
-      "fetched": 1,
-      "added": 0,
+      "fetched": 2,
+      "added": 1,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "hwchase17",
-      "start_date": "2026-12-16",
+      "start_date": "2026-12-17",
       "fetched": 20,
-      "added": 10,
+      "added": 15,
       "cost_usd": 0.0,
       "hit_cap": true,
       "state": "succeeded"
     },
     {
       "handle": "bcherny",
-      "start_date": "2026-12-12",
-      "fetched": 3,
-      "added": 2,
+      "start_date": "2026-12-17",
+      "fetched": 2,
+      "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -65,8 +65,8 @@
     {
       "handle": "simonw",
       "start_date": "2026-12-16",
-      "fetched": 2,
-      "added": 0,
+      "fetched": 3,
+      "added": 1,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -92,7 +92,7 @@
     {
       "handle": "DrJimFan",
       "start_date": "2026-11-24",
-      "fetched": 0,
+      "fetched": 1,
       "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
@@ -100,7 +100,7 @@
     }
   ],
   "warnings": [
-    "@hwchase17 本次抓滿 20 則上限（start=2026-12-16），可能截斷"
+    "@hwchase17 本次抓滿 20 則上限（start=2026-12-17），可能截斷"
   ],
   "sources": {
     "reddit-ai": {
@@ -111,30 +111,30 @@
     },
     "x-leaders": {
       "state": "succeeded",
-      "fetched": 30,
-      "added": 12,
+      "fetched": 32,
+      "added": 17,
       "cost_usd": 0.0,
-      "last_attempt_at": "2026-12-17T05:32:04Z",
-      "last_success_at": "2026-12-17T05:32:04Z"
+      "last_attempt_at": "2026-12-17T17:52:33Z",
+      "last_success_at": "2026-12-17T17:52:33Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2026-12-17T05:31:22Z"
+      "last_success_at": "2026-12-17T17:51:40Z"
     },
     "github-trending": {
       "state": "succeeded",
       "fetched": 24,
-      "last_success_at": "2026-12-17T05:31:22Z"
+      "last_success_at": "2026-12-17T17:51:40Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2026-12-17T05:31:22Z"
+      "last_success_at": "2026-12-17T17:51:40Z"
     }
   },
-  "total_feed_items": 447,
+  "total_feed_items": 499,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2026-12-17T05:31:27Z",
+  "free_sources_updated_at": "2026-12-17T17:51:45Z",
   "free_sources_warnings": []
 }
