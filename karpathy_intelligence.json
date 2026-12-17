@@ -1,5 +1,137 @@
 [
   {
+    "id": "2133415197184491975",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 04:13:14 +0000 2026",
+    "text": "RT @Zraic: The 450x cost reduction with raven-1 is interesting because it changes what’s economically practical for teams building agents.…",
+    "url": "https://x.com/hwchase17/status/2133415197184491975",
+    "retweet_count": 1,
+    "like_count": 5
+  },
+  {
+    "id": "2133401345713725951",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Thu Dec 17 03:18:12 +0000 2026",
+    "text": "RT @addyosmani: https://t.co/Snitu9xuYR",
+    "url": "https://x.com/bcherny/status/2133401345713725951",
+    "retweet_count": 487,
+    "like_count": 4634
+  },
+  {
+    "id": "2133385146942529738",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Thu Dec 17 02:13:50 +0000 2026",
+    "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+    "url": "https://x.com/bcherny/status/2133385146942529738",
+    "retweet_count": 239,
+    "like_count": 4497
+  },
+  {
+    "id": "2133379205060804890",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 01:50:13 +0000 2026",
+    "text": "RT @riferrei: Your AI agent works in the demo. Then it calls your tools in the wrong order, takes a different path on the next run, and may…",
+    "url": "https://x.com/hwchase17/status/2133379205060804890",
+    "retweet_count": 4,
+    "like_count": 9
+  },
+  {
+    "id": "2133372177164685506",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 01:22:17 +0000 2026",
+    "text": "RT @LangChain: LangSmith is the platform for building persistent agents!",
+    "url": "https://x.com/hwchase17/status/2133372177164685506",
+    "retweet_count": 1,
+    "like_count": 16
+  },
+  {
+    "id": "2133372162866360709",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 01:22:14 +0000 2026",
+    "text": "RT @JustRouzbeh: Nice early Christmas gift from OpenRouter and LangChain. No more burning frontier tokens just to catch a bad tool call 🎄",
+    "url": "https://x.com/hwchase17/status/2133372162866360709",
+    "retweet_count": 4,
+    "like_count": 8
+  },
+  {
+    "id": "2133372144226861318",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 01:22:09 +0000 2026",
+    "text": "RT @FaroukAdeleke3: every serious company will be training their own decision models\nhttps://t.co/ccCaQPiKLa",
+    "url": "https://x.com/hwchase17/status/2133372144226861318",
+    "retweet_count": 2,
+    "like_count": 19
+  },
+  {
+    "id": "2133359788809687425",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 00:33:04 +0000 2026",
+    "text": "RT @dadhalfdev: Why is nobody talking about this?\n\nContext Engineering is solved!",
+    "url": "https://x.com/hwchase17/status/2133359788809687425",
+    "retweet_count": 6,
+    "like_count": 63
+  },
+  {
+    "id": "2133358048437760155",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 00:26:09 +0000 2026",
+    "text": "RT @pmehra23: Potential PMF here fosho - product model fit. I could sway to model market fit too…\n\nRegardless, I find that 50% of my recent…",
+    "url": "https://x.com/hwchase17/status/2133358048437760155",
+    "retweet_count": 2,
+    "like_count": 1
+  },
+  {
+    "id": "2133321597578846368",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 22:01:18 +0000 2026",
+    "text": "persistent agents!!!",
+    "url": "https://x.com/hwchase17/status/2133321597578846368",
+    "retweet_count": 4,
+    "like_count": 62
+  },
+  {
+    "id": "2133321465781215355",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 22:00:47 +0000 2026",
+    "text": "RT @sydneyrunkle: the @OpenAI report released yesterday claims \"2027 will be the year of agentic enterprises\"\n\nit also says those enterpris…",
+    "url": "https://x.com/hwchase17/status/2133321465781215355",
+    "retweet_count": 8,
+    "like_count": 55
+  },
+  {
+    "id": "2133318919318585751",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Wed Dec 16 21:50:40 +0000 2026",
+    "text": "RT @OpenRouter: raven-1 is now free on OpenRouter through Dec 31. \n\nGo eval all your agent runs https://t.co/hsIfh8FoYm",
+    "url": "https://x.com/hwchase17/status/2133318919318585751",
+    "retweet_count": 18,
+    "like_count": 171
+  },
+  {
     "id": "2133287596910580105",
     "handle": "hwchase17",
     "author": "Harrison Chase",
@@ -7,8 +139,8 @@
     "created_at": "Wed Dec 16 19:46:12 +0000 2026",
     "text": "RT @TheOnePano: We’re going to see more and more of these cheaper, specialised models. Exciting times ahead!",
     "url": "https://x.com/hwchase17/status/2133287596910580105",
-    "retweet_count": 2,
-    "like_count": 6
+    "retweet_count": 3,
+    "like_count": 7
   },
   {
     "id": "2133287555441549799",
@@ -18,8 +150,8 @@
     "created_at": "Wed Dec 16 19:46:02 +0000 2026",
     "text": "RT @JessicaOu: cheaper evals so you can eval every agent run!",
     "url": "https://x.com/hwchase17/status/2133287555441549799",
-    "retweet_count": 5,
-    "like_count": 7
+    "retweet_count": 6,
+    "like_count": 14
   },
   {
     "id": "2133286661073346658",
@@ -29,8 +161,8 @@
     "created_at": "Wed Dec 16 19:42:29 +0000 2026",
     "text": "RT @JustRouzbeh: This plus raven-1 from today is a nice combo. raven-1 runs as an online evaluator on every trace in LangSmith, and if it f…",
     "url": "https://x.com/hwchase17/status/2133286661073346658",
-    "retweet_count": 3,
-    "like_count": 8
+    "retweet_count": 5,
+    "like_count": 9
   },
   {
     "id": "2133286494274306390",
@@ -40,8 +172,8 @@
     "created_at": "Wed Dec 16 19:41:49 +0000 2026",
     "text": "RT @LiamBush20: LangChain is in the model game now!\n\nraven-1 is a Trajectory Model, a new class of model\nIt's 450x cheaper than Opus 5.5 an…",
     "url": "https://x.com/hwchase17/status/2133286494274306390",
-    "retweet_count": 10,
-    "like_count": 22
+    "retweet_count": 11,
+    "like_count": 37
   },
   {
     "id": "2133283537751245144",
@@ -51,8 +183,8 @@
     "created_at": "Wed Dec 16 19:30:04 +0000 2026",
     "text": "RT @LangChain: Agent trajectories now run to millions of tokens. That's past most context windows, which makes them really hard to eval.\n\nW…",
     "url": "https://x.com/hwchase17/status/2133283537751245144",
-    "retweet_count": 5,
-    "like_count": 16
+    "retweet_count": 6,
+    "like_count": 30
   },
   {
     "id": "2133275266592251939",
@@ -63,7 +195,7 @@
     "text": "RT @PigeonDeskAI: raven-1 🔥: Launched a trajectory model for evaluating agents in production, with 90% of Opus 5.5’s eval accuracy at ~450×…",
     "url": "https://x.com/hwchase17/status/2133275266592251939",
     "retweet_count": 1,
-    "like_count": 3
+    "like_count": 4
   },
   {
     "id": "2133275253652791725",
@@ -73,8 +205,8 @@
     "created_at": "Wed Dec 16 18:57:09 +0000 2026",
     "text": "RT @waxcredit: Code is cheap. Now evals are too.",
     "url": "https://x.com/hwchase17/status/2133275253652791725",
-    "retweet_count": 3,
-    "like_count": 3
+    "retweet_count": 4,
+    "like_count": 6
   },
   {
     "id": "2133275240528810256",
@@ -85,7 +217,7 @@
     "text": "RT @JustRouzbeh: Small teams usually don't have anyone whose job is evals, so they just never get done. Having it right next to the traces…",
     "url": "https://x.com/hwchase17/status/2133275240528810256",
     "retweet_count": 2,
-    "like_count": 7
+    "like_count": 8
   },
   {
     "id": "2133275224980484128",
@@ -106,8 +238,8 @@
     "created_at": "Wed Dec 16 18:56:59 +0000 2026",
     "text": "RT @arjunnatarajan_: Our brilliant minds @veryboldbagel and @nickhollon10 have built an amazing model, specifically tuned to analyze trajec…",
     "url": "https://x.com/hwchase17/status/2133275211244175675",
-    "retweet_count": 2,
-    "like_count": 5
+    "retweet_count": 3,
+    "like_count": 8
   },
   {
     "id": "2133275185600192528",
@@ -227,8 +359,8 @@
     "created_at": "Wed Dec 16 16:33:44 +0000 2026",
     "text": "P(doom) / P(orwell) is such a crisp framing",
     "url": "https://x.com/soumithchintala/status/2133239161914355901",
-    "retweet_count": 42,
-    "like_count": 530
+    "retweet_count": 57,
+    "like_count": 806
   },
   {
     "id": "2133220068377157641",
@@ -238,8 +370,8 @@
     "created_at": "Wed Dec 16 15:17:52 +0000 2026",
     "text": "Ok, the independent numbers are in: Kimi remains open-weight king for now, but the new DeepSeek V4.1 still leads in efficiency.\n\nThe best open source model is still 106 days behind the proprietary models’ frontier. https://t.co/uqHrvhfvOu",
     "url": "https://x.com/rasbt/status/2133220068377157641",
-    "retweet_count": 30,
-    "like_count": 412
+    "retweet_count": 41,
+    "like_count": 539
   },
   {
     "id": "2133049126451544567",
@@ -249,8 +381,8 @@
     "created_at": "Wed Dec 16 03:58:36 +0000 2026",
     "text": "I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps",
     "url": "https://x.com/simonw/status/2133049126451544567",
-    "retweet_count": 13,
-    "like_count": 793
+    "retweet_count": 15,
+    "like_count": 890
   },
   {
     "id": "2133039793672176088",
@@ -283,7 +415,7 @@
     "text": "I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo https://t.co/kTA4bZTvHO",
     "url": "https://x.com/simonw/status/2133026223786012790",
     "retweet_count": 15,
-    "like_count": 118
+    "like_count": 127
   },
   {
     "id": "2132989227537453413",
@@ -964,8 +1096,8 @@
     "created_at": "Fri Dec 11 16:46:58 +0000 2026",
     "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
     "url": "https://x.com/karpathy/status/2131430554851811792",
-    "retweet_count": 325,
-    "like_count": 1917
+    "retweet_count": 326,
+    "like_count": 1919
   },
   {
     "id": "2131404621071413378",
@@ -1041,8 +1173,8 @@
     "created_at": "Thu Dec 10 23:09:12 +0000 2026",
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-    "retweet_count": 683,
-    "like_count": 6144
+    "retweet_count": 684,
+    "like_count": 6147
   },
   {
     "id": "2131132902088081901",

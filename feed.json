@@ -1,7 +1,754 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T20:58:50Z",
+  "generated_at": "2026-12-17T05:32:19Z",
   "items": [
+    {
+      "id": "x:2133415197184491975",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133415197184491975",
+      "title": {
+        "original": "RT @Zraic: The 450x cost reduction with raven-1 is interesting because it changes what’s e...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @Zraic: The 450x cost reduction with raven-1 is interesting because it changes what’s economically practical for teams building agents.…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:2ec3b62e1f49b4fb"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-17T04:13:14Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 1,
+        "like_count": 5
+      },
+      "source_metadata": {
+        "tweet_id": "2133415197184491975",
+        "handle": "hwchase17",
+        "raw_created_at": "Thu Dec 17 04:13:14 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133401345713725951",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@bcherny)",
+      "canonical_url": "https://x.com/bcherny/status/2133401345713725951",
+      "title": {
+        "original": "RT @addyosmani: https://t.co/Snitu9xuYR",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @addyosmani: https://t.co/Snitu9xuYR",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:6a105c1039bbe731"
+      },
+      "authors": [
+        "Boris Cherny"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+      "published_at": "2026-12-17T03:18:12Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "bcherny"
+      ],
+      "metrics": {
+        "retweet_count": 487,
+        "like_count": 4634
+      },
+      "source_metadata": {
+        "tweet_id": "2133401345713725951",
+        "handle": "bcherny",
+        "raw_created_at": "Thu Dec 17 03:18:12 +0000 2026"
+      }
+    },
+    {
+      "id": "rss:latent-space:f6dbfece3969",
+      "source_id": "rss-latent-space",
+      "source_type": "article",
+      "source_name": "Latent Space",
+      "canonical_url": "https://latent.space/p/dyno/",
+      "title": {
+        "original": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:f583529650b5c9f8"
+      },
+      "authors": [
+        "Latent.Space"
+      ],
+      "avatar": null,
+      "published_at": "2026-12-17T02:22:56Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "article",
+        "latent-space"
+      ],
+      "metrics": {},
+      "source_metadata": {
+        "feed_id": "latent-space",
+        "feed_url": "https://www.latent.space/feed"
+      }
+    },
+    {
+      "id": "x:2133385146942529738",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@bcherny)",
+      "canonical_url": "https://x.com/bcherny/status/2133385146942529738",
+      "title": {
+        "original": "As models have gotten smarter, a new thing I have noticed is people on the team deferring ...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:0c76f8c6eb2155fa"
+      },
+      "authors": [
+        "Boris Cherny"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+      "published_at": "2026-12-17T02:13:50Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "bcherny"
+      ],
+      "metrics": {
+        "retweet_count": 239,
+        "like_count": 4497
+      },
+      "source_metadata": {
+        "tweet_id": "2133385146942529738",
+        "handle": "bcherny",
+        "raw_created_at": "Thu Dec 17 02:13:50 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133379205060804890",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133379205060804890",
+      "title": {
+        "original": "RT @riferrei: Your AI agent works in the demo. Then it calls your tools in the wrong order...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @riferrei: Your AI agent works in the demo. Then it calls your tools in the wrong order, takes a different path on the next run, and may…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:5ee9732d96456110"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-17T01:50:13Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 4,
+        "like_count": 9
+      },
+      "source_metadata": {
+        "tweet_id": "2133379205060804890",
+        "handle": "hwchase17",
+        "raw_created_at": "Thu Dec 17 01:50:13 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133372177164685506",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133372177164685506",
+      "title": {
+        "original": "RT @LangChain: LangSmith is the platform for building persistent agents!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @LangChain: LangSmith is the platform for building persistent agents!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3e6fecfa2261b38f"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-17T01:22:17Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 1,
+        "like_count": 16
+      },
+      "source_metadata": {
+        "tweet_id": "2133372177164685506",
+        "handle": "hwchase17",
+        "raw_created_at": "Thu Dec 17 01:22:17 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133372162866360709",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133372162866360709",
+      "title": {
+        "original": "RT @JustRouzbeh: Nice early Christmas gift from OpenRouter and LangChain. No more burning ...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @JustRouzbeh: Nice early Christmas gift from OpenRouter and LangChain. No more burning frontier tokens just to catch a bad tool call 🎄",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:8f7ebde7714c683f"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-17T01:22:14Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 4,
+        "like_count": 8
+      },
+      "source_metadata": {
+        "tweet_id": "2133372162866360709",
+        "handle": "hwchase17",
+        "raw_created_at": "Thu Dec 17 01:22:14 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133372144226861318",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133372144226861318",
+      "title": {
+        "original": "RT @FaroukAdeleke3: every serious company will be training their own decision models",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @FaroukAdeleke3: every serious company will be training their own decision models\nhttps://t.co/ccCaQPiKLa",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:fbbe3dd5a199a0bb"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-17T01:22:09Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 2,
+        "like_count": 19
+      },
+      "source_metadata": {
+        "tweet_id": "2133372144226861318",
+        "handle": "hwchase17",
+        "raw_created_at": "Thu Dec 17 01:22:09 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133359788809687425",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133359788809687425",
+      "title": {
+        "original": "RT @dadhalfdev: Why is nobody talking about this?",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @dadhalfdev: Why is nobody talking about this?\n\nContext Engineering is solved!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:93fda1c7917ae938"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-17T00:33:04Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 6,
+        "like_count": 63
+      },
+      "source_metadata": {
+        "tweet_id": "2133359788809687425",
+        "handle": "hwchase17",
+        "raw_created_at": "Thu Dec 17 00:33:04 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133358048437760155",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133358048437760155",
+      "title": {
+        "original": "RT @pmehra23: Potential PMF here fosho - product model fit. I could sway to model market f...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @pmehra23: Potential PMF here fosho - product model fit. I could sway to model market fit too…\n\nRegardless, I find that 50% of my recent…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:32abd22eb1657f74"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-17T00:26:09Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 2,
+        "like_count": 1
+      },
+      "source_metadata": {
+        "tweet_id": "2133358048437760155",
+        "handle": "hwchase17",
+        "raw_created_at": "Thu Dec 17 00:26:09 +0000 2026"
+      }
+    },
+    {
+      "id": "reddit:1ymp1p3",
+      "source_id": "reddit-ai",
+      "source_type": "community",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/strata_devs_in_action/",
+      "title": {
+        "original": "Strata devs in action",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/strata_devs_in_action/",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e4e790c3c59d9ae9"
+      },
+      "authors": [
+        "jslominski"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-17T00:22:39Z",
+      "first_seen_at": "2026-12-17T05:32:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 112,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1ymp1p3"
+      }
+    },
+    {
+      "id": "reddit:1ymnxkb",
+      "source_id": "reddit-ai",
+      "source_type": "community",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymnxkb/we_served_deepseek_v4_pro_16t_across_11_gpus_in_7/",
+      "title": {
+        "original": "We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 countries over the public internet at 17.8 tok/s (open source)",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "We just served DeepSeek V4 Pro, a 1.6T-parameter model, pipelined across 11 RTX PRO 6000s in 7 European countries, connected only through the public internet. It ran at a median of 17.8 tok/s per stream, at the checkpoint's native precision. We did the same with MiMo-V2.6-Pro (1.02T) on 8 GPUs across 4 countries at 26.6 tok/s. DeepSeek V4 Flash, a smaller mo...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:47975309a1be0716"
+      },
+      "authors": [
+        "erfan_mhi"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-16T23:32:47Z",
+      "first_seen_at": "2026-12-17T05:32:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 399,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1ymnxkb"
+      }
+    },
+    {
+      "id": "reddit:1ymn6dc",
+      "source_id": "reddit-ai",
+      "source_type": "community",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1ymn6dc/llms_are_much_better_at_natively_reading_and/",
+      "title": {
+        "original": "LLMs are much better at natively reading and writing weights now [R]",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Weight space programming is essentially gene editing for LLMs, but this kind of math is heavy for an LLM to get right all the time. Results have been decent but not great. So we asked what happens when you give it a toolkit with all the math primitives it needs. The biggest wins: * Both Haiku and Sonnet with our toolkit came out ahead of Opus on several benc...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:b840175133fadbb1"
+      },
+      "authors": [
+        "punkyrockypocky"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-16T22:57:46Z",
+      "first_seen_at": "2026-12-17T05:32:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 8,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1ymn6dc"
+      }
+    },
+    {
+      "id": "reddit:1ymmzib",
+      "source_id": "reddit-ai",
+      "source_type": "community",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1ymmzib/iclr_decisions_d/",
+      "title": {
+        "original": "ICLR decisions [D]",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "They should be released by AoE on 16 Dec. Time now is https://time.is/Anywhere\\_on\\_Earth At the time of posting, it could officially be any time in the next \\~13 hours. However, it seems common these days for the decisions to be up to 24 hours late. It's sometimes been noticed that you can see the decisions on the OpenReview platform by looking at the submi...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:6c730e76d44e19d5"
+      },
+      "authors": [
+        "tfburns"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-16T22:48:52Z",
+      "first_seen_at": "2026-12-17T05:32:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 27,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1ymmzib"
+      }
+    },
+    {
+      "id": "x:2133321597578846368",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133321597578846368",
+      "title": {
+        "original": "persistent agents!!!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "persistent agents!!!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:f7da164217731199"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-16T22:01:18Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 4,
+        "like_count": 62
+      },
+      "source_metadata": {
+        "tweet_id": "2133321597578846368",
+        "handle": "hwchase17",
+        "raw_created_at": "Wed Dec 16 22:01:18 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133321465781215355",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133321465781215355",
+      "title": {
+        "original": "RT @sydneyrunkle: the @OpenAI report released yesterday claims \"2027 will be the year of a...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @sydneyrunkle: the @OpenAI report released yesterday claims \"2027 will be the year of agentic enterprises\"\n\nit also says those enterpris…",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:01a2303580b419fe"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-16T22:00:47Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 8,
+        "like_count": 55
+      },
+      "source_metadata": {
+        "tweet_id": "2133321465781215355",
+        "handle": "hwchase17",
+        "raw_created_at": "Wed Dec 16 22:00:47 +0000 2026"
+      }
+    },
+    {
+      "id": "x:2133318919318585751",
+      "source_id": "x-leaders",
+      "source_type": "post",
+      "source_name": "X (@hwchase17)",
+      "canonical_url": "https://x.com/hwchase17/status/2133318919318585751",
+      "title": {
+        "original": "RT @OpenRouter: raven-1 is now free on OpenRouter through Dec 31. ",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "RT @OpenRouter: raven-1 is now free on OpenRouter through Dec 31. \n\nGo eval all your agent runs https://t.co/hsIfh8FoYm",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4794c736a445405e"
+      },
+      "authors": [
+        "Harrison Chase"
+      ],
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "published_at": "2026-12-16T21:50:40Z",
+      "first_seen_at": "2026-12-17T05:31:27Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
+      "tags": [
+        "x",
+        "hwchase17"
+      ],
+      "metrics": {
+        "retweet_count": 18,
+        "like_count": 171
+      },
+      "source_metadata": {
+        "tweet_id": "2133318919318585751",
+        "handle": "hwchase17",
+        "raw_created_at": "Wed Dec 16 21:50:40 +0000 2026"
+      }
+    },
+    {
+      "id": "reddit:1ymkpxl",
+      "source_id": "reddit-ai",
+      "source_type": "community",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymkpxl/llamacpp_v120_released/",
+      "title": {
+        "original": "llama.cpp v1.2.0 released!",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "https://www.reddit.com/r/LocalLLaMA/comments/1ymkpxl/llamacpp_v120_released/",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:dadfc1edbce732cf"
+      },
+      "authors": [
+        "genpfault"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-16T21:09:22Z",
+      "first_seen_at": "2026-12-17T05:32:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 198,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1ymkpxl"
+      }
+    },
     {
       "id": "rss:deepmind-blog:f2fa605e58ec",
       "source_id": "rss-deepmind-blog",
@@ -29,7 +776,7 @@
       "avatar": null,
       "published_at": "2026-12-16T20:03:38Z",
       "first_seen_at": "2026-12-16T20:57:49Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -67,14 +814,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T19:46:12Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
-        "retweet_count": 2,
-        "like_count": 6
+        "retweet_count": 3,
+        "like_count": 7
       },
       "source_metadata": {
         "tweet_id": "2133287596910580105",
@@ -109,14 +856,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T19:46:02Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
-        "retweet_count": 5,
-        "like_count": 7
+        "retweet_count": 6,
+        "like_count": 14
       },
       "source_metadata": {
         "tweet_id": "2133287555441549799",
@@ -151,14 +898,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T19:42:29Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
-        "retweet_count": 3,
-        "like_count": 8
+        "retweet_count": 5,
+        "like_count": 9
       },
       "source_metadata": {
         "tweet_id": "2133286661073346658",
@@ -193,14 +940,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T19:41:49Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
-        "retweet_count": 10,
-        "like_count": 22
+        "retweet_count": 11,
+        "like_count": 37
       },
       "source_metadata": {
         "tweet_id": "2133286494274306390",
@@ -235,14 +982,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T19:30:04Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
-        "retweet_count": 5,
-        "like_count": 16
+        "retweet_count": 6,
+        "like_count": 30
       },
       "source_metadata": {
         "tweet_id": "2133283537751245144",
@@ -277,14 +1024,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T18:57:12Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
         "retweet_count": 1,
-        "like_count": 3
+        "like_count": 4
       },
       "source_metadata": {
         "tweet_id": "2133275266592251939",
@@ -319,14 +1066,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T18:57:09Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
-        "retweet_count": 3,
-        "like_count": 3
+        "retweet_count": 4,
+        "like_count": 6
       },
       "source_metadata": {
         "tweet_id": "2133275253652791725",
@@ -361,14 +1108,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T18:57:06Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
         "retweet_count": 2,
-        "like_count": 7
+        "like_count": 8
       },
       "source_metadata": {
         "tweet_id": "2133275240528810256",
@@ -403,7 +1150,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T18:57:02Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
@@ -445,14 +1192,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
       "published_at": "2026-12-16T18:56:59Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "hwchase17"
       ],
       "metrics": {
-        "retweet_count": 2,
-        "like_count": 5
+        "retweet_count": 3,
+        "like_count": 8
       },
       "source_metadata": {
         "tweet_id": "2133275211244175675",
@@ -907,14 +1654,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
       "published_at": "2026-12-16T16:33:44Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "soumithchintala"
       ],
       "metrics": {
-        "retweet_count": 42,
-        "like_count": 530
+        "retweet_count": 57,
+        "like_count": 806
       },
       "source_metadata": {
         "tweet_id": "2133239161914355901",
@@ -949,7 +1696,7 @@
       "avatar": null,
       "published_at": "2026-12-16T16:00:35Z",
       "first_seen_at": "2026-12-16T20:57:49Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -987,19 +1734,101 @@
       "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
       "published_at": "2026-12-16T15:17:52Z",
       "first_seen_at": "2026-12-16T20:57:54Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "rasbt"
       ],
       "metrics": {
-        "retweet_count": 30,
-        "like_count": 412
+        "retweet_count": 41,
+        "like_count": 539
       },
       "source_metadata": {
         "tweet_id": "2133220068377157641",
         "handle": "rasbt",
         "raw_created_at": "Wed Dec 16 15:17:52 +0000 2026"
+      }
+    },
+    {
+      "id": "reddit:1yma826",
+      "source_id": "reddit-ai",
+      "source_type": "community",
+      "source_name": "Reddit r/MachineLearning",
+      "canonical_url": "https://www.reddit.com/r/MachineLearning/comments/1yma826/a_fundamental_limitation_of_transformers_the_lack/",
+      "title": {
+        "original": "A fundamental limitation of Transformers: the lack of latent memory recurrence [D]",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "I’m not going to talk about the usual limitations of Transformers such as how more reasoning steps mean more latency, energy consumption and cost or how a longer context window isn’t equivalent to learning from experience. I want to talk about one of the geekier, more technical limitations, but perhaps also one of the most interesting & relevant ones. ![img]...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:f04ded422c60c8e3"
+      },
+      "authors": [
+        "Typical-Scene-5794"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-16T13:57:46Z",
+      "first_seen_at": "2026-12-17T05:32:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
+      "tags": [
+        "reddit",
+        "MachineLearning"
+      ],
+      "metrics": {
+        "upvotes": 57,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "MachineLearning",
+        "post_id": "1yma826"
+      }
+    },
+    {
+      "id": "reddit:1ym7vtm",
+      "source_id": "reddit-ai",
+      "source_type": "community",
+      "source_name": "Reddit r/LocalLLaMA",
+      "canonical_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ym7vtm/new_us_bill_plans_to_hold_open_weight_developers/",
+      "title": {
+        "original": "New US bill plans to hold open weight developers permanently liable for any damages committed with the models, even if fine-tuned",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "From Lukasz Olejnik, a cybersecurity and technology researcher: >The U.S. SAFE AI Act is a de facto ban on open-weight AI models. The original creator stays fully responsible for damages, even for unintended harm caused by a third party's fine-tuning. The bill explicitly prohibits excluding this liability by contract. Since released weights cannot be recalle...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:afa4072fbff5dd46"
+      },
+      "authors": [
+        "citrusalex"
+      ],
+      "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
+      "published_at": "2026-12-16T11:57:03Z",
+      "first_seen_at": "2026-12-17T05:32:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
+      "tags": [
+        "reddit",
+        "LocalLLaMA"
+      ],
+      "metrics": {
+        "upvotes": 1362,
+        "comments": 0
+      },
+      "source_metadata": {
+        "subreddit": "LocalLLaMA",
+        "post_id": "1ym7vtm"
       }
     },
     {
@@ -1029,22 +1858,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 170,
-        "total_stars": 10843
+        "stars_today": 173,
+        "total_stars": 11000
       },
       "source_metadata": {
         "repo": "jamwithai/production-agentic-rag-course",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 2
       }
     },
@@ -1075,7 +1904,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -1083,14 +1912,14 @@
       ],
       "metrics": {
         "stars_today": 6,
-        "total_stars": 3338
+        "total_stars": 3405
       },
       "source_metadata": {
         "repo": "vllm-project/vllm-ascend",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 3
       }
     },
@@ -1121,22 +1950,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 51,
-        "total_stars": 9038
+        "stars_today": 54,
+        "total_stars": 9044
       },
       "source_metadata": {
         "repo": "beenuar/AiSOC",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 4
       }
     },
@@ -1167,22 +1996,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 203,
-        "total_stars": 43829
+        "stars_today": 221,
+        "total_stars": 43858
       },
       "source_metadata": {
         "repo": "wshobson/agents",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 5
       }
     },
@@ -1213,22 +2042,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 14,
-        "total_stars": 20765
+        "stars_today": 9,
+        "total_stars": 20780
       },
       "source_metadata": {
         "repo": "wagtail/wagtail",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 6
       }
     },
@@ -1259,22 +2088,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 181,
-        "total_stars": 38307
+        "stars_today": 196,
+        "total_stars": 38324
       },
       "source_metadata": {
         "repo": "anthropics/knowledge-work-plugins",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 7
       }
     },
@@ -1305,7 +2134,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -1313,14 +2142,14 @@
       ],
       "metrics": {
         "stars_today": 166,
-        "total_stars": 4444
+        "total_stars": 4495
       },
       "source_metadata": {
         "repo": "ardia-browser/ardia",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 3
       }
     },
@@ -1351,7 +2180,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -1359,14 +2188,14 @@
       ],
       "metrics": {
         "stars_today": 191,
-        "total_stars": 33563
+        "total_stars": 33638
       },
       "source_metadata": {
         "repo": "t8y2/dbx",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 4
       }
     },
@@ -1397,7 +2226,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -1405,14 +2234,14 @@
       ],
       "metrics": {
         "stars_today": 65,
-        "total_stars": 26674
+        "total_stars": 26698
       },
       "source_metadata": {
         "repo": "CapSoftware/Cap",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 5
       }
     },
@@ -1443,22 +2272,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "rust"
       ],
       "metrics": {
-        "stars_today": 22,
-        "total_stars": 11160
+        "stars_today": 21,
+        "total_stars": 11163
       },
       "source_metadata": {
         "repo": "serde-rs/serde",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 7
       }
     },
@@ -1489,22 +2318,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "rust"
       ],
       "metrics": {
-        "stars_today": 234,
-        "total_stars": 135804
+        "stars_today": 237,
+        "total_stars": 135868
       },
       "source_metadata": {
         "repo": "rustdesk/rustdesk",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 8
       }
     },
@@ -1535,22 +2364,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 16,
-        "total_stars": 30439
+        "stars_today": 14,
+        "total_stars": 30440
       },
       "source_metadata": {
         "repo": "jitsi/jitsi-meet",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 4
       }
     },
@@ -1581,7 +2410,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -1596,7 +2425,7 @@
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 5
       }
     },
@@ -1627,22 +2456,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 84,
-        "total_stars": 2353
+        "stars_today": 82,
+        "total_stars": 2376
       },
       "source_metadata": {
         "repo": "sqfcyily/deva",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 6
       }
     },
@@ -1673,7 +2502,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -1681,14 +2510,14 @@
       ],
       "metrics": {
         "stars_today": 4,
-        "total_stars": 21430
+        "total_stars": 21431
       },
       "source_metadata": {
         "repo": "elastic/kibana",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 7
       }
     },
@@ -1760,7 +2589,7 @@
       "avatar": null,
       "published_at": "2026-12-16T05:10:37Z",
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "latent-space"
@@ -1839,14 +2668,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
       "published_at": "2026-12-16T03:58:36Z",
       "first_seen_at": "2026-12-16T11:37:05Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "simonw"
       ],
       "metrics": {
-        "retweet_count": 13,
-        "like_count": 793
+        "retweet_count": 15,
+        "like_count": 890
       },
       "source_metadata": {
         "tweet_id": "2133049126451544567",
@@ -2006,14 +2835,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
       "published_at": "2026-12-16T02:27:36Z",
       "first_seen_at": "2026-12-16T11:37:05Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "simonw"
       ],
       "metrics": {
         "retweet_count": 15,
-        "like_count": 118
+        "like_count": 127
       },
       "source_metadata": {
         "tweet_id": "2133026223786012790",
@@ -2131,7 +2960,7 @@
       "avatar": null,
       "published_at": "2026-12-16T00:00:00Z",
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "openai-news"
@@ -2169,7 +2998,7 @@
       "avatar": null,
       "published_at": "2026-12-16T00:00:00Z",
       "first_seen_at": "2026-12-16T20:57:49Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "openai-news"
@@ -2178,6 +3007,306 @@
       "source_metadata": {
         "feed_id": "openai-news",
         "feed_url": "https://openai.com/news/rss.xml"
+      }
+    },
+    {
+      "id": "hf-paper:2612.26709",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.26709",
+      "title": {
+        "original": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld,...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:e4187e900e7d167c"
+      },
+      "authors": [
+        "Yaqi Zhao",
+        "Zeyue Tian",
+        "Lin Wang",
+        "Mingzhe Zheng",
+        "Mengtian Li"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 2
+      },
+      "source_metadata": {
+        "paper_id": "2612.26709"
+      }
+    },
+    {
+      "id": "hf-paper:2612.26255",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.26255",
+      "title": {
+        "original": "JevAgent: Bringing Decision Models into Agent Systems",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:7b8d7b591707e977"
+      },
+      "authors": [
+        "Tao Zhang",
+        "Ziqi Zhang",
+        "Zongyang Ma",
+        "Kang Rong",
+        "Yuxin Yang"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 0
+      },
+      "source_metadata": {
+        "paper_id": "2612.26255"
+      }
+    },
+    {
+      "id": "hf-paper:2612.27215",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.27215",
+      "title": {
+        "original": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:48fd404a7c40de7f"
+      },
+      "authors": [
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu",
+        "Julius Berner",
+        "Amirmojtaba Sabour"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 1
+      },
+      "source_metadata": {
+        "paper_id": "2612.27215"
+      }
+    },
+    {
+      "id": "hf-paper:2612.25838",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.25838",
+      "title": {
+        "original": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:cc7dc7293c671adf"
+      },
+      "authors": [
+        "Arjhun Swaminathan",
+        "Alex Kreischer",
+        "Justin Szczepaniak",
+        "Joel Naoki Christoph"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 1
+      },
+      "source_metadata": {
+        "paper_id": "2612.25838"
+      }
+    },
+    {
+      "id": "hf-paper:2612.26190",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.26190",
+      "title": {
+        "original": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected vid...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:1dffd504227ca11e"
+      },
+      "authors": [
+        "Seohyun Lee",
+        "Dohwan Ko",
+        "Jihwan Park",
+        "Jinyoung Park",
+        "Sihyeon Kim"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 16
+      },
+      "source_metadata": {
+        "paper_id": "2612.26190"
+      }
+    },
+    {
+      "id": "hf-paper:2612.25663",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.25663",
+      "title": {
+        "original": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, to...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:c2739ec44051b3b2"
+      },
+      "authors": [
+        "Chengzhi Liu",
+        "Zhuo Liu",
+        "Yichen Guo",
+        "Yanqing Liu",
+        "Yuxiang Lai"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 2
+      },
+      "source_metadata": {
+        "paper_id": "2612.25663"
+      }
+    },
+    {
+      "id": "hf-paper:2612.26079",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.26079",
+      "title": {
+        "original": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embo...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:60f8b4955ee98c88"
+      },
+      "authors": [
+        "Tongxu Luo",
+        "Jiaxi Bi",
+        "Zilong Huang",
+        "Yuxuan Cheng",
+        "Chenglong Shi"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 11
+      },
+      "source_metadata": {
+        "paper_id": "2612.26079"
       }
     },
     {
@@ -2219,6 +3348,48 @@
       "source_metadata": {
         "subreddit": "LocalLLaMA",
         "post_id": "1yluxs5"
+      }
+    },
+    {
+      "id": "hf-paper:2612.25599",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.25599",
+      "title": {
+        "original": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:5320be7f223f91b3"
+      },
+      "authors": [
+        "Siqi Zhu",
+        "Zhanyang Jin",
+        "Suozhi Huang",
+        "Jiaxuan You"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-15T23:06:26Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 3
+      },
+      "source_metadata": {
+        "paper_id": "2612.25599"
       }
     },
     {
@@ -2374,7 +3545,7 @@
       "avatar": null,
       "published_at": "2026-12-15T21:51:03Z",
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "latent-space"
@@ -2546,22 +3717,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "rust"
       ],
       "metrics": {
-        "stars_today": 830,
-        "total_stars": 2509
+        "stars_today": 825,
+        "total_stars": 2709
       },
       "source_metadata": {
         "repo": "danieldaeschle/rusty-teams",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 1
       }
     },
@@ -2822,22 +3993,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 109,
-        "total_stars": 36757
+        "stars_today": 120,
+        "total_stars": 36787
       },
       "source_metadata": {
         "repo": "motiondivision/motion",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 3
       }
     },
@@ -2868,22 +4039,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 62,
-        "total_stars": 15293
+        "stars_today": 59,
+        "total_stars": 15309
       },
       "source_metadata": {
         "repo": "konvajs/konva",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 8
       }
     },
@@ -3206,7 +4377,7 @@
       "avatar": null,
       "published_at": "2026-12-15T18:01:30Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -3286,7 +4457,7 @@
       "avatar": null,
       "published_at": "2026-12-15T18:00:00Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "openai-news"
@@ -3324,7 +4495,7 @@
       "avatar": null,
       "published_at": "2026-12-15T18:00:00Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "openai-news"
@@ -3362,7 +4533,7 @@
       "avatar": null,
       "published_at": "2026-12-15T17:53:30Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -3730,7 +4901,7 @@
       "avatar": null,
       "published_at": "2026-12-15T09:55:26Z",
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -3768,7 +4939,7 @@
       "avatar": null,
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "openai-news"
@@ -3806,7 +4977,7 @@
       "avatar": null,
       "published_at": "2026-12-15T07:03:53Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "latent-space"
@@ -3844,7 +5015,7 @@
       "avatar": null,
       "published_at": "2026-12-15T06:00:00Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "openai-news"
@@ -4444,6 +5615,92 @@
       },
       "source_metadata": {
         "paper_id": "2612.25078"
+      }
+    },
+    {
+      "id": "hf-paper:2612.23913",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.23913",
+      "title": {
+        "original": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can explo...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4c5624382b9c878c"
+      },
+      "authors": [
+        "Ziyu Shan",
+        "Xiao Ma",
+        "Gaoyuan Wu",
+        "Dikai Liu",
+        "Yatian Pang"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-15T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 1
+      },
+      "source_metadata": {
+        "paper_id": "2612.23913"
+      }
+    },
+    {
+      "id": "hf-paper:2612.24998",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.24998",
+      "title": {
+        "original": "Grounding Dexterous World Action Models in Physical Representations",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3e8b41a2f9b21c0a"
+      },
+      "authors": [
+        "Chaojian Shi",
+        "Xulan Qiu",
+        "Hangxu Liu",
+        "Kaipeng Fang",
+        "Xuekun Jiang"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-15T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 9
+      },
+      "source_metadata": {
+        "paper_id": "2612.24998"
       }
     },
     {
@@ -6242,6 +7499,92 @@
       }
     },
     {
+      "id": "hf-paper:2612.22300",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.22300",
+      "title": {
+        "original": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate camera poses hinder learning a compact, reusable representation. We present PoseSpecGS, a pose-aligned Gaussian splatting method with spectrum-r...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:84d6957b29986cab"
+      },
+      "authors": [
+        "Tao Cheng",
+        "Xingxuan Li",
+        "Yuanhang Lei",
+        "Weiran Shi",
+        "Minghao Feng"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-14T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 4
+      },
+      "source_metadata": {
+        "paper_id": "2612.22300"
+      }
+    },
+    {
+      "id": "hf-paper:2612.21936",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.21936",
+      "title": {
+        "original": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:39509fa796e72d81"
+      },
+      "authors": [
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao",
+        "Zelong Yu"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-14T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 23
+      },
+      "source_metadata": {
+        "paper_id": "2612.21936"
+      }
+    },
+    {
       "id": "x:2132238660703842669",
       "source_id": "x-leaders",
       "source_type": "post",
@@ -6528,22 +7871,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-13T13:00:19Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 56,
-        "total_stars": 36450
+        "stars_today": 50,
+        "total_stars": 36455
       },
       "source_metadata": {
         "repo": "google-research/timesfm",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 8
       }
     },
@@ -6620,22 +7963,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-13T13:00:19Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "rust"
       ],
       "metrics": {
-        "stars_today": 204,
-        "total_stars": 41325
+        "stars_today": 222,
+        "total_stars": 41380
       },
       "source_metadata": {
         "repo": "AlexsJones/llmfit",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 6
       }
     },
@@ -6804,22 +8147,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-13T13:00:19Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 2126,
-        "total_stars": 108383
+        "stars_today": 2118,
+        "total_stars": 108918
       },
       "source_metadata": {
         "repo": "heygen-com/hyperframes",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 1
       }
     },
@@ -7227,7 +8570,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
       "published_at": "2026-12-12T23:16:54Z",
       "first_seen_at": "2026-12-13T13:00:25Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "bcherny"
@@ -7951,7 +9294,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-12T14:32:48Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -7959,14 +9302,14 @@
       ],
       "metrics": {
         "stars_today": 1040,
-        "total_stars": 14742
+        "total_stars": 14932
       },
       "source_metadata": {
         "repo": "horizon-rust/horizon",
         "trending_languages": [
           "rust"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 2
       }
     },
@@ -8135,7 +9478,7 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-12T14:32:48Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
@@ -8143,14 +9486,14 @@
       ],
       "metrics": {
         "stars_today": 1859,
-        "total_stars": 18546
+        "total_stars": 18746
       },
       "source_metadata": {
         "repo": "twobirdsfly/Hentai-Park",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 2
       }
     },
@@ -8401,7 +9744,7 @@
       "avatar": null,
       "published_at": "2026-12-12T12:21:28Z",
       "first_seen_at": "2026-12-12T14:32:48Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -8562,7 +9905,7 @@
       "avatar": null,
       "published_at": "2026-12-12T04:30:34Z",
       "first_seen_at": "2026-12-12T14:32:48Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "latent-space"
@@ -8724,7 +10067,7 @@
       "avatar": null,
       "published_at": "2026-12-12T01:57:00Z",
       "first_seen_at": "2026-12-12T14:32:48Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "latent-space"
@@ -9369,22 +10712,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 2615,
-        "total_stars": 17702
+        "stars_today": 2614,
+        "total_stars": 18215
       },
       "source_metadata": {
         "repo": "BitterSecurity/Decepticon",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-16",
+        "snapshot_date": "2026-12-17",
         "rank": 1
       }
     },
@@ -10531,14 +11874,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg",
       "published_at": "2026-12-11T16:46:58Z",
       "first_seen_at": "2026-12-11T22:46:46Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "karpathy"
       ],
       "metrics": {
-        "retweet_count": 325,
-        "like_count": 1917
+        "retweet_count": 326,
+        "like_count": 1919
       },
       "source_metadata": {
         "tweet_id": "2131430554851811792",
@@ -10698,7 +12041,7 @@
       "avatar": null,
       "published_at": "2026-12-11T14:59:34Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -11441,14 +12784,14 @@
       "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_normal.jpg",
       "published_at": "2026-12-10T23:09:12Z",
       "first_seen_at": "2026-12-11T22:46:46Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "AndrewYNg"
       ],
       "metrics": {
-        "retweet_count": 683,
-        "like_count": 6144
+        "retweet_count": 684,
+        "like_count": 6147
       },
       "source_metadata": {
         "tweet_id": "2131164355777700156",
@@ -13051,13 +14394,13 @@
       "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
       "published_at": "2026-12-09T15:01:40Z",
       "first_seen_at": "2026-12-11T23:04:05Z",
-      "last_seen_at": "2026-12-16T11:38:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
       "tags": [
         "reddit",
         "LocalLLaMA"
       ],
       "metrics": {
-        "upvotes": 47,
+        "upvotes": 51,
         "comments": 0
       },
       "source_metadata": {
@@ -13859,6 +15202,45 @@
       }
     },
     {
+      "id": "hf-paper:2612.25095",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.25095",
+      "title": {
+        "original": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompted Gemma-4-31B base model and its low-rank adaptation (LoRA) refuted 59/60 myths but affirmed only 34/60 truths. A tagles...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:12704d5aec4618d5"
+      },
+      "authors": [
+        "Petr Shipitsin"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-08T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 2
+      },
+      "source_metadata": {
+        "paper_id": "2612.25095"
+      }
+    },
+    {
       "id": "reddit:1yfet3a",
       "source_id": "reddit-ai",
       "source_type": "community",
@@ -13885,13 +15267,13 @@
       "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
       "published_at": "2026-12-07T21:12:39Z",
       "first_seen_at": "2026-12-11T23:04:05Z",
-      "last_seen_at": "2026-12-16T11:38:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
       "tags": [
         "reddit",
         "MachineLearning"
       ],
       "metrics": {
-        "upvotes": 29,
+        "upvotes": 30,
         "comments": 0
       },
       "source_metadata": {
@@ -13981,6 +15363,92 @@
         "tweet_id": "2129938446605328389",
         "handle": "rasbt",
         "raw_created_at": "Mon Dec 07 13:57:52 +0000 2026"
+      }
+    },
+    {
+      "id": "hf-paper:2612.11568",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.11568",
+      "title": {
+        "original": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark,...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:32b90583c9bba324"
+      },
+      "authors": [
+        "Yang Liu",
+        "Bo Wang",
+        "Enxi Wang",
+        "Luozhijie Jin",
+        "Yuqian Yao"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-07T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 36
+      },
+      "source_metadata": {
+        "paper_id": "2612.11568"
+      }
+    },
+    {
+      "id": "hf-paper:2612.00919",
+      "source_id": "huggingface-daily-papers",
+      "source_type": "paper",
+      "source_name": "Hugging Face Daily Papers",
+      "canonical_url": "https://huggingface.co/papers/2612.00919",
+      "title": {
+        "original": "Residual Ordered Action Tokenization",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning. Existing action tokenizers typically require generating the full sequence before decoding, sacrificing decoding flexibility. Ordered approaches such...",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:1a6bb5b3417b1a37"
+      },
+      "authors": [
+        "Kai Zhao",
+        "Zhixing Yang",
+        "Qihua Wu",
+        "Yaying Lei",
+        "Pudu He"
+      ],
+      "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "published_at": "2026-12-07T00:00:00Z",
+      "first_seen_at": "2026-12-17T05:31:22Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
+      "tags": [
+        "paper",
+        "huggingface"
+      ],
+      "metrics": {
+        "upvotes": 1
+      },
+      "source_metadata": {
+        "paper_id": "2612.00919"
       }
     },
     {
@@ -14222,7 +15690,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
       "published_at": "2026-12-04T22:05:23Z",
       "first_seen_at": "2026-12-11T23:31:49Z",
-      "last_seen_at": "2026-12-16T20:57:54Z",
+      "last_seen_at": "2026-12-17T05:31:27Z",
       "tags": [
         "x",
         "chipro"
@@ -14728,7 +16196,7 @@
       "avatar": "https://www.redditstatic.com/desktop2x/img/favicon/apple-icon-120x120.png",
       "published_at": "2026-12-02T03:15:24Z",
       "first_seen_at": "2026-12-11T23:04:05Z",
-      "last_seen_at": "2026-12-16T11:38:19Z",
+      "last_seen_at": "2026-12-17T05:32:19Z",
       "tags": [
         "reddit",
         "MachineLearning"
@@ -16361,7 +17829,7 @@
       "avatar": null,
       "published_at": "2026-11-15T12:10:37Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -16694,7 +18162,7 @@
       "avatar": null,
       "published_at": "2026-10-24T11:14:32Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -16859,7 +18327,7 @@
       "avatar": null,
       "published_at": "2026-09-29T10:50:25Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -17107,7 +18575,7 @@
       "avatar": null,
       "published_at": "2026-09-09T11:14:25Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -17145,7 +18613,7 @@
       "avatar": null,
       "published_at": "2026-08-22T11:11:39Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -17221,7 +18689,7 @@
       "avatar": null,
       "published_at": "2026-07-04T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -17259,7 +18727,7 @@
       "avatar": null,
       "published_at": "2026-06-24T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -17297,7 +18765,7 @@
       "avatar": null,
       "published_at": "2025-05-01T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -17335,7 +18803,7 @@
       "avatar": null,
       "published_at": "2024-11-28T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -17373,7 +18841,7 @@
       "avatar": null,
       "published_at": "2024-07-07T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -17411,7 +18879,7 @@
       "avatar": null,
       "published_at": "2024-04-12T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-16T20:57:49Z",
+      "last_seen_at": "2026-12-17T05:31:22Z",
       "tags": [
         "article",
         "lilian-weng"
