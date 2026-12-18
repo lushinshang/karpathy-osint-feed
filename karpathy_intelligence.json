@@ -1,5 +1,302 @@
 [
   {
+    "id": "2133771596959510650",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "Fri Dec 18 03:49:26 +0000 2026",
+    "text": "RT @matthew_d_white: The EU AI Act has changed how AI models generate text, and I find myself in disagreement with the idea that legislatio…",
+    "url": "https://x.com/rasbt/status/2133771596959510650",
+    "retweet_count": 2,
+    "like_count": 10
+  },
+  {
+    "id": "2133765601646817712",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 18 03:25:37 +0000 2026",
+    "text": "RT @orangercat: LangChain’s raven-1 selects excerpts from an agent trace before judging it. Try a synthetic trace with one failed test buri…",
+    "url": "https://x.com/hwchase17/status/2133765601646817712",
+    "retweet_count": 1,
+    "like_count": 10
+  },
+  {
+    "id": "2133765084958834813",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 18 03:23:34 +0000 2026",
+    "text": "RT @devstein64: @LangChain's new raven-1 model is a great example of this.\n\nexcited for LLM diversity in 2027",
+    "url": "https://x.com/hwchase17/status/2133765084958834813",
+    "retweet_count": 1,
+    "like_count": 6
+  },
+  {
+    "id": "2133764967635808563",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 18 03:23:06 +0000 2026",
+    "text": "RT @devstein64: overall great impression of raven-1 \n\n- it is the best model for price and quality for redaction in Seshi (https://t.co/y2r…",
+    "url": "https://x.com/hwchase17/status/2133764967635808563",
+    "retweet_count": 2,
+    "like_count": 5
+  },
+  {
+    "id": "2133764619953225769",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 18 03:21:43 +0000 2026",
+    "text": "RT @kenz4788: LangChain says evaluating long agent logs forces a tradeoff between cost and coverage, and just shared how it built raven-1 a…",
+    "url": "https://x.com/hwchase17/status/2133764619953225769",
+    "retweet_count": 1,
+    "like_count": 10
+  },
+  {
+    "id": "2133718038780449252",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Fri Dec 18 00:16:37 +0000 2026",
+    "text": "RT @mr_zeledon: So much goodness in one episode 😆",
+    "url": "https://x.com/hwchase17/status/2133718038780449252",
+    "retweet_count": 2,
+    "like_count": 6
+  },
+  {
+    "id": "2133702879563465154",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Thu Dec 17 23:16:23 +0000 2026",
+    "text": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now have an answer for you, courtesy of a burst of vibe coding with GPT-6.3 Astra: https://t.co/vchd2P72QX https://t.co/865iweKvdY",
+    "url": "https://x.com/simonw/status/2133702879563465154",
+    "retweet_count": 5,
+    "like_count": 80
+  },
+  {
+    "id": "2133690154405843372",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 22:25:49 +0000 2026",
+    "text": "we will talk in depth about the training process and the data",
+    "url": "https://x.com/hwchase17/status/2133690154405843372",
+    "retweet_count": 0,
+    "like_count": 9
+  },
+  {
+    "id": "2133689960402489745",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 22:25:03 +0000 2026",
+    "text": "RT @JustRouzbeh: Most agent bugs in production happen a few steps in, like a weird tool call loop or a bad RAG chunk that throws off the re…",
+    "url": "https://x.com/hwchase17/status/2133689960402489745",
+    "retweet_count": 1,
+    "like_count": 5
+  },
+  {
+    "id": "2133689934989160820",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 22:24:57 +0000 2026",
+    "text": "RT @ankush_gola11: Join the webinar with @hwchase17 @nickhollon10 and @veryboldbagel to learn more about how raven-1 was built and how you…",
+    "url": "https://x.com/hwchase17/status/2133689934989160820",
+    "retweet_count": 3,
+    "like_count": 6
+  },
+  {
+    "id": "2133687887304826956",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Thu Dec 17 22:16:48 +0000 2026",
+    "text": "RT @_alex_kirillov_: Text is not a universal interface, universal interface is the universal interface.",
+    "url": "https://x.com/soumithchintala/status/2133687887304826956",
+    "retweet_count": 14,
+    "like_count": 73
+  },
+  {
+    "id": "2133681981779235075",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 21:53:21 +0000 2026",
+    "text": "RT @LangChain: Long-running agents produce trajectories too big to evaluate with a frontier model, so most teams only check a sample.  \n\nJo…",
+    "url": "https://x.com/hwchase17/status/2133681981779235075",
+    "retweet_count": 3,
+    "like_count": 23
+  },
+  {
+    "id": "2133681162577228162",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 21:50:05 +0000 2026",
+    "text": "we trained a model (raven-1) to be great at trace analysis\n\nwith raven-1 you can cheaply and accurately cluster usage patterns, improve skills, detect security events\n\nwe're doing a webinar next week on how we built it and how to use it\n\ncome join!\n\nhttps://t.co/DaZc3eJkHQ https://t.co/5cjv0tOiiA",
+    "url": "https://x.com/hwchase17/status/2133681162577228162",
+    "retweet_count": 4,
+    "like_count": 55
+  },
+  {
+    "id": "2133675858108026985",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "Thu Dec 17 21:29:01 +0000 2026",
+    "text": "Today's Datasette advent video is the first to feature a guest presenter - here's @agarcia_me demonstrating Datasette Paper, a collaborative Markdown editor plugin for Datasette with deep integration to your existing tables https://t.co/QygsFPCOnG",
+    "url": "https://x.com/simonw/status/2133675858108026985",
+    "retweet_count": 5,
+    "like_count": 35
+  },
+  {
+    "id": "2133656698426454199",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "Thu Dec 17 20:12:52 +0000 2026",
+    "text": "interaction models now available on a full playground (for you to try) and a partner API.\nwe're ready to crank the wheels with the people who're ready to build the future of product experiences with us!",
+    "url": "https://x.com/soumithchintala/status/2133656698426454199",
+    "retweet_count": 8,
+    "like_count": 133
+  },
+  {
+    "id": "2133639068730962422",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 19:02:49 +0000 2026",
+    "text": "RT @swyx: @latentspacepod @LangChain @hwchase17 @j_schottenstein harrison moves so fast - here's a full demo of applying raven-1 onto codin…",
+    "url": "https://x.com/hwchase17/status/2133639068730962422",
+    "retweet_count": 1,
+    "like_count": 14
+  },
+  {
+    "id": "2133636137365479553",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 18:51:10 +0000 2026",
+    "text": "persistent agents are the future\n\n@jgreze and @TownAI are defining what that looks like for \"an ai assistant for teamwork\"\n\nreally fun to chat with him",
+    "url": "https://x.com/hwchase17/status/2133636137365479553",
+    "retweet_count": 2,
+    "like_count": 12
+  },
+  {
+    "id": "2133635109123436782",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 18:47:05 +0000 2026",
+    "text": "RT @LangChain: In the latest episode of Max Agency, @hwchase17 is joined by @TownAI Co-Founder and CEO @jgreze.\n\n⏯️ YouTube: https://t.co/H…",
+    "url": "https://x.com/hwchase17/status/2133635109123436782",
+    "retweet_count": 4,
+    "like_count": 26
+  },
+  {
+    "id": "2133629545878319243",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Thu Dec 17 18:24:59 +0000 2026",
+    "text": "RT @ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.\n\n@arvin and @bharat discuss how t…",
+    "url": "https://x.com/bcherny/status/2133629545878319243",
+    "retweet_count": 251,
+    "like_count": 3946
+  },
+  {
+    "id": "2133629401237741582",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "Thu Dec 17 18:24:24 +0000 2026",
+    "text": "RT @addyosmani: The path to an AI-native SDLC: where and how to start\n\nhttps://t.co/4tTEuuQKL8\n\nFrom June to September, merged PRs to the C…",
+    "url": "https://x.com/bcherny/status/2133629401237741582",
+    "retweet_count": 92,
+    "like_count": 874
+  },
+  {
+    "id": "2133628642702020767",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 18:21:23 +0000 2026",
+    "text": "So much value in traces! They’re underused",
+    "url": "https://x.com/hwchase17/status/2133628642702020767",
+    "retweet_count": 2,
+    "like_count": 14
+  },
+  {
+    "id": "2133627815321039235",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 18:18:06 +0000 2026",
+    "text": "RT @unwindstack: Agent traces are the real eval set, most people just never open them",
+    "url": "https://x.com/hwchase17/status/2133627815321039235",
+    "retweet_count": 1,
+    "like_count": 7
+  },
+  {
+    "id": "2133627793535828044",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 18:18:01 +0000 2026",
+    "text": "RT @himanshutwtxs: how to turn your coding agent traces into a knowledge factory with raven-1\n\nclaude code and codex already save every ses…",
+    "url": "https://x.com/hwchase17/status/2133627793535828044",
+    "retweet_count": 3,
+    "like_count": 26
+  },
+  {
+    "id": "2133627541017731219",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 18:17:01 +0000 2026",
+    "text": "RT @favurdev: We’ve been testing @LangChain’s new model in Favur Prune, our internal tool that optimizes agent prompts by replaying recorde…",
+    "url": "https://x.com/hwchase17/status/2133627541017731219",
+    "retweet_count": 2,
+    "like_count": 9
+  },
+  {
+    "id": "2133622235374186644",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 17:55:56 +0000 2026",
+    "text": "RT @sydneyrunkle: you can use raven-1 to make your coding agents better!\n\nraven understands agent trajectories really well. it can dig thro…",
+    "url": "https://x.com/hwchase17/status/2133622235374186644",
+    "retweet_count": 1,
+    "like_count": 16
+  },
+  {
+    "id": "2133622116822249705",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 17:55:28 +0000 2026",
+    "text": "RT @Vtrivedy10: point your agent at this tweet &amp; let it organize all your trace data with Raven-1 as a tool for cents:\n- bulk tag EVERY tra…",
+    "url": "https://x.com/hwchase17/status/2133622116822249705",
+    "retweet_count": 3,
+    "like_count": 26
+  },
+  {
+    "id": "2133622100825083906",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "Thu Dec 17 17:55:24 +0000 2026",
+    "text": "RT @JustRouzbeh: On a dev team, engineers keep running into retry loops, bad tool calls, or missing context across the repo, and everyone p…",
+    "url": "https://x.com/hwchase17/status/2133622100825083906",
+    "retweet_count": 1,
+    "like_count": 1
+  },
+  {
     "id": "2133619835279925577",
     "handle": "rasbt",
     "author": "Sebastian Raschka",
@@ -7,8 +304,8 @@
     "created_at": "Thu Dec 17 17:46:24 +0000 2026",
     "text": "Yesterday, I shared the figure (below) showing Kimi K3.1 Pro leading over DeepSeek-V4.1-Flash-1214.\n\nThis is based on the main Artificial Analysis index score and was meant to be a short and snappy post.\n\nHowever, some of you rightfully called out the compaction issues in their benchmark setup. I spent the better part of yesterday and today to dive more into this and wrote up a clarification. The issue is complicated and hard to describe in a few words, so I wrote it up with some more background info here: https://t.co/CKSgIJGF2u\n\nBtw if we only measured on coding benchmarks with native harnesses, (DeepSeek Harness and Kimi Code CLI), DeepSeek even comes out ahead.\n\nAs a takeaway, the DeepSeek release is of course impressive, whether it's tied, slightly above, or slightly below Kimi across benchmarks.\nI mean, we also have to keep in mind that DeepSeek V4.1 Flash is 4.5x smaller than Kimi, so that's actually really impressive!",
     "url": "https://x.com/rasbt/status/2133619835279925577",
-    "retweet_count": 2,
-    "like_count": 13
+    "retweet_count": 17,
+    "like_count": 253
   },
   {
     "id": "2133614615703736559",
@@ -19,7 +316,7 @@
     "text": "RT @vastxie: 再补一个GPT-Astra 6.3的，因为是纯建模的，甚至可以直出4K60，优化了好几版了，比第一版吃了菌子那种乱飘的好多了。\n\n限制死了只可以纯代码，各种材质，禁止贴图，如果放开的话，继续优化还是有提升空间的。… https://t.co/gVQZJ…",
     "url": "https://x.com/simonw/status/2133614615703736559",
     "retweet_count": 3,
-    "like_count": 5
+    "like_count": 16
   },
   {
     "id": "2133613793179734497",
@@ -205,8 +502,8 @@
     "created_at": "Thu Dec 17 03:18:12 +0000 2026",
     "text": "RT @addyosmani: https://t.co/Snitu9xuYR",
     "url": "https://x.com/bcherny/status/2133401345713725951",
-    "retweet_count": 512,
-    "like_count": 4833
+    "retweet_count": 525,
+    "like_count": 4893
   },
   {
     "id": "2133385146942529738",
@@ -216,8 +513,8 @@
     "created_at": "Thu Dec 17 02:13:50 +0000 2026",
     "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
     "url": "https://x.com/bcherny/status/2133385146942529738",
-    "retweet_count": 557,
-    "like_count": 9670
+    "retweet_count": 674,
+    "like_count": 11754
   },
   {
     "id": "2133379205060804890",
@@ -546,8 +843,8 @@
     "created_at": "Wed Dec 16 16:33:44 +0000 2026",
     "text": "P(doom) / P(orwell) is such a crisp framing",
     "url": "https://x.com/soumithchintala/status/2133239161914355901",
-    "retweet_count": 63,
-    "like_count": 907
+    "retweet_count": 64,
+    "like_count": 920
   },
   {
     "id": "2133220068377157641",
@@ -1284,7 +1581,7 @@
     "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
     "url": "https://x.com/karpathy/status/2131430554851811792",
     "retweet_count": 328,
-    "like_count": 1922
+    "like_count": 1923
   },
   {
     "id": "2131404621071413378",
@@ -1360,8 +1657,8 @@
     "created_at": "Thu Dec 10 23:09:12 +0000 2026",
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-    "retweet_count": 684,
-    "like_count": 6148
+    "retweet_count": 685,
+    "like_count": 6149
   },
   {
     "id": "2131132902088081901",
@@ -1856,7 +2153,7 @@
     "text": "Congrats to Prof. Yuke Zhu!! Princeton is so lucky to have you 🙌",
     "url": "https://x.com/DrJimFan/status/2125265607491047793",
     "retweet_count": 8,
-    "like_count": 511
+    "like_count": 512
   },
   {
     "id": "2125249956495953973",
