@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19T16:53:22Z",
+  "updated_at": "2026-12-20T04:39:45Z",
   "last_success_at": "2026-12-19T04:50:49Z",
   "total_tweets": 242,
-  "this_run_usd": 0.0,
+  "this_run_usd": 0.022,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.6032,
-    "monthly_remaining_usd": 4.3968,
+    "monthly_used_usd": 0.6052,
+    "monthly_remaining_usd": 4.3948,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
   "budget_gate": {
     "allowed": true,
-    "elapsed_days": 9,
-    "allowed_cumulative_usd": 1.44,
-    "reason": "第 9 天累積上限 $1.4400，已用 $0.6032，放行"
+    "elapsed_days": 10,
+    "allowed_cumulative_usd": 1.6,
+    "reason": "第 10 天累積上限 $1.6000，已用 $0.6032，放行"
   },
   "runs": [
     {
@@ -78,7 +78,7 @@
       "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
-      "state": "failed"
+      "state": "timed-out"
     },
     {
       "handle": "soumithchintala",
@@ -87,7 +87,7 @@
       "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
-      "state": "failed"
+      "state": "timed-out"
     },
     {
       "handle": "DrJimFan",
@@ -106,43 +106,43 @@
     "@hwchase17 抓取異常 (failed)",
     "@bcherny 抓取異常 (failed)",
     "@simonw 抓取異常 (failed)",
-    "@chipro 抓取異常 (failed)",
-    "@soumithchintala 抓取異常 (failed)",
+    "@chipro 抓取異常 (timed-out)",
+    "@soumithchintala 抓取異常 (timed-out)",
     "@DrJimFan 抓取異常 (failed)"
   ],
   "sources": {
     "reddit-ai": {
       "state": "succeeded",
       "fetched": 10,
-      "cost_usd": 0.042,
-      "last_success_at": "2026-12-19T04:51:36Z"
+      "cost_usd": 0.022,
+      "last_success_at": "2026-12-20T04:39:45Z"
     },
     "x-leaders": {
       "state": "failed",
       "fetched": 0,
       "added": 0,
       "cost_usd": 0.0,
-      "last_attempt_at": "2026-12-19T16:53:22Z",
+      "last_attempt_at": "2026-12-20T04:39:23Z",
       "last_success_at": "2026-12-19T04:50:49Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2026-12-19T16:52:42Z"
+      "last_success_at": "2026-12-20T04:38:43Z"
     },
     "github-trending": {
       "state": "succeeded",
       "fetched": 24,
-      "last_success_at": "2026-12-19T16:52:42Z"
+      "last_success_at": "2026-12-20T04:38:43Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2026-12-19T16:52:42Z"
+      "last_success_at": "2026-12-20T04:38:43Z"
     }
   },
-  "total_feed_items": 630,
+  "total_feed_items": 638,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2026-12-19T16:52:48Z",
+  "free_sources_updated_at": "2026-12-20T04:38:49Z",
   "free_sources_warnings": []
 }
