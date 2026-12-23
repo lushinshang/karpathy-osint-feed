@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T05:44:27Z",
+  "updated_at": "2026-12-23T18:55:21Z",
   "last_success_at": "2026-12-19T04:50:49Z",
   "total_tweets": 242,
-  "this_run_usd": 0.022,
+  "this_run_usd": 0.0,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.7315,
-    "monthly_remaining_usd": 4.2685,
+    "monthly_used_usd": 0.7716,
+    "monthly_remaining_usd": 4.2284,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
@@ -14,7 +14,7 @@
     "allowed": true,
     "elapsed_days": 13,
     "allowed_cumulative_usd": 2.08,
-    "reason": "第 13 天累積上限 $2.0800，已用 $0.7295，放行"
+    "reason": "第 13 天累積上限 $2.0800，已用 $0.7716，放行"
   },
   "runs": [
     {
@@ -122,27 +122,27 @@
       "fetched": 0,
       "added": 0,
       "cost_usd": 0.0,
-      "last_attempt_at": "2026-12-23T05:44:10Z",
+      "last_attempt_at": "2026-12-23T18:55:21Z",
       "last_success_at": "2026-12-19T04:50:49Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2026-12-23T05:43:26Z"
+      "last_success_at": "2026-12-23T18:54:39Z"
     },
     "github-trending": {
       "state": "succeeded",
       "fetched": 24,
-      "last_success_at": "2026-12-23T05:43:26Z"
+      "last_success_at": "2026-12-23T18:54:39Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2026-12-23T05:43:26Z"
+      "last_success_at": "2026-12-23T18:54:39Z"
     }
   },
-  "total_feed_items": 769,
+  "total_feed_items": 788,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2026-12-23T05:43:32Z",
+  "free_sources_updated_at": "2026-12-23T18:54:46Z",
   "free_sources_warnings": []
 }
