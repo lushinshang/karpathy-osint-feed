@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T18:55:21Z",
+  "updated_at": "2026-12-24T05:46:51Z",
   "last_success_at": "2026-12-19T04:50:49Z",
   "total_tweets": 242,
-  "this_run_usd": 0.0,
+  "this_run_usd": 0.002,
   "balance": {
     "monthly_limit_usd": 5.0,
     "monthly_used_usd": 0.7716,
@@ -12,9 +12,9 @@
   },
   "budget_gate": {
     "allowed": true,
-    "elapsed_days": 13,
-    "allowed_cumulative_usd": 2.08,
-    "reason": "第 13 天累積上限 $2.0800，已用 $0.7716，放行"
+    "elapsed_days": 14,
+    "allowed_cumulative_usd": 2.24,
+    "reason": "第 14 天累積上限 $2.2400，已用 $0.7716，放行"
   },
   "runs": [
     {
@@ -60,7 +60,7 @@
       "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
-      "state": "failed"
+      "state": "timed-out"
     },
     {
       "handle": "simonw",
@@ -104,7 +104,7 @@
     "@AndrewYNg 抓取異常 (failed)",
     "@rasbt 抓取異常 (failed)",
     "@hwchase17 抓取異常 (failed)",
-    "@bcherny 抓取異常 (failed)",
+    "@bcherny 抓取異常 (timed-out)",
     "@simonw 抓取異常 (failed)",
     "@chipro 抓取異常 (failed)",
     "@soumithchintala 抓取異常 (failed)",
@@ -114,35 +114,35 @@
     "reddit-ai": {
       "state": "succeeded",
       "fetched": 10,
-      "cost_usd": 0.022,
-      "last_success_at": "2026-12-23T05:44:27Z"
+      "cost_usd": 0.002,
+      "last_success_at": "2026-12-24T05:46:51Z"
     },
     "x-leaders": {
       "state": "failed",
       "fetched": 0,
       "added": 0,
       "cost_usd": 0.0,
-      "last_attempt_at": "2026-12-23T18:55:21Z",
+      "last_attempt_at": "2026-12-24T05:46:44Z",
       "last_success_at": "2026-12-19T04:50:49Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2026-12-23T18:54:39Z"
+      "last_success_at": "2026-12-24T05:46:00Z"
     },
     "github-trending": {
       "state": "succeeded",
       "fetched": 24,
-      "last_success_at": "2026-12-23T18:54:39Z"
+      "last_success_at": "2026-12-24T05:46:00Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2026-12-23T18:54:39Z"
+      "last_success_at": "2026-12-24T05:46:00Z"
     }
   },
-  "total_feed_items": 788,
+  "total_feed_items": 824,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2026-12-23T18:54:46Z",
+  "free_sources_updated_at": "2026-12-24T05:46:07Z",
   "free_sources_warnings": []
 }
