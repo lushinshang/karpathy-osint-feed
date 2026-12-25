@@ -10,7 +10,18 @@ APIFY_TOKEN = os.environ.get("APIFY_TOKEN")
 SOURCES_FILE = "sources.json"
 TARGETS_FILE = "targets.json"
 OUTPUT_FILE = "karpathy_intelligence.json"
-X_ACTOR_ID = "kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest"
+X_ACTORS = [
+    {
+        "name": "xquik",
+        "id": "xquik~x-tweet-scraper",
+        "role": "primary",
+    },
+    {
+        "name": "apidojo",
+        "id": "apidojo~tweet-scraper",
+        "role": "backup",
+    },
+]
 PER_HANDLE_MAX_ITEMS = 20
 DAILY_BUDGET_USD = 0.16
 MAX_POLL_SECONDS = 180
@@ -178,33 +189,43 @@ def evaluate_rollover_budget(balance):
     }
 
 
-def fetch_for_handle(handle, start_date=None):
-    term = f"from:{handle} -filter:replies"
-    if start_date:
-        term += f" since:{start_date}"
-    print(f"🚀 準備抓取 @{handle}（start={start_date or '不限'}）...")
-    run_url = f"https://api.apify.com/v2/acts/{X_ACTOR_ID}/runs?token={APIFY_TOKEN}"
-
-    payload = {
+def build_actor_payload(actor_name, term):
+    if actor_name == "apidojo":
+        return {
+            "searchTerms": [term],
+            "maxItems": PER_HANDLE_MAX_ITEMS,
+            "sort": "Latest",
+            "tweetLanguage": "en",
+        }
+    return {
         "searchTerms": [term],
         "maxItems": PER_HANDLE_MAX_ITEMS,
         "queryType": "Latest",
         "lang": "en",
     }
 
+
+def fetch_with_actor(actor, handle, term):
+    actor_name = actor["name"]
+    actor_id = actor["id"]
+    role = actor["role"]
+    print(f"🚀 [{role}:{actor_name}] 準備抓取 @{handle}（query={term}）...")
+    run_url = f"https://api.apify.com/v2/acts/{actor_id}/runs?token={APIFY_TOKEN}"
+    payload = build_actor_payload(actor_name, term)
+
     try:
         response = requests.post(run_url, json=payload, timeout=30)
         if response.status_code != 201:
-            print(f"❌ @{handle} 啟動失敗 (HTTP {response.status_code}): {response.text[:200]}")
+            print(f"❌ [{role}:{actor_name}] @{handle} 啟動失敗 (HTTP {response.status_code}): {response.text[:200]}")
             return [], 0.0, "start_failed"
         run_data = response.json()["data"]
     except Exception as e:
-        print(f"❌ @{handle} 啟動例外: {e}")
+        print(f"❌ [{role}:{actor_name}] @{handle} 啟動例外: {e}")
         return [], 0.0, "start_error"
 
     run_id = run_data["id"]
     dataset_id = run_data["defaultDatasetId"]
-    print(f"✅ @{handle} 任務已啟動 (Run ID: {run_id})")
+    print(f"✅ [{role}:{actor_name}] @{handle} 任務已啟動 (Run ID: {run_id})")
 
     status_url = f"https://api.apify.com/v2/actor-runs/{run_id}?token={APIFY_TOKEN}"
     run_cost_usd = 0.0
@@ -212,7 +233,7 @@ def fetch_for_handle(handle, start_date=None):
 
     while True:
         if time.monotonic() > deadline:
-            print(f"⏱️ @{handle} 輪詢超過 {MAX_POLL_SECONDS} 秒逾時")
+            print(f"⏱️ [{role}:{actor_name}] @{handle} 輪詢超過 {MAX_POLL_SECONDS} 秒逾時")
             return [], run_cost_usd, "timeout"
         try:
             r = requests.get(status_url, timeout=30)
@@ -221,15 +242,15 @@ def fetch_for_handle(handle, start_date=None):
             status = status_res["status"]
             run_cost_usd = float(status_res.get("usageTotalUsd") or 0.0)
         except Exception as e:
-            print(f"⚠️ @{handle} 查詢狀態失敗: {e}")
+            print(f"⚠️ [{role}:{actor_name}] @{handle} 查詢狀態失敗: {e}")
             time.sleep(3)
             continue
 
-        print(f"⏳ @{handle} 執行狀態: {status}...")
+        print(f"⏳ [{role}:{actor_name}] @{handle} 執行狀態: {status}...")
         if status == "SUCCEEDED":
             break
         elif status in ["FAILED", "ABORTED", "TIMED-OUT"]:
-            print(f"❌ @{handle} 執行失敗 ({status})，已計費 ${run_cost_usd:.4f}")
+            print(f"❌ [{role}:{actor_name}] @{handle} 執行失敗 ({status})，已計費 ${run_cost_usd:.4f}")
             return [], run_cost_usd, status.lower()
         time.sleep(3)
 
@@ -239,11 +260,34 @@ def fetch_for_handle(handle, start_date=None):
         ds_res.raise_for_status()
         raw_items = ds_res.json()
         real_tweets = [t for t in raw_items if not t.get("noResults") and t.get("id")]
-        print(f"📥 @{handle} 有效推文 {len(real_tweets)} 筆（花費 ${run_cost_usd:.4f}）")
+        print(f"📥 [{role}:{actor_name}] @{handle} 有效推文 {len(real_tweets)} 筆（花費 ${run_cost_usd:.4f}）")
         return real_tweets, run_cost_usd, "succeeded"
     except Exception as e:
-        print(f"❌ @{handle} 下載 Dataset 失敗: {e}")
+        print(f"❌ [{role}:{actor_name}] @{handle} 下載 Dataset 失敗: {e}")
         return [], run_cost_usd, "dataset_error"
+
+
+def fetch_for_handle(handle, start_date=None):
+    term = f"from:{handle} -filter:replies"
+    if start_date:
+        term += f" since:{start_date}"
+
+    total_cost = 0.0
+    last_state = "failed"
+    last_provider = None
+
+    for idx, actor in enumerate(X_ACTORS):
+        tweets, cost, state = fetch_with_actor(actor, handle, term)
+        total_cost += cost
+        last_state = state
+        last_provider = actor["name"]
+        if state == "succeeded":
+            return tweets, total_cost, state, actor["name"]
+        if idx < len(X_ACTORS) - 1:
+            next_actor = X_ACTORS[idx + 1]
+            print(f"🔁 @{handle} 主備切換：{actor['name']} ({state}) → 改用 {next_actor['name']}")
+
+    return [], total_cost, last_state, last_provider
 
 
 def write_step_summary(status_payload):
@@ -266,17 +310,18 @@ def write_step_summary(status_payload):
         )
 
     if status_payload.get("runs"):
-        lines.extend(["", "| 追蹤帳號 | 本次抓回 | 新增入庫 | 狀態 |", "| --- | --- | --- | --- |"])
+        lines.extend(["", "| 追蹤帳號 | 來源 | 本次抓回 | 新增入庫 | 狀態 |", "| --- | --- | --- | --- | --- |"])
         for r in status_payload["runs"]:
             if r["state"] == "skipped_budget":
                 flag = "🛑 預算達限跳過"
             elif r["state"] != "succeeded":
                 flag = f"❌ 失敗 ({r['state']})"
             elif r["hit_cap"]:
-                flag = "⚠️ 抓滿 10 則，可能截斷"
+                flag = f"⚠️ 抓滿 {PER_HANDLE_MAX_ITEMS} 則，可能截斷"
             else:
                 flag = "✅ 正常"
-            lines.append(f"| @{r['handle']} | {r['fetched']} 則 | {r['added']} 則 | {flag} |")
+            provider = r.get("provider") or "-"
+            lines.append(f"| @{r['handle']} | {provider} | {r['fetched']} 則 | {r['added']} 則 | {flag} |")
 
     if status_payload.get("warnings"):
         lines.extend(["", "> ⚠️ **注意事項**："])
@@ -325,6 +370,7 @@ def main():
                 runs_report.append({
                     "handle": rem_handle,
                     "start_date": get_latest_date_for_handle(existing_by_id, rem_handle),
+                    "provider": None,
                     "fetched": 0,
                     "added": 0,
                     "cost_usd": 0.0,
@@ -334,7 +380,7 @@ def main():
             break
 
         start_date = get_latest_date_for_handle(existing_by_id, handle)
-        raw_tweets, run_cost, run_state = fetch_for_handle(handle, start_date=start_date)
+        raw_tweets, run_cost, run_state, provider = fetch_for_handle(handle, start_date=start_date)
         total_run_cost += run_cost
 
         if run_state != "succeeded":
@@ -342,6 +388,7 @@ def main():
             runs_report.append({
                 "handle": handle,
                 "start_date": start_date,
+                "provider": provider,
                 "fetched": 0,
                 "added": 0,
                 "cost_usd": round(run_cost, 4),
@@ -399,6 +446,7 @@ def main():
         runs_report.append({
             "handle": handle,
             "start_date": start_date,
+            "provider": provider,
             "fetched": len(raw_tweets),
             "added": added_count,
             "cost_usd": round(run_cost, 4),
