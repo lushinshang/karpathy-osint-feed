@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T01:29:14Z",
-  "last_success_at": "2026-12-25T01:28:57Z",
+  "updated_at": "2026-12-25T01:50:38Z",
+  "last_success_at": "2026-12-25T01:50:38Z",
   "total_tweets": 242,
-  "this_run_usd": 0.0027,
+  "this_run_usd": 0.0,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.8512,
-    "monthly_remaining_usd": 4.1488,
+    "monthly_used_usd": 0.8944,
+    "monthly_remaining_usd": 4.1056,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
@@ -14,96 +14,96 @@
     "allowed": true,
     "elapsed_days": 15,
     "allowed_cumulative_usd": 2.4,
-    "reason": "第 15 天累積上限 $2.4000，已用 $0.8511，放行"
+    "reason": "第 15 天累積上限 $2.4000，已用 $0.8944，放行"
   },
   "runs": [
     {
       "handle": "karpathy",
       "start_date": "2026-12-11",
-      "provider": "xquik",
-      "fetched": 0,
+      "provider": "feedminer",
+      "fetched": 1,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "AndrewYNg",
       "start_date": "2026-12-10",
-      "provider": "xquik",
-      "fetched": 0,
+      "provider": "feedminer",
+      "fetched": 1,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "rasbt",
       "start_date": "2026-12-18",
-      "provider": "xquik",
+      "provider": "feedminer",
       "fetched": 0,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "hwchase17",
       "start_date": "2026-12-18",
-      "provider": "xquik",
+      "provider": "feedminer",
       "fetched": 0,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "bcherny",
       "start_date": "2026-12-17",
-      "provider": "xquik",
+      "provider": "feedminer",
       "fetched": 0,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "simonw",
       "start_date": "2026-12-18",
-      "provider": "xquik",
+      "provider": "feedminer",
       "fetched": 0,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "chipro",
       "start_date": "2026-12-04",
-      "provider": "xquik",
+      "provider": "feedminer",
       "fetched": 0,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "soumithchintala",
       "start_date": "2026-12-18",
-      "provider": "xquik",
+      "provider": "feedminer",
       "fetched": 0,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     },
     {
       "handle": "DrJimFan",
       "start_date": "2026-12-19",
-      "provider": "xquik",
+      "provider": "feedminer",
       "fetched": 0,
       "added": 0,
-      "cost_usd": 0.0001,
+      "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
     }
@@ -118,30 +118,30 @@
     },
     "x-leaders": {
       "state": "succeeded",
-      "fetched": 0,
+      "fetched": 2,
       "added": 0,
-      "cost_usd": 0.0007,
-      "last_attempt_at": "2026-12-25T01:28:57Z",
-      "last_success_at": "2026-12-25T01:28:57Z"
+      "cost_usd": 0.0,
+      "last_attempt_at": "2026-12-25T01:50:38Z",
+      "last_success_at": "2026-12-25T01:50:38Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2026-12-25T01:28:11Z"
+      "last_success_at": "2026-12-25T01:49:25Z"
     },
     "github-trending": {
       "state": "succeeded",
       "fetched": 24,
-      "last_success_at": "2026-12-25T01:28:11Z"
+      "last_success_at": "2026-12-25T01:49:25Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2026-12-25T01:28:11Z"
+      "last_success_at": "2026-12-25T01:49:25Z"
     }
   },
   "total_feed_items": 859,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2026-12-25T01:28:17Z",
+  "free_sources_updated_at": "2026-12-25T01:49:32Z",
   "free_sources_warnings": []
 }
