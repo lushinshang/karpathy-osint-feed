@@ -276,7 +276,7 @@
             <div class="card">
                 <span class="tag">FR-4｜上限提醒</span>
                 <h3>每人單次 20 則截斷偵測</h3>
-                <p>切換至 <code>kaitoeasyapi</code> 後單人單次上限設為 20 則（每日兩次可容納 40 則）；若抓滿 20 則自動於 Actions Summary 與看板亮警告。</p>
+                <p>主力採用 <code>feedminer</code>（支援免費方案），單人單次上限設為 20 則（每日兩次可容納 40 則）；若抓滿 20 則自動於 Actions Summary 與看板亮警告。</p>
             </div>
             <div class="card">
                 <span class="tag">FR-5｜額度透明化</span>
@@ -311,7 +311,7 @@
         <ul>
             <li><strong>資安防護</strong>：<code>APIFY_TOKEN</code> 嚴禁寫入程式碼或 Git 歷史，統一由 GitHub Repository Secrets 注入。</li>
             <li><strong>零主機維運</strong>：運算（Actions）、儲存（Git JSON）、託管（Pages）全數跑在 GitHub 免費公開架構。</li>
-            <li><strong>成本與單次上限</strong>：X 採用 <code>kaitoeasyapi</code> 每 1,000 則 <code>$0.14</code>（每人單次上限 <code>20 則</code>）；Reddit 採用 <code>apify/reddit-scraper</code>（每日 1 次各前 5 篇，<code>scrapeMode: posts</code>）；全數共用每日 <code>$0.16</code> 滾動預算閘門，免費來源（HF / GitHub / 5 RSS）零額度消耗。</li>
+            <li><strong>成本與單次上限</strong>：X 採用主 <code>feedminer</code>（每 1,000 則 <code>$0.12</code>，支援免費方案）＋ 備 <code>apidojo</code>（每人單次上限 <code>20 則</code>）；Reddit 採用 <code>apify/reddit-scraper</code>（每日 1 次各前 5 篇，<code>scrapeMode: posts</code>）；全數共用每日 <code>$0.16</code> 滾動預算閘門，免費來源（HF / GitHub / 5 RSS）零額度消耗。</li>
         </ul>
     </section>
 </div>
@@ -344,7 +344,7 @@
             badge: "v2.0 (已上線)",
             title: "四層全來源聚合",
             sub: "HF / GitHub / RSS + Reddit / X 9人 / 雙語",
-            detail: "已實作滾動日額度閘門（$0.16/天）、安全 DOM 渲染、HF Daily Papers、GitHub Trending、5 個實測 RSS、Reddit 社群獨立分頁（Apify 每日熱門前 5 篇）、9 位 X 領袖（kaitoeasyapi 每人上限 20 則），並支援免 AI 中英並存切換。"
+            detail: "已實作滾動日額度閘門（$0.16/天）、安全 DOM 渲染、HF Daily Papers、GitHub Trending、5 個實測 RSS、Reddit 社群獨立分頁（Apify 每日熱門前 5 篇）、9 位 X 領袖（主 feedminer / 備 apidojo，每人上限 20 則），並支援免 AI 中英並存切換。"
         }
     ];
     const INFO = Object.fromEntries(PRD_NODES.map(n => [n.key, `<strong>${n.badge}：</strong>${n.detail}`]));

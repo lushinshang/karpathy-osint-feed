@@ -342,7 +342,7 @@
                     <rect class="step-pill" x="397" y="185" width="54" height="18" />
                     <text class="step-pill-text" x="424" y="198">STEP 3</text>
                     <text class="node-title" x="397" y="222">Apify Cloud</text>
-                    <text class="node-sub" x="397" y="240">kaitoeasyapi X + Reddit</text>
+                    <text class="node-sub" x="397" y="240">feedminer / apidojo + Reddit</text>
                 </g>
 
                 <!-- 節點 4: GitHub Repo JSON -->
@@ -417,9 +417,9 @@
         },
         "3": {
             tag: "STEP 3｜突破封鎖",
-            title: "Apify Cloud (kaitoeasyapi + reddit-scraper)",
-            desc: "X 改用 kaitoeasyapi（$0.14/千則，無 5 次免費限制）；Reddit 用 apify/reddit-scraper（scrapeMode: posts，不抓留言）。兩者共用每月 $5 免費額度與每日 $0.16 滾動上限。",
-            file: "kaitoeasyapi X Scraper + apify/reddit-scraper",
+            title: "Apify Cloud (feedminer / apidojo + reddit-scraper)",
+            desc: "X 採主 feedminer（$0.12/千則，支援免費方案、無啟動費）＋ 備 apidojo（主失敗時自動切換）；Reddit 用 apify/reddit-scraper（scrapeMode: posts，不抓留言）。兩者共用每月 $5 免費額度與每日 $0.16 滾動上限。",
+            file: "feedminer (主) / apidojo (備) + apify/reddit-scraper",
             io: "輸入：from:{handle} -filter:replies since:... → 輸出：JSON ＋ 實際計費",
             lines: ["line-2", "line-3"]
         },

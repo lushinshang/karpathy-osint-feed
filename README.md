@@ -16,7 +16,7 @@
 flowchart TD
     A[GitHub Actions<br>台灣 08:00 &amp; 20:00 ＋ concurrency] --> F[免費來源：fetch_free_sources.py<br>HF Papers / GitHub Trending / 5 RSS]
     A --> G{滾動預算閘門<br>已用 &lt; 已過天數 × $0.16 ?}
-    G -->|逐帳號放行| X[fetch_tweets.py<br>kaitoeasyapi 9位領袖, 每人20則]
+    G -->|逐帳號放行| X[fetch_tweets.py<br>主 feedminer / 備 apidojo, 9位領袖]
     G -->|每日1次放行| R[fetch_reddit.py<br>apify/reddit-scraper 熱門各5篇]
     F --> S[feed_store.py<br>原子寫檔 ＋ ID 去重 ＋ 譯文合併]
     X --> S
@@ -36,7 +36,7 @@ flowchart TD
 | [targets.json](./targets.json) | X 追蹤名單（目前含 `@karpathy`、`@AndrewYNg`、`@rasbt` 等 9 位領袖，可隨時增減） |
 | [feed_store.py](./feed_store.py) | 共用資料層：原子寫檔（`os.replace`）、分欄位合併 `status.json`、ID 去重與套用人工譯文 |
 | [fetch_free_sources.py](./fetch_free_sources.py) | 零額度來源：HF Daily Papers API、GitHub Trending（Python/Rust/TS）、5 個已實測 RSS |
-| [fetch_tweets.py](./fetch_tweets.py) | 使用 `kaitoeasyapi` 抓取 9 位 X 領袖（每人 `maxItems: 20`、`-filter:replies`、逐帳號預算閘門） |
+| [fetch_tweets.py](./fetch_tweets.py) | 主 `feedminer` / 備 `apidojo` 自動備援抓取 9 位 X 領袖（每人 `maxItems: 20`、`-filter:replies`、逐帳號預算閘門） |
 | [fetch_reddit.py](./fetch_reddit.py) | 使用 `apify/reddit-scraper`（`scrapeMode: posts`）每日一次抓取 `LocalLLaMA` / `MachineLearning` |
 | [translations/zh-TW.json](./translations/zh-TW.json) | 免 AI 人工繁中標題與摘要對照檔（依項目 `id` 對應） |
 | [feed.json](./feed.json) | 統一 Schema v1.0 多來源情資庫 |
@@ -57,8 +57,11 @@ flowchart TD
    - 雙擊開啟本地 `index.html` 會因 `file://` 安全性無法 `fetch()` 同目錄 JSON；另曾因樣板字串多出跳脫反斜線導致整段 `<script>` 語法錯誤卡死「載入中」。後續建立 `node --check` 靜態語法檢查與 `python3 -m http.server` 本地驗證習慣。
 3. **GitHub Push Protection (`GH013`) 阻擋明文 Token**：
    - 初版曾將 `APIFY_TOKEN` 寫在腳本內遭 GitHub 擋推；改寫 Git 歷史移除明文並統一改由 `gh secret set APIFY_TOKEN` 注入。
-4. **`apidojo/tweet-scraper` 的免費方案隱性限制**：
-   - 帳號錢包明明還有 `$4.87`，但 `apidojo` 在第 6 次執行起對所有帳號全部回傳 10 筆 `{"noResults": true}`（仍照樣扣 `$0.004`）。實測切換至 **`kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest`**（`$0.14 / 千則`、無 5 次免費限制）並加上 `noResults` 過濾後徹底解決。
+4. **Apify X Scraper 多次停用與免費方案踩雷（實測收斂）**：
+   - `apidojo/tweet-scraper`：免費方案僅限每月 5 次 × 10 筆（Demo Mode），第 6 次起全回 `{"noResults": true}` 並照常扣費；目前退居極端狀況**備援**。
+   - `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest`：曾作為主力，但於 `2026-12-19` 永久停用（`HTTP 410 Gone`，`isDeprecated: true`），導致連日 `FAILED` / `TIMED-OUT`（且因未 `exit 1`，Actions 仍顯示綠燈）。
+   - `xquik/x-tweet-scraper`：實測雖回 `SUCCEEDED` 卻 9 帳號全數 `0` 筆；查 README 確認需要付費方案（Free Plan 僅回公告與 0 筆），隨即移除。
+   - 最終定案為 **`feedminer/x-tweet-scraper`（主）→ `apidojo/tweet-scraper`（備）**：`feedminer` 明確支援 Apify 免費方案（`$0.12 / 千則`、無啟動費），並保留 `noResults` 過濾與 `provider` 欄位紀錄。
 5. **合併查詢的高產帳號排擠效應 ＋ 5 則截斷實證**：
    - 9 人共用一個 `maxItems: 45` 查詢時，`@rasbt` 一人吃掉 45 格導致後 5 位全掛蛋；改回每人獨立抓取後，設 `5` 則又實測抓到 `@hwchase17` 當日共 `6` 則被截斷 1 則，最終定案每人 **`PER_HANDLE_MAX_ITEMS = 20`**。
 6. **`apify/reddit-scraper` 參數與欄位實測差異**：

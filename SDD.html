@@ -271,7 +271,7 @@
                 <tr><th>項目</th><th>實作方案</th><th>實測數據 / 邊界</th></tr>
             </thead>
             <tbody>
-                <tr><td>X 爬蟲</td><td>Apify <code>kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest</code></td><td><code>$0.00014 / 則</code>（<code>$0.14 / 千則</code>，無 5 次免費限制）；每人獨立執行 <code>PER_HANDLE_MAX_ITEMS = 20</code>，過濾 <code>noResults</code> 與 <code>isReply</code>。</td></tr>
+                <tr><td>X 爬蟲</td><td>主：Apify <code>feedminer/x-tweet-scraper</code><br>備：Apify <code>apidojo/tweet-scraper</code></td><td><code>feedminer</code> <code>$0.00012 / 則</code>（<code>$0.12 / 千則</code>、無啟動費、支援免費方案）；主非 <code>succeeded</code> 時自動切換 <code>apidojo</code>（Free Plan 限每月 5 次 × 10 筆）；每人獨立執行 <code>PER_HANDLE_MAX_ITEMS = 20</code>，過濾 <code>noResults</code> 與 <code>isReply</code>。</td></tr>
                 <tr><td>Reddit 爬蟲</td><td>Apify <code>apify/reddit-scraper</code></td><td><code>scrapeMode: "posts"</code>（<code>$0.004 / 篇 + $0.001 / 次啟動</code>）；<code>r/LocalLLaMA</code>、<code>r/MachineLearning</code> 每日 1 次各前 5 篇，讀取 <code>authorName</code>，<code>source_type: "community"</code>。</td></tr>
                 <tr><td>免費來源</td><td>HF API / GitHub HTML / 5 個 RSS</td><td>實測全部 <code>HTTP 200</code>（HF Daily Papers、GitHub Trending、Latent Space、Ahead of AI、Lilian Weng、DeepMind、OpenAI）；Anthropic <code>/rss.xml</code> 為 <code>404</code>。</td></tr>
                 <tr><td>滾動預算與原子寫檔</td><td><code>feed_store.py</code> ＋ 逐帳號閘門</td><td>每次啟動 Actor 前重查 <code>已用 &lt; 已過天數 × $0.16</code>；JSON 一律透過暫存檔 ＋ <code>os.replace()</code> 原子寫入，分欄位合併 <code>status.json</code> 不互相覆蓋。</td></tr>
@@ -294,9 +294,9 @@
         {
             key: "apify",
             title: "2. Apify 輪詢抓取",
-            sub: "kaitoeasyapi X ＋ apify/reddit-scraper",
-            html: "<strong>2. Apify 輪詢抓取：</strong>POST 至 <code>kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest</code>（及每日一次 <code>apify~reddit-scraper</code>），查詢帶入 <code>-filter:replies</code> 與 <code>since:</code>；每 3 秒查一次狀態直到 <code>SUCCEEDED</code>，並記下該次 <code>usageTotalUsd</code>。",
-            text: "POST 至 kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest（及每日一次 apify~reddit-scraper），查詢帶入 -filter:replies 與 since:；每 3 秒查一次狀態直到 SUCCEEDED，並記下該次 usageTotalUsd。"
+            sub: "主 feedminer / 備 apidojo ＋ reddit-scraper",
+            html: "<strong>2. Apify 輪詢抓取：</strong>X 先 POST 至 <code>feedminer~x-tweet-scraper</code>，若非 <code>succeeded</code> 則自動備援切換至 <code>apidojo~tweet-scraper</code>（及每日一次 <code>apify~reddit-scraper</code>）；查詢帶入 <code>-filter:replies</code> 與 <code>since:</code>，每 3 秒查一次狀態直到 <code>SUCCEEDED</code>，並累加記錄 <code>usageTotalUsd</code> 與 <code>provider</code>。",
+            text: "X 先 POST 至 feedminer~x-tweet-scraper，若非 succeeded 則自動備援切換至 apidojo~tweet-scraper（及每日一次 apify~reddit-scraper）；查詢帶入 -filter:replies 與 since:，每 3 秒查一次狀態直到 SUCCEEDED，並累加記錄 usageTotalUsd 與 provider。"
         },
         {
             key: "merge",
