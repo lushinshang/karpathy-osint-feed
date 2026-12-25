@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T05:38:35Z",
-  "last_success_at": "2026-12-25T05:38:35Z",
-  "total_tweets": 242,
+  "updated_at": "2026-12-25T18:38:30Z",
+  "last_success_at": "2026-12-25T18:38:30Z",
+  "total_tweets": 248,
   "this_run_usd": 0.0,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 0.9023,
-    "monthly_remaining_usd": 4.0977,
+    "monthly_used_usd": 0.9275,
+    "monthly_remaining_usd": 4.0725,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
@@ -14,7 +14,7 @@
     "allowed": true,
     "elapsed_days": 15,
     "allowed_cumulative_usd": 2.4,
-    "reason": "第 15 天累積上限 $2.4000，已用 $0.9023，放行"
+    "reason": "第 15 天累積上限 $2.4000，已用 $0.9275，放行"
   },
   "runs": [
     {
@@ -41,8 +41,8 @@
       "handle": "rasbt",
       "start_date": "2026-12-18",
       "provider": "feedminer",
-      "fetched": 0,
-      "added": 0,
+      "fetched": 7,
+      "added": 6,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -118,30 +118,30 @@
     },
     "x-leaders": {
       "state": "succeeded",
-      "fetched": 2,
-      "added": 0,
+      "fetched": 9,
+      "added": 6,
       "cost_usd": 0.0,
-      "last_attempt_at": "2026-12-25T05:38:35Z",
-      "last_success_at": "2026-12-25T05:38:35Z"
+      "last_attempt_at": "2026-12-25T18:38:30Z",
+      "last_success_at": "2026-12-25T18:38:30Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2026-12-25T05:37:15Z"
+      "last_success_at": "2026-12-25T18:37:16Z"
     },
     "github-trending": {
       "state": "succeeded",
       "fetched": 24,
-      "last_success_at": "2026-12-25T05:37:15Z"
+      "last_success_at": "2026-12-25T18:37:16Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2026-12-25T05:37:15Z"
+      "last_success_at": "2026-12-25T18:37:16Z"
     }
   },
-  "total_feed_items": 874,
+  "total_feed_items": 910,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2026-12-25T05:37:21Z",
+  "free_sources_updated_at": "2026-12-25T18:37:22Z",
   "free_sources_warnings": []
 }
