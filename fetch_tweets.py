@@ -12,8 +12,8 @@ TARGETS_FILE = "targets.json"
 OUTPUT_FILE = "karpathy_intelligence.json"
 X_ACTORS = [
     {
-        "name": "xquik",
-        "id": "xquik~x-tweet-scraper",
+        "name": "feedminer",
+        "id": "feedminer~x-tweet-scraper",
         "role": "primary",
     },
     {
@@ -190,18 +190,12 @@ def evaluate_rollover_budget(balance):
 
 
 def build_actor_payload(actor_name, term):
-    if actor_name == "apidojo":
-        return {
-            "searchTerms": [term],
-            "maxItems": PER_HANDLE_MAX_ITEMS,
-            "sort": "Latest",
-            "tweetLanguage": "en",
-        }
+    # feedminer 與 apidojo 皆採用 sort / tweetLanguage 參數
     return {
         "searchTerms": [term],
         "maxItems": PER_HANDLE_MAX_ITEMS,
-        "queryType": "Latest",
-        "lang": "en",
+        "sort": "Latest",
+        "tweetLanguage": "en",
     }
 
 
