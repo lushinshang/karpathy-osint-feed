@@ -1,7 +1,559 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T05:32:40Z",
+  "generated_at": "2026-12-26T17:36:33Z",
   "items": [
+    {
+      "id": "github:future-agi/future-agi",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/future-agi/future-agi",
+      "title": {
+        "original": "future-agi/future-agi",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:d796d0a7a5b3d2af"
+      },
+      "authors": [
+        "future-agi"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 698,
+        "total_stars": 6322
+      },
+      "source_metadata": {
+        "repo": "future-agi/future-agi",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 5
+      }
+    },
+    {
+      "id": "github:sergebulaev/linkedin-skills",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/sergebulaev/linkedin-skills",
+      "title": {
+        "original": "sergebulaev/linkedin-skills",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:943615a431814664"
+      },
+      "authors": [
+        "sergebulaev"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 214,
+        "total_stars": 7088
+      },
+      "source_metadata": {
+        "repo": "sergebulaev/linkedin-skills",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 6
+      }
+    },
+    {
+      "id": "github:opendatalab/MinerU",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/opendatalab/MinerU",
+      "title": {
+        "original": "opendatalab/MinerU",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:fc5ac7dafcfab1d7"
+      },
+      "authors": [
+        "opendatalab"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 51,
+        "total_stars": 86064
+      },
+      "source_metadata": {
+        "repo": "opendatalab/MinerU",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 7
+      }
+    },
+    {
+      "id": "github:microsoft/graphrag",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/microsoft/graphrag",
+      "title": {
+        "original": "microsoft/graphrag",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:748b287c70c3ca72"
+      },
+      "authors": [
+        "microsoft"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "python"
+      ],
+      "metrics": {
+        "stars_today": 199,
+        "total_stars": 37467
+      },
+      "source_metadata": {
+        "repo": "microsoft/graphrag",
+        "trending_languages": [
+          "python"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 8
+      }
+    },
+    {
+      "id": "github:EasyTier/EasyTier",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/EasyTier/EasyTier",
+      "title": {
+        "original": "EasyTier/EasyTier",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "A simple, decentralized mesh VPN with WireGuard support.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:b7633964397488df"
+      },
+      "authors": [
+        "EasyTier"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 24,
+        "total_stars": 15986
+      },
+      "source_metadata": {
+        "repo": "EasyTier/EasyTier",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 2
+      }
+    },
+    {
+      "id": "github:stalwartlabs/stalwart",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/stalwartlabs/stalwart",
+      "title": {
+        "original": "stalwartlabs/stalwart",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:77c802145e36d727"
+      },
+      "authors": [
+        "stalwartlabs"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 43,
+        "total_stars": 17271
+      },
+      "source_metadata": {
+        "repo": "stalwartlabs/stalwart",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 3
+      }
+    },
+    {
+      "id": "github:alphaXiv/OpenResearch",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/alphaXiv/OpenResearch",
+      "title": {
+        "original": "alphaXiv/OpenResearch",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Turn your coding agents into research agents",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:6210c9f92cb84bd1"
+      },
+      "authors": [
+        "alphaXiv"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 184,
+        "total_stars": 9293
+      },
+      "source_metadata": {
+        "repo": "alphaXiv/OpenResearch",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 4
+      }
+    },
+    {
+      "id": "github:max-sixty/worktrunk",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/max-sixty/worktrunk",
+      "title": {
+        "original": "max-sixty/worktrunk",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:4cb1af72ef07460b"
+      },
+      "authors": [
+        "max-sixty"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 17,
+        "total_stars": 13152
+      },
+      "source_metadata": {
+        "repo": "max-sixty/worktrunk",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 5
+      }
+    },
+    {
+      "id": "github:storytold/lightcraft",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/storytold/lightcraft",
+      "title": {
+        "original": "storytold/lightcraft",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:3ea538c1010495f3"
+      },
+      "authors": [
+        "storytold"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "rust"
+      ],
+      "metrics": {
+        "stars_today": 33,
+        "total_stars": 17270
+      },
+      "source_metadata": {
+        "repo": "storytold/lightcraft",
+        "trending_languages": [
+          "rust"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 7
+      }
+    },
+    {
+      "id": "github:anthropics/claude-code-action",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/anthropics/claude-code-action",
+      "title": {
+        "original": "anthropics/claude-code-action",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Trending GitHub repository",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:fdd5f542df7b74a0"
+      },
+      "authors": [
+        "anthropics"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 251,
+        "total_stars": 10935
+      },
+      "source_metadata": {
+        "repo": "anthropics/claude-code-action",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 1
+      }
+    },
+    {
+      "id": "github:meta/astryx",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/meta/astryx",
+      "title": {
+        "original": "meta/astryx",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "An open source design system that's fully customizable and agent ready",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:a0673639e5898809"
+      },
+      "authors": [
+        "meta"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 230,
+        "total_stars": 37729
+      },
+      "source_metadata": {
+        "repo": "meta/astryx",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 3
+      }
+    },
+    {
+      "id": "github:Dokploy/dokploy",
+      "source_id": "github-trending",
+      "source_type": "repository",
+      "source_name": "GitHub Trending",
+      "canonical_url": "https://github.com/Dokploy/dokploy",
+      "title": {
+        "original": "Dokploy/dokploy",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "summary": {
+        "original": "Open Source Alternative to Vercel, Netlify and Heroku.",
+        "original_lang": "en",
+        "zh_tw": null
+      },
+      "translation": {
+        "method": null,
+        "updated_at": null,
+        "source_hash": "sha256:afd5083207f49b6d"
+      },
+      "authors": [
+        "Dokploy"
+      ],
+      "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
+      "published_at": null,
+      "first_seen_at": "2026-12-26T17:35:52Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
+      "tags": [
+        "github",
+        "trending",
+        "typescript"
+      ],
+      "metrics": {
+        "stars_today": 14,
+        "total_stars": 39208
+      },
+      "source_metadata": {
+        "repo": "Dokploy/dokploy",
+        "trending_languages": [
+          "typescript"
+        ],
+        "snapshot_date": "2026-12-26",
+        "rank": 7
+      }
+    },
     {
       "id": "github:rmyndharis/OpenWA",
       "source_id": "github-trending",
@@ -280,15 +832,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 142,
-        "total_stars": 7522
+        "stars_today": 519,
+        "total_stars": 7877
       },
       "source_metadata": {
         "repo": "0x0funky/agent-sprite-forge",
@@ -296,7 +848,7 @@
           "python"
         ],
         "snapshot_date": "2026-12-26",
-        "rank": 5
+        "rank": 2
       }
     },
     {
@@ -464,15 +1016,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "rust"
       ],
       "metrics": {
-        "stars_today": 9,
-        "total_stars": 24556
+        "stars_today": 11,
+        "total_stars": 24559
       },
       "source_metadata": {
         "repo": "uutils/coreutils",
@@ -480,7 +1032,7 @@
           "rust"
         ],
         "snapshot_date": "2026-12-26",
-        "rank": 2
+        "rank": 6
       }
     },
     {
@@ -694,15 +1246,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 83,
-        "total_stars": 9727
+        "stars_today": 295,
+        "total_stars": 9787
       },
       "source_metadata": {
         "repo": "ccch1mneyyy/dsh-TUI",
@@ -710,7 +1262,7 @@
           "typescript"
         ],
         "snapshot_date": "2026-12-26",
-        "rank": 1
+        "rank": 6
       }
     },
     {
@@ -740,15 +1292,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 354,
-        "total_stars": 26178
+        "stars_today": 910,
+        "total_stars": 26592
       },
       "source_metadata": {
         "repo": "thesysdev/openui",
@@ -832,15 +1384,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 51,
-        "total_stars": 28872
+        "stars_today": 28,
+        "total_stars": 28886
       },
       "source_metadata": {
         "repo": "TanStack/table",
@@ -848,7 +1400,7 @@
           "typescript"
         ],
         "snapshot_date": "2026-12-26",
-        "rank": 6
+        "rank": 5
       }
     },
     {
@@ -924,15 +1476,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 252,
-        "total_stars": 9195
+        "stars_today": 126,
+        "total_stars": 9265
       },
       "source_metadata": {
         "repo": "agegr/pi-web",
@@ -940,7 +1492,7 @@
           "typescript"
         ],
         "snapshot_date": "2026-12-26",
-        "rank": 8
+        "rank": 4
       }
     },
     {
@@ -1134,7 +1686,7 @@
       "avatar": null,
       "published_at": "2026-12-24T19:22:22Z",
       "first_seen_at": "2026-12-25T01:28:11Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "latent-space"
@@ -1218,23 +1770,23 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-24T18:36:45Z",
-      "last_seen_at": "2026-12-25T05:37:15Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 361,
-        "total_stars": 17187
+        "stars_today": 1295,
+        "total_stars": 19271
       },
       "source_metadata": {
         "repo": "Thysrael/Horizon",
         "trending_languages": [
           "python"
         ],
-        "snapshot_date": "2026-12-25",
-        "rank": 8
+        "snapshot_date": "2026-12-26",
+        "rank": 1
       }
     },
     {
@@ -1264,15 +1816,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-24T18:36:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "rust"
       ],
       "metrics": {
-        "stars_today": 294,
-        "total_stars": 10291
+        "stars_today": 341,
+        "total_stars": 10376
       },
       "source_metadata": {
         "repo": "pydantic/monty",
@@ -1310,15 +1862,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-24T18:36:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "rust"
       ],
       "metrics": {
-        "stars_today": 100,
-        "total_stars": 1976
+        "stars_today": 69,
+        "total_stars": 2025
       },
       "source_metadata": {
         "repo": "jazzenchen/agent-hud-open",
@@ -1889,7 +2441,7 @@
       "avatar": null,
       "published_at": "2026-12-24T08:09:05Z",
       "first_seen_at": "2026-12-24T18:36:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "latent-space"
@@ -3117,7 +3669,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-24T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3160,13 +3712,13 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-24T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
       ],
       "metrics": {
-        "upvotes": 103
+        "upvotes": 177
       },
       "source_metadata": {
         "paper_id": "2612.41450"
@@ -3199,7 +3751,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-24T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3242,7 +3794,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-24T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3285,7 +3837,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-24T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3328,7 +3880,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-24T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3367,7 +3919,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-24T00:00:00Z",
       "first_seen_at": "2026-12-26T05:31:32Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -3493,7 +4045,7 @@
       "avatar": null,
       "published_at": "2026-12-23T15:00:00Z",
       "first_seen_at": "2026-12-23T18:54:39Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "latent-space"
@@ -3613,7 +4165,7 @@
       "avatar": null,
       "published_at": "2026-12-23T07:44:11Z",
       "first_seen_at": "2026-12-23T18:54:39Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "latent-space"
@@ -3774,7 +4326,7 @@
       "avatar": null,
       "published_at": "2026-12-23T00:00:00Z",
       "first_seen_at": "2026-12-23T18:54:39Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "openai-news"
@@ -4198,7 +4750,7 @@
       "avatar": null,
       "published_at": "2026-12-23T00:00:00Z",
       "first_seen_at": "2026-12-24T05:46:00Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "openai-news"
@@ -4740,7 +5292,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-23T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -4783,7 +5335,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-23T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -5037,15 +5589,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-22T19:04:40Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 1962,
-        "total_stars": 171987
+        "stars_today": 1280,
+        "total_stars": 172686
       },
       "source_metadata": {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -5053,7 +5605,7 @@
           "python"
         ],
         "snapshot_date": "2026-12-26",
-        "rank": 2
+        "rank": 3
       }
     },
     {
@@ -5400,7 +5952,7 @@
       "avatar": null,
       "published_at": "2026-12-22T19:00:00Z",
       "first_seen_at": "2026-12-23T05:43:26Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "openai-news"
@@ -5480,7 +6032,7 @@
       "avatar": null,
       "published_at": "2026-12-22T14:02:46Z",
       "first_seen_at": "2026-12-22T19:04:40Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -5559,7 +6111,7 @@
       "avatar": null,
       "published_at": "2026-12-22T12:00:00Z",
       "first_seen_at": "2026-12-23T05:43:26Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "openai-news"
@@ -5766,7 +6318,7 @@
       "avatar": null,
       "published_at": "2026-12-22T03:18:21Z",
       "first_seen_at": "2026-12-22T06:24:26Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "latent-space"
@@ -5845,7 +6397,7 @@
       "avatar": null,
       "published_at": "2026-12-22T00:00:00Z",
       "first_seen_at": "2026-12-22T19:04:40Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "openai-news"
@@ -6598,7 +7150,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-22T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -6641,7 +7193,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-22T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -6684,7 +7236,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-22T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -6807,7 +7359,7 @@
       "avatar": null,
       "published_at": "2026-12-21T23:10:40Z",
       "first_seen_at": "2026-12-22T06:24:26Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -6845,7 +7397,7 @@
       "avatar": null,
       "published_at": "2026-12-21T22:53:28Z",
       "first_seen_at": "2026-12-22T06:24:26Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -7246,7 +7798,7 @@
       "avatar": null,
       "published_at": "2026-12-21T19:58:55Z",
       "first_seen_at": "2026-12-21T20:59:17Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "latent-space"
@@ -7363,7 +7915,7 @@
       "avatar": null,
       "published_at": "2026-12-21T14:00:00Z",
       "first_seen_at": "2026-12-21T20:59:17Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "openai-news"
@@ -8399,7 +8951,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-21T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -8438,7 +8990,7 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-21T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
@@ -8687,15 +9239,15 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-20T17:07:39Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "python"
       ],
       "metrics": {
-        "stars_today": 1504,
-        "total_stars": 11801
+        "stars_today": 1377,
+        "total_stars": 12513
       },
       "source_metadata": {
         "repo": "kalil0321/reverse-api-engineer",
@@ -8703,7 +9255,7 @@
           "python"
         ],
         "snapshot_date": "2026-12-26",
-        "rank": 3
+        "rank": 4
       }
     },
     {
@@ -10609,7 +11161,7 @@
       "avatar": null,
       "published_at": "2026-12-19T12:51:30Z",
       "first_seen_at": "2026-12-19T16:52:42Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -11235,13 +11787,13 @@
       "avatar": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
       "published_at": "2026-12-19T00:00:00Z",
       "first_seen_at": "2026-12-25T18:37:16Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "paper",
         "huggingface"
       ],
       "metrics": {
-        "upvotes": 8
+        "upvotes": 9
       },
       "source_metadata": {
         "paper_id": "2612.31909"
@@ -12586,22 +13138,22 @@
       "avatar": "https://github.githubassets.com/favicons/favicon-dark.svg",
       "published_at": null,
       "first_seen_at": "2026-12-18T17:36:54Z",
-      "last_seen_at": "2026-12-25T18:37:16Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "github",
         "trending",
         "typescript"
       ],
       "metrics": {
-        "stars_today": 2961,
-        "total_stars": 213106
+        "stars_today": 1973,
+        "total_stars": 215003
       },
       "source_metadata": {
         "repo": "stablyai/orca",
         "trending_languages": [
           "typescript"
         ],
-        "snapshot_date": "2026-12-25",
+        "snapshot_date": "2026-12-26",
         "rank": 8
       }
     },
@@ -18797,7 +19349,7 @@
       "avatar": null,
       "published_at": "2026-12-16T20:03:38Z",
       "first_seen_at": "2026-12-16T20:57:49Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -19885,7 +20437,7 @@
       "avatar": null,
       "published_at": "2026-12-16T16:00:35Z",
       "first_seen_at": "2026-12-16T20:57:49Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -23067,7 +23619,7 @@
       "avatar": null,
       "published_at": "2026-12-15T18:01:30Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -23223,7 +23775,7 @@
       "avatar": null,
       "published_at": "2026-12-15T17:53:30Z",
       "first_seen_at": "2026-12-15T19:17:52Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -23634,7 +24186,7 @@
       "avatar": null,
       "published_at": "2026-12-15T09:55:26Z",
       "first_seen_at": "2026-12-16T11:37:01Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "deepmind-blog"
@@ -29117,7 +29669,7 @@
       "avatar": null,
       "published_at": "2026-12-12T12:21:28Z",
       "first_seen_at": "2026-12-12T14:32:48Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -31370,7 +31922,7 @@
       "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg",
       "published_at": "2026-12-11T16:46:58Z",
       "first_seen_at": "2026-12-11T22:46:46Z",
-      "last_seen_at": "2026-12-26T05:31:37Z",
+      "last_seen_at": "2026-12-26T17:35:58Z",
       "tags": [
         "x",
         "karpathy"
@@ -37919,7 +38471,7 @@
       "avatar": null,
       "published_at": "2026-11-15T12:10:37Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -38252,7 +38804,7 @@
       "avatar": null,
       "published_at": "2026-10-24T11:14:32Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "ahead-of-ai"
@@ -38779,7 +39331,7 @@
       "avatar": null,
       "published_at": "2026-07-04T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -38817,7 +39369,7 @@
       "avatar": null,
       "published_at": "2026-06-24T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -38855,7 +39407,7 @@
       "avatar": null,
       "published_at": "2025-05-01T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -38893,7 +39445,7 @@
       "avatar": null,
       "published_at": "2024-11-28T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -38931,7 +39483,7 @@
       "avatar": null,
       "published_at": "2024-07-07T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "lilian-weng"
@@ -38969,7 +39521,7 @@
       "avatar": null,
       "published_at": "2024-04-12T00:00:00Z",
       "first_seen_at": "2026-12-11T22:49:45Z",
-      "last_seen_at": "2026-12-26T05:31:32Z",
+      "last_seen_at": "2026-12-26T17:35:52Z",
       "tags": [
         "article",
         "lilian-weng"
