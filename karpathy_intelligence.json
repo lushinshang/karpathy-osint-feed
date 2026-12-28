@@ -110,6 +110,61 @@
     "like_count": 1417
   },
   {
+    "id": "2136492031333867839",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-25T15:59:29Z",
+    "text": "For the last video in this year's Datasette advent calendar, here's my process for building and releasing new plugins for Datasette https://t.co/guIUBkQRMU",
+    "url": "https://x.com/simonw/status/2136492031333867839",
+    "retweet_count": 2,
+    "like_count": 88
+  },
+  {
+    "id": "2136490269990396083",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-25T15:52:29Z",
+    "text": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping harbor seals https://t.co/MKNOQUeTvx https://t.co/ObEl6DchKY",
+    "url": "https://x.com/simonw/status/2136490269990396083",
+    "retweet_count": 6,
+    "like_count": 200
+  },
+  {
+    "id": "2136402992245182583",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-25T10:05:40Z",
+    "text": "Hah, First time I've been in a post-credit scene",
+    "url": "https://x.com/simonw/status/2136402992245182583",
+    "retweet_count": 8,
+    "like_count": 328
+  },
+  {
+    "id": "2136238267758673933",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-24T23:11:07Z",
+    "text": "Alex Garcia introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite https://t.co/Zuw1NazrAe",
+    "url": "https://x.com/simonw/status/2136238267758673933",
+    "retweet_count": 6,
+    "like_count": 104
+  },
+  {
+    "id": "2136237433247453364",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-24T23:07:48Z",
+    "text": "Here's a video about Datasette Edit - a new variant of my Datasette Lite (Datasette in Pyodide/WebAssembly) that is designed to provide a free browser-based tool for loading data into SQLite, modifying and cleaning it, and download the resulting file https://t.co/BRFhkGXRTF",
+    "url": "https://x.com/simonw/status/2136237433247453364",
+    "retweet_count": 2,
+    "like_count": 71
+  },
+  {
     "id": "2136233775134892493",
     "handle": "hwchase17",
     "author": "Harrison Chase",
@@ -132,6 +187,17 @@
     "like_count": 266
   },
   {
+    "id": "2136130717159416226",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-24T16:03:45Z",
+    "text": "RT @realpython: Write the README yourself. Then tell Claude Code to implement the software based on it.\n\nSimon Willison says that got him about 90% of the way on some projects. What makes it work is the setup he does first, and it isn't a better prompt.\n\nhttps://t.co/peDeLCCeYM",
+    "url": "https://x.com/simonw/status/2136130717159416226",
+    "retweet_count": 8,
+    "like_count": 0
+  },
+  {
     "id": "2136103602318148023",
     "handle": "rasbt",
     "author": "Sebastian Raschka",
@@ -151,6 +217,17 @@
     "text": "RT @sydneyrunkle: an “AI teammate” is like the world’s best chief of staff. it\n\n- gets stuff done\n- is always available\n- learns quickly\n- is a great communicator\n- remembers the little things\n\nyou’ll need one to help you w work in 2027",
     "url": "https://x.com/hwchase17/status/2135932894279549176",
     "retweet_count": 3,
+    "like_count": 0
+  },
+  {
+    "id": "2135917868059684988",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "2026-12-24T01:57:57Z",
+    "text": "RT @karenzzhou: a few weeks ago i designed and built TML-DestructiveActions and TML-SafeAgent really really wanting to expose a failure mode outcome-only evals miss: an agent can complete the requested task perfectly correctly while destroying, exposing, or activating things it was never",
+    "url": "https://x.com/soumithchintala/status/2135917868059684988",
+    "retweet_count": 5,
     "like_count": 0
   },
   {
@@ -176,6 +253,17 @@
     "like_count": 0
   },
   {
+    "id": "2135858124678422990",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "2026-12-23T22:00:33Z",
+    "text": "as our models got more capable, we spent a ton of time and thought into monitoring and taming them -- including rollout/tool-call monitoring and environment restrictions.\nThis is really important for building a safe model, but also building a well-crafted model that does what you",
+    "url": "https://x.com/soumithchintala/status/2135858124678422990",
+    "retweet_count": 21,
+    "like_count": 297
+  },
+  {
     "id": "2135837567732117896",
     "handle": "hwchase17",
     "author": "Harrison Chase",
@@ -195,6 +283,17 @@
     "text": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.\n\nAvailable on Pro, Max and Ultra. https://t.co/JJjXGmjXYz",
     "url": "https://x.com/bcherny/status/2135835756379918367",
     "retweet_count": 861,
+    "like_count": 0
+  },
+  {
+    "id": "2135826091138757052",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "2026-12-23T19:53:16Z",
+    "text": "RT @johnschulman2: Great essay on how oursourcing intellectual work will lead to human disempowerment\n\n&gt; doing the work is how we figure out and revise what we are trying to achieve\"\n\n&gt; We should refuse to delegate when engaging in the deliberative process is likely to change or at least more",
+    "url": "https://x.com/soumithchintala/status/2135826091138757052",
+    "retweet_count": 223,
     "like_count": 0
   },
   {
@@ -297,6 +396,28 @@
     "like_count": 90
   },
   {
+    "id": "2135682460272988376",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-23T10:22:32Z",
+    "text": "Anyone got a feeling for if these reply-bots are run by real (misguided) individuals using their actual names, or if they are mostly made up identities for the purpose of growing an account to sell later?",
+    "url": "https://x.com/simonw/status/2135682460272988376",
+    "retweet_count": 3,
+    "like_count": 207
+  },
+  {
+    "id": "2135668212410843389",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-23T09:25:55Z",
+    "text": "New on the Datasette Advent calendar: Using OpenTelemetry Traces in Datasette to fix slow SQL by @agarcia_me - if you're unfamiliar with OpenTelemetry and tracing this is a great intro even if you don't plan to use it with Datasette yourself https://t.co/4JJWlBl1zO",
+    "url": "https://x.com/simonw/status/2135668212410843389",
+    "retweet_count": 14,
+    "like_count": 83
+  },
+  {
     "id": "2135507240836846056",
     "handle": "bcherny",
     "author": "Boris Cherny",
@@ -305,6 +426,28 @@
     "text": "RT @claudeai: Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN",
     "url": "https://x.com/bcherny/status/2135507240836846056",
     "retweet_count": 1487,
+    "like_count": 0
+  },
+  {
+    "id": "2135501901798195278",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-22T22:25:03Z",
+    "text": "RT @patio11: As a reminder, the original “draw a pelican on a bicycle” was by @simonw in the ancient history of 25 months ago, and produced output like: https://t.co/ztdHEEKJKh",
+    "url": "https://x.com/simonw/status/2135501901798195278",
+    "retweet_count": 185,
+    "like_count": 0
+  },
+  {
+    "id": "2135501251060142185",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-22T22:22:28Z",
+    "text": "RT @goodside: Opus 5.6 draws a pelican on a bicycle, but it's a 20KB demoscene executable, written in C++ and GLSL with some assembly.\n\nThe black hole at the end bends light using general relativity, integrating rays along null geodesics in Schwarzschild spacetime. https://t.co/MKPyY23GY3",
+    "url": "https://x.com/simonw/status/2135501251060142185",
+    "retweet_count": 139,
     "like_count": 0
   },
   {
@@ -339,6 +482,17 @@
     "url": "https://x.com/bcherny/status/2135178630749942073",
     "retweet_count": 258,
     "like_count": 0
+  },
+  {
+    "id": "2135160944611459135",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-21T23:50:13Z",
+    "text": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies https://t.co/j1q3nW5PGA",
+    "url": "https://x.com/simonw/status/2135160944611459135",
+    "retweet_count": 36,
+    "like_count": 666
   },
   {
     "id": "2135160262756123032",
@@ -396,6 +550,28 @@
     "like_count": 0
   },
   {
+    "id": "2135141432121864332",
+    "handle": "soumithchintala",
+    "author": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
+    "created_at": "2026-12-21T22:32:41Z",
+    "text": "Inkling 2 mini on your macbook doing what OpenAI Skydive does, and relatively well!",
+    "url": "https://x.com/soumithchintala/status/2135141432121864332",
+    "retweet_count": 89,
+    "like_count": 1673
+  },
+  {
+    "id": "2135105357316071447",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-21T20:09:20Z",
+    "text": "Opus 5.6 is apparently better at 3D, so...\n\n&gt; Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of https://t.co/7fzdwf6kUc",
+    "url": "https://x.com/simonw/status/2135105357316071447",
+    "retweet_count": 29,
+    "like_count": 683
+  },
+  {
     "id": "2135104183485501802",
     "handle": "bcherny",
     "author": "Boris Cherny",
@@ -405,6 +581,17 @@
     "url": "https://x.com/bcherny/status/2135104183485501802",
     "retweet_count": 362,
     "like_count": 9336
+  },
+  {
+    "id": "2134789843771420990",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-20T23:15:35Z",
+    "text": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a &lt;datasette-lite&gt; web Component, making it trivial to drop into any web page with any data - here's a video demo https://t.co/o931mqoEcp",
+    "url": "https://x.com/simonw/status/2134789843771420990",
+    "retweet_count": 10,
+    "like_count": 182
   },
   {
     "id": "2134631401547002050",
@@ -429,6 +616,17 @@
     "like_count": 344
   },
   {
+    "id": "2134338983400534467",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-19T17:24:02Z",
+    "text": "RT @realpython: Drop a coding agent into a messy project, and it copies the mess.\n\nSo @simonw starts every project from the same cookiecutter template. On some, he wrote only the README, and Claude Code got him 90% of the way.\n\nhttps://t.co/Ybs1flUq8B https://t.co/a2mxd6Uhzr",
+    "url": "https://x.com/simonw/status/2134338983400534467",
+    "retweet_count": 7,
+    "like_count": 0
+  },
+  {
     "id": "2134293493237362854",
     "handle": "rasbt",
     "author": "Sebastian Raschka",
@@ -444,44 +642,44 @@
     "handle": "DrJimFan",
     "author": "Jim Fan",
     "avatar": "https://pbs.twimg.com/profile_images/1554922493101559808/SYSZhbcd_normal.jpg",
-    "created_at": "Sat Dec 19 01:54:26 +0000 2026",
-    "text": "RT @yukez: SuperSONIC has arrived!\n\nWe built a unified, perceptive whole-body controller for humanoid loco-manipulation. It enables a human…",
+    "created_at": "2026-12-19T01:54:26Z",
+    "text": "RT @yukez: SuperSONIC has arrived!\n\nWe built a unified, perceptive whole-body controller for humanoid loco-manipulation. It enables a humanoid robot to open cabinets, pick up objects, and carry them up a flight of stairs, all in one policy.\n\nLike SONIC, the code will be open-sourced!",
     "url": "https://x.com/DrJimFan/status/2134105041594130630",
-    "retweet_count": 12,
-    "like_count": 87
+    "retweet_count": 34,
+    "like_count": 0
   },
   {
     "id": "2134067269777203419",
     "handle": "simonw",
     "author": "Simon Willison",
     "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
-    "created_at": "Fri Dec 18 23:24:20 +0000 2026",
+    "created_at": "2026-12-18T23:24:20Z",
     "text": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import! https://t.co/xRCQONsH5B",
     "url": "https://x.com/simonw/status/2134067269777203419",
-    "retweet_count": 1,
-    "like_count": 20
+    "retweet_count": 4,
+    "like_count": 76
   },
   {
     "id": "2134063362694840512",
     "handle": "soumithchintala",
     "author": "Soumith Chintala",
     "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_normal.jpg",
-    "created_at": "Fri Dec 18 23:08:49 +0000 2026",
-    "text": "RT @thinkymachines: Agents let more people tinker, but are they any good? We’re releasing TinkerBench, a benchmark that measures how well a…",
+    "created_at": "2026-12-18T23:08:49Z",
+    "text": "RT @thinkymachines: Agents let more people tinker, but are they any good? We’re releasing TinkerBench, a benchmark that measures how well agents fine-tune models on Tinker.\n\nThe best agents improve a model by 28%, and the fine-tuned model runs at about 1% of a frontier model's cost.",
     "url": "https://x.com/soumithchintala/status/2134063362694840512",
-    "retweet_count": 86,
-    "like_count": 870
+    "retweet_count": 170,
+    "like_count": 0
   },
   {
     "id": "2134046787157827963",
     "handle": "simonw",
     "author": "Simon Willison",
     "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
-    "created_at": "Fri Dec 18 22:02:57 +0000 2026",
+    "created_at": "2026-12-18T22:02:57Z",
     "text": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California)\nhttps://t.co/YYXHf1SNjN",
     "url": "https://x.com/simonw/status/2134046787157827963",
-    "retweet_count": 4,
-    "like_count": 26
+    "retweet_count": 5,
+    "like_count": 62
   },
   {
     "id": "2134010475092566277",
@@ -2501,11 +2699,11 @@
     "handle": "chipro",
     "author": "Chip Huyen",
     "avatar": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_normal.jpg",
-    "created_at": "Fri Dec 04 22:05:23 +0000 2026",
+    "created_at": "2026-12-04T22:05:23Z",
     "text": "Gpt-5 level model running on an iPhone.\n\n177B param under 6GB RAM.\n\nImpressive number on agentic benchmarks.\n\nLove the idea of resident experts and extremely aggressive quantization (I'm shocked it still works).\n\nDone by a single engineer under $10k compute.",
     "url": "https://x.com/chipro/status/2128973970611552674",
     "retweet_count": 16,
-    "like_count": 171
+    "like_count": 187
   },
   {
     "id": "2128877203689521377",
