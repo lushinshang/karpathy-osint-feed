@@ -1,5 +1,137 @@
 [
   {
+    "id": "2138343340802519490",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-30T18:35:55Z",
+    "text": "RT @sydneyrunkle: a great year for @LangChain_OSS!!",
+    "url": "https://x.com/hwchase17/status/2138343340802519490",
+    "retweet_count": 1,
+    "like_count": 0
+  },
+  {
+    "id": "2138320885606203596",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-30T17:06:41Z",
+    "text": "RT @t_bengre: My favorite part of working on open source at LangChain: contributors don’t just help us build what’s on the roadmap. They help shape the roadmap itself.\n\nIf you reported a bug, shared an idea, or opened a PR this year, thank you. \n\nI’m looking forward to building with you in",
+    "url": "https://x.com/hwchase17/status/2138320885606203596",
+    "retweet_count": 1,
+    "like_count": 0
+  },
+  {
+    "id": "2138314221142311108",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-30T16:40:12Z",
+    "text": "2026 was a big year for @LangChain open source community\n\nDeep Agents - our open source, model agnostic agent harness - grew rapidly\n\nThanks to everyone for all the PRs and feedback on Deep Agents, LangChain, and LangGraph\n\nHears to a great 2027! https://t.co/dRf4QRS4n4",
+    "url": "https://x.com/hwchase17/status/2138314221142311108",
+    "retweet_count": 3,
+    "like_count": 42
+  },
+  {
+    "id": "2138310465486987474",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-30T16:25:17Z",
+    "text": "Projects vs bots",
+    "url": "https://x.com/hwchase17/status/2138310465486987474",
+    "retweet_count": 0,
+    "like_count": 22
+  },
+  {
+    "id": "2138154168720531599",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-30T06:04:13Z",
+    "text": "RT @TNTBoomv5: Anthropic can pull the plug and your whole agent stack just STOPS.\n\nThat is not a product. That is a landlord with an API key.\n\nI learned this when my Claude access got cut. ONE provider. Zero fallback. Work dead.\n\nSo who here is still building mission-critical stuff on a single",
+    "url": "https://x.com/hwchase17/status/2138154168720531599",
+    "retweet_count": 5,
+    "like_count": 0
+  },
+  {
+    "id": "2138135708644917566",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-30T04:50:52Z",
+    "text": "Getting locked in to a single model provider for anything remotely mission critical is one of the silliest things you can do\n\nBuilding with a provider sdk (like Claude agent sdk) is the fastest way to get locked in 👎",
+    "url": "https://x.com/hwchase17/status/2138135708644917566",
+    "retweet_count": 17,
+    "like_count": 162
+  },
+  {
+    "id": "2138085313545457866",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-30T01:30:37Z",
+    "text": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had",
+    "url": "https://x.com/simonw/status/2138085313545457866",
+    "retweet_count": 122,
+    "like_count": 2972
+  },
+  {
+    "id": "2138067894256996534",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-30T00:21:24Z",
+    "text": "add langsmith sandboxes to the $10 playtest benchmark. happy to help get the browser and game dependencies set up so you can run the same test across providers.\n\nhttps://t.co/vaChlwHJgU https://t.co/vXUy2ijw0l",
+    "url": "https://x.com/hwchase17/status/2138067894256996534",
+    "retweet_count": 1,
+    "like_count": 27
+  },
+  {
+    "id": "2138045837142020361",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T22:53:45Z",
+    "text": "RT @divyasan0: LangSmith for Coding Agents: Track Spend and Measure Outcomes\n\nCoding agent spend is easy to see as a total and hard to tie to the work outcomes. LangSmith for Coding Agents puts each agent’s cost next to the pull requests it shipped. Every PR can be traced to the threads behind https://t.co/mJZERbpJ7G",
+    "url": "https://x.com/hwchase17/status/2138045837142020361",
+    "retweet_count": 2,
+    "like_count": 0
+  },
+  {
+    "id": "2138009097928855926",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T20:27:45Z",
+    "text": "RT @JustRouzbeh: So I'm officially a hothead 🔥\n\n69 out of 100 on frustration, mostly because the agent ignored what I asked. It also says 32% was partly my own fault, ok fair :)\n\nHow did you stay at 36? https://t.co/3gY8c2UVWo",
+    "url": "https://x.com/hwchase17/status/2138009097928855926",
+    "retweet_count": 2,
+    "like_count": 0
+  },
+  {
+    "id": "2138008527033835598",
+    "handle": "simonw",
+    "author": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_normal.jpeg",
+    "created_at": "2026-12-29T20:25:29Z",
+    "text": "I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra and Claude Opus 5.6 for editing video https://t.co/4T0sYBnHqW",
+    "url": "https://x.com/simonw/status/2138008527033835598",
+    "retweet_count": 7,
+    "like_count": 94
+  },
+  {
+    "id": "2137987140776808474",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T19:00:30Z",
+    "text": "RT @CobusGreylingZA: At this time of year there are plenty of 2027 predictions for AI agents... and a lot of AI insight is driven by marketing and hype.\nWhat I like about this report from LangChain is that it's based on what 1,106 practitioners actually said. It shows how the blockers of 2026 are https://t.co/GqCTIY8cJ5",
+    "url": "https://x.com/hwchase17/status/2137987140776808474",
+    "retweet_count": 5,
+    "like_count": 0
+  },
+  {
     "id": "2137980827967660518",
     "handle": "rasbt",
     "author": "Sebastian Raschka",
@@ -7,8 +139,8 @@
     "created_at": "2026-12-29T18:35:25Z",
     "text": "Little poll for my end-of-year review. What's the AI word or phrase of 2026?",
     "url": "https://x.com/rasbt/status/2137980827967660518",
-    "retweet_count": 5,
-    "like_count": 58
+    "retweet_count": 8,
+    "like_count": 79
   },
   {
     "id": "2137965478236827950",
@@ -18,8 +150,118 @@
     "created_at": "2026-12-29T17:34:26Z",
     "text": "Turns out my best protection against Umber Finch was not opening the Claude Desktop app since March :) https://t.co/UdMRmlG6B2",
     "url": "https://x.com/rasbt/status/2137965478236827950",
-    "retweet_count": 16,
-    "like_count": 457
+    "retweet_count": 23,
+    "like_count": 605
+  },
+  {
+    "id": "2137959857395478750",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T17:12:06Z",
+    "text": "RT @jen___mac: Apparently I’m 68% Foreman. And the merge queue is my villain. This was fun, thanks @hwchase17! https://t.co/0W0E3TGfbo",
+    "url": "https://x.com/hwchase17/status/2137959857395478750",
+    "retweet_count": 1,
+    "like_count": 0
+  },
+  {
+    "id": "2137918753686134940",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T14:28:46Z",
+    "text": "RT @CobusGreylingZA: An agent's final reply can look fine while the steps before it went wrong. raven-1 is LangChain's trajectory model. \n\nIt reads the whole record of an agent run, including messages, tool calls, and tool results, and answers questions about what the agent did.\n\nIt is built for https://t.co/VZ97SD8UaR",
+    "url": "https://x.com/hwchase17/status/2137918753686134940",
+    "retweet_count": 5,
+    "like_count": 0
+  },
+  {
+    "id": "2137918665861530094",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T14:28:25Z",
+    "text": "RT @AbhayDesai0001: @hwchase17 built a Wrapped for coding agents: raven-1 reads your Claude Code or Codex sessions and writes your year in review.\n\nAgents at work need this monthly, not yearly.\n\nRead first: where the agent got stuck, or where a human stepped in?",
+    "url": "https://x.com/hwchase17/status/2137918665861530094",
+    "retweet_count": 1,
+    "like_count": 0
+  },
+  {
+    "id": "2137708657597112398",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T00:33:55Z",
+    "text": "2027 is the year of agent governance",
+    "url": "https://x.com/hwchase17/status/2137708657597112398",
+    "retweet_count": 24,
+    "like_count": 205
+  },
+  {
+    "id": "2137708475946045756",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-29T00:33:12Z",
+    "text": "RT @deansacoransky: 2025: can the model do it\n2026: can the model do it for hours\n2027: is the model allowed to do it\n\nauth, permissions &amp; connector access are the largest barriers to output",
+    "url": "https://x.com/hwchase17/status/2137708475946045756",
+    "retweet_count": 7,
+    "like_count": 0
+  },
+  {
+    "id": "2137684593843355846",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-28T22:58:18Z",
+    "text": "RT @gauravgoyal_22: raven-1 caught an AI agent cancelling a customer's entire order, when the'd only asked to remove a few items. \n\nHere is what happened in a simulated support chat.\n1. The customer asked to remove the office items and keep the hiking gear.\n2. The agent tried to remove them, but the https://t.co/lUbjnPJvbR",
+    "url": "https://x.com/hwchase17/status/2137684593843355846",
+    "retweet_count": 2,
+    "like_count": 0
+  },
+  {
+    "id": "2137665127357030407",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-28T21:40:56Z",
+    "text": "RT @sydneyrunkle: i’m all in on MCP for 2027, for two reasons:\n\n1. it’s the most widely adopted standard for connecting agents to the tools and data they need to be useful.\n2. the industry is moving toward persistent agents, and MCP’s recent releases and 2027 roadmap are built for what they need. https://t.co/qOdl77TTTA",
+    "url": "https://x.com/hwchase17/status/2137665127357030407",
+    "retweet_count": 21,
+    "like_count": 0
+  },
+  {
+    "id": "2137660050168811616",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-28T21:20:46Z",
+    "text": "RT @its_ao: New years resolution: be nicer to claude\nhttps://t.co/UbSNejPrKm https://t.co/bAvMFlLK8L",
+    "url": "https://x.com/hwchase17/status/2137660050168811616",
+    "retweet_count": 2,
+    "like_count": 0
+  },
+  {
+    "id": "2137653366197223456",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-28T20:54:12Z",
+    "text": "RT @BraceSproul: Fun little side quest for the holidays! Run raven-1 (for free on OpenRouter) against your codex/claude code sessions to see how your agent usage breaks down https://t.co/3GmMDRe6r0",
+    "url": "https://x.com/hwchase17/status/2137653366197223456",
+    "retweet_count": 5,
+    "like_count": 0
+  },
+  {
+    "id": "2137589463870308460",
+    "handle": "hwchase17",
+    "author": "Harrison Chase",
+    "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+    "created_at": "2026-12-28T16:40:17Z",
+    "text": "🎄Claude Code/Codex Wrapped🎄\n\nFun little holiday hack project\n\nUse raven-1 (on @OpenRouter) to help produce a \"wrapped\" report of your coding agent usage\n\nPrompt to run it in codex/claude code:\n\n&gt; Install the skills from here and run agent wrapped: https://t.co/xG0kHVpSW8 https://t.co/xmIlddUpRv",
+    "url": "https://x.com/hwchase17/status/2137589463870308460",
+    "retweet_count": 7,
+    "like_count": 93
   },
   {
     "id": "2137562319932498005",
@@ -31,6 +273,17 @@
     "url": "https://x.com/rasbt/status/2137562319932498005",
     "retweet_count": 141,
     "like_count": 1175
+  },
+  {
+    "id": "2137271142243254659",
+    "handle": "bcherny",
+    "author": "Boris Cherny",
+    "avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_normal.jpg",
+    "created_at": "2026-12-27T19:35:23Z",
+    "text": "RT @WIRED: After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://t.co/jsgGwH8B9U",
+    "url": "https://x.com/bcherny/status/2137271142243254659",
+    "retweet_count": 29,
+    "like_count": 0
   },
   {
     "id": "2137203059608416596",
@@ -62,8 +315,8 @@
     "created_at": "2026-12-27T00:26:27Z",
     "text": "A fun prompt to try on large brownfield codebases",
     "url": "https://x.com/bcherny/status/2136982002243101156",
-    "retweet_count": 65,
-    "like_count": 1624
+    "retweet_count": 84,
+    "like_count": 1961
   },
   {
     "id": "2136878931324338221",
@@ -151,7 +404,7 @@
     "text": "For the last video in this year's Datasette advent calendar, here's my process for building and releasing new plugins for Datasette https://t.co/guIUBkQRMU",
     "url": "https://x.com/simonw/status/2136492031333867839",
     "retweet_count": 2,
-    "like_count": 88
+    "like_count": 102
   },
   {
     "id": "2136490269990396083",
@@ -162,7 +415,7 @@
     "text": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping harbor seals https://t.co/MKNOQUeTvx https://t.co/ObEl6DchKY",
     "url": "https://x.com/simonw/status/2136490269990396083",
     "retweet_count": 6,
-    "like_count": 200
+    "like_count": 207
   },
   {
     "id": "2136402992245182583",
@@ -173,7 +426,7 @@
     "text": "Hah, First time I've been in a post-credit scene",
     "url": "https://x.com/simonw/status/2136402992245182583",
     "retweet_count": 8,
-    "like_count": 328
+    "like_count": 331
   },
   {
     "id": "2136238267758673933",
@@ -260,7 +513,7 @@
     "created_at": "2026-12-24T01:57:57Z",
     "text": "RT @karenzzhou: a few weeks ago i designed and built TML-DestructiveActions and TML-SafeAgent really really wanting to expose a failure mode outcome-only evals miss: an agent can complete the requested task perfectly correctly while destroying, exposing, or activating things it was never",
     "url": "https://x.com/soumithchintala/status/2135917868059684988",
-    "retweet_count": 5,
+    "retweet_count": 6,
     "like_count": 0
   },
   {
@@ -2483,7 +2736,7 @@
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
     "retweet_count": 695,
-    "like_count": 6262
+    "like_count": 6265
   },
   {
     "id": "2131132902088081901",
