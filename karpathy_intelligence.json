@@ -1,5 +1,38 @@
 [
   {
+    "id": "2137980827967660518",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "2026-12-29T18:35:25Z",
+    "text": "Little poll for my end-of-year review. What's the AI word or phrase of 2026?",
+    "url": "https://x.com/rasbt/status/2137980827967660518",
+    "retweet_count": 5,
+    "like_count": 58
+  },
+  {
+    "id": "2137965478236827950",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "2026-12-29T17:34:26Z",
+    "text": "Turns out my best protection against Umber Finch was not opening the Claude Desktop app since March :) https://t.co/UdMRmlG6B2",
+    "url": "https://x.com/rasbt/status/2137965478236827950",
+    "retweet_count": 16,
+    "like_count": 457
+  },
+  {
+    "id": "2137562319932498005",
+    "handle": "rasbt",
+    "author": "Sebastian Raschka",
+    "avatar": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_normal.jpg",
+    "created_at": "2026-12-28T14:52:25Z",
+    "text": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n\n2. MLA: Increasingly the preferred choice for the largest https://t.co/KM3O304pEJ",
+    "url": "https://x.com/rasbt/status/2137562319932498005",
+    "retweet_count": 141,
+    "like_count": 1175
+  },
+  {
     "id": "2137203059608416596",
     "handle": "rasbt",
     "author": "Sebastian Raschka",
@@ -7,8 +40,8 @@
     "created_at": "2026-12-27T15:04:51Z",
     "text": "What a year!\n102 open-weight LLM releases in 2026.\n(More on this soon.) https://t.co/Sda1fV30g9",
     "url": "https://x.com/rasbt/status/2137203059608416596",
-    "retweet_count": 97,
-    "like_count": 845
+    "retweet_count": 356,
+    "like_count": 2716
   },
   {
     "id": "2136993154708721886",
@@ -2449,8 +2482,8 @@
     "created_at": "2026-12-10T23:09:12Z",
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-    "retweet_count": 690,
-    "like_count": 6233
+    "retweet_count": 695,
+    "like_count": 6262
   },
   {
     "id": "2131132902088081901",
