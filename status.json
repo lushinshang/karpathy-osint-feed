@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T06:24:42Z",
-  "last_success_at": "2027-01-01T06:24:31Z",
-  "total_tweets": 326,
-  "this_run_usd": 0.002,
+  "updated_at": "2027-01-01T19:43:56Z",
+  "last_success_at": "2027-01-01T19:43:56Z",
+  "total_tweets": 327,
+  "this_run_usd": 0.0,
   "balance": {
     "monthly_limit_usd": 5.0,
-    "monthly_used_usd": 1.4182,
-    "monthly_remaining_usd": 3.5818,
+    "monthly_used_usd": 1.4874,
+    "monthly_remaining_usd": 3.5126,
     "cycle_start": "2026-12-11",
     "cycle_end": "2027-01-10"
   },
@@ -14,14 +14,14 @@
     "allowed": true,
     "elapsed_days": 22,
     "allowed_cumulative_usd": 3.52,
-    "reason": "第 22 天累積上限 $3.5200，已用 $1.4162，放行"
+    "reason": "第 22 天累積上限 $3.5200，已用 $1.4874，放行"
   },
   "runs": [
     {
       "handle": "karpathy",
       "start_date": "2026-12-11",
       "provider": "feedminer",
-      "fetched": 0,
+      "fetched": 1,
       "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
@@ -31,7 +31,7 @@
       "handle": "AndrewYNg",
       "start_date": "2026-12-10",
       "provider": "feedminer",
-      "fetched": 0,
+      "fetched": 1,
       "added": 0,
       "cost_usd": 0.0,
       "hit_cap": false,
@@ -41,8 +41,8 @@
       "handle": "rasbt",
       "start_date": "2026-12-29",
       "provider": "feedminer",
-      "fetched": 0,
-      "added": 0,
+      "fetched": 3,
+      "added": 1,
       "cost_usd": 0.0,
       "hit_cap": false,
       "state": "succeeded"
@@ -118,30 +118,30 @@
     },
     "x-leaders": {
       "state": "succeeded",
-      "fetched": 0,
-      "added": 0,
+      "fetched": 5,
+      "added": 1,
       "cost_usd": 0.0,
-      "last_attempt_at": "2027-01-01T06:24:31Z",
-      "last_success_at": "2027-01-01T06:24:31Z"
+      "last_attempt_at": "2027-01-01T19:43:56Z",
+      "last_success_at": "2027-01-01T19:43:56Z"
     },
     "huggingface-daily-papers": {
       "state": "succeeded",
       "fetched": 15,
-      "last_success_at": "2027-01-01T06:22:49Z"
+      "last_success_at": "2027-01-01T19:42:29Z"
     },
     "github-trending": {
       "state": "succeeded",
       "fetched": 24,
-      "last_success_at": "2027-01-01T06:22:49Z"
+      "last_success_at": "2027-01-01T19:42:29Z"
     },
     "rss-blogs": {
       "state": "succeeded",
       "fetched": 30,
-      "last_success_at": "2027-01-01T06:22:49Z"
+      "last_success_at": "2027-01-01T19:42:29Z"
     }
   },
-  "total_feed_items": 1213,
+  "total_feed_items": 1230,
   "schema_version": "1.0",
-  "free_sources_updated_at": "2027-01-01T06:22:55Z",
+  "free_sources_updated_at": "2027-01-01T19:42:34Z",
   "free_sources_warnings": []
 }
