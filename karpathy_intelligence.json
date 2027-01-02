@@ -1,5 +1,16 @@
 [
   {
+    "id": "2139119231761629543",
+    "handle": "karpathy",
+    "author": "Andrej Karpathy",
+    "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_normal.jpg",
+    "created_at": "2027-01-01T21:59:02Z",
+    "text": "RT @andrew_dizenzo: People still don't believe me...\n\nSo let me be clear. \n\nModels, Textures, Environment Art, VFX, Rigging.\n\nOpus 5.6 makes EVERYTHING in code. https://t.co/3TxSdlMewM",
+    "url": "https://x.com/karpathy/status/2139119231761629543",
+    "retweet_count": 867,
+    "like_count": 0
+  },
+  {
     "id": "2138643560694157364",
     "handle": "rasbt",
     "author": "Sebastian Raschka",
@@ -326,8 +337,8 @@
     "created_at": "2026-12-27T00:26:27Z",
     "text": "A fun prompt to try on large brownfield codebases",
     "url": "https://x.com/bcherny/status/2136982002243101156",
-    "retweet_count": 84,
-    "like_count": 1961
+    "retweet_count": 85,
+    "like_count": 1979
   },
   {
     "id": "2136878931324338221",
@@ -2747,7 +2758,7 @@
     "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
     "url": "https://x.com/AndrewYNg/status/2131164355777700156",
     "retweet_count": 694,
-    "like_count": 6278
+    "like_count": 6280
   },
   {
     "id": "2131132902088081901",
